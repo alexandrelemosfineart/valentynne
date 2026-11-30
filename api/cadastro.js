@@ -5,7 +5,7 @@ const PERFIS = ['Arquiteto(a)','Designer de interiores','Colecionador(a)','Galer
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ erro: 'Método não permitido.' });
   const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
-  if (b.site) return res.status(200).json({ ok: true }); // armadilha anti-robô
+  if (typeof b.t === 'number' && b.t < 1500) return res.status(400).json({ erro: 'Tente de novo em instantes.' }); // envio rápido demais = robô
   const email = String(b.email || '').trim().toLowerCase();
   const nome = String(b.nome || '').trim().slice(0, 80);
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return res.status(400).json({ erro: 'E-mail inválido.' });
@@ -28,7 +28,7 @@ export default async function handler(req, res) {
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
       body: JSON.stringify(body)
     });
-    if (r.ok) return res.status(200).json({ ok: true });
+    if (r.ok) { console.log('cadastro ok'); return res.status(200).json({ ok: true }); }
     const t = await r.text();
     if (/already exists/i.test(t)) return res.status(200).json({ ok: true });
     console.error('resend', r.status, t);

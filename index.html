@@ -325,7 +325,6 @@ form .btn{margin-top:0}
      <label class="f">e-mail<input id="em" type="email" autocomplete="email" placeholder="seu@email.com"></label>
      <label class="f">você é<select id="fp"><option value="">Selecione</option><option>Arquiteto(a)</option><option>Designer de interiores</option><option>Colecionador(a)</option><option>Galerista ou marchand</option><option>Artista ou fotógrafo(a)</option><option>Amante da arte</option><option>Outro</option></select></label>
      <label class="f">cidade<input id="fc" type="text" autocomplete="address-level2" placeholder="Ex.: Belo Horizonte"></label>
-     <input id="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
      <label class="ck full"><input id="c1" type="checkbox"> Quero receber os alertas diários da Valentynne.</label>
      <label class="ck full"><input id="c2" type="checkbox"> Aceito receber também novidades e lançamentos da Alexandre Lemos Fine Art.</label>
      <div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit" style="margin-top:4px">cadastrar grátis <span aria-hidden="true">→</span></button><span class="fine">Cancele quando quiser. Seus dados não são compartilhados.</span></div>
@@ -601,13 +600,14 @@ const standalone=matchMedia('(display-mode: standalone)').matches||navigator.sta
 function hideBn(){bnEl.classList.remove('on');bnOff=true;try{localStorage.setItem('vt-appbn','1')}catch(e){}}
 $('#appx').addEventListener('click',hideBn);
 if(!bnOff&&!standalone&&(isIOS||isAnd||innerWidth<900))setTimeout(()=>{if(!bnOff)bnEl.classList.add('on')},6000);
+const T0=Date.now();
 $('#f').addEventListener('submit',ev=>{ev.preventDefault();const m=$('#msg'),n=$('#fn').value.trim(),v=$('#em').value.trim();
  if(!n){m.textContent='Digite seu nome.';$('#fn').focus();return}
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent='Digite um e-mail válido.';$('#em').focus();return}
  if(!$('#fp').value){m.textContent='Conte para nós o que você faz.';$('#fp').focus();return}
  if(!$('#c1').checked){m.textContent='Marque a opção para receber os alertas diários.';return}
  const btn=ev.submitter||$('#f button[type=submit]');btn.disabled=true;m.textContent='Enviando...';
- fetch('/api/cadastro',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:n,email:v,perfil:$('#fp').value,cidade:$('#fc').value.trim(),alertas:$('#c1').checked,alfineart:$('#c2').checked,site:$('#hp')?$('#hp').value:''})})
+ fetch('/api/cadastro',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:n,email:v,perfil:$('#fp').value,cidade:$('#fc').value.trim(),alertas:$('#c1').checked,alfineart:$('#c2').checked,t:Date.now()-T0})})
  .then(r=>r.json().catch(()=>({})).then(j=>({ok:r.ok,j})))
  .then(({ok,j})=>{if(ok){m.textContent='Pronto, '+n.split(' ')[0]+'. Amanhã às 07:00 a primeira edição chega no seu e-mail.';$('#f').reset()}else m.textContent=j.erro||'Não foi possível concluir agora. Tente de novo em instantes.'})
  .catch(()=>{m.textContent='Sem conexão. Tente de novo em instantes.'}).finally(()=>{btn.disabled=false})});
