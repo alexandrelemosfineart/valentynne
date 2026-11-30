@@ -609,7 +609,7 @@ $('#f').addEventListener('submit',ev=>{ev.preventDefault();const m=$('#msg'),n=$
  const btn=ev.submitter||$('#f button[type=submit]');btn.disabled=true;m.textContent='Enviando...';
  fetch('/api/cadastro',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:n,email:v,perfil:$('#fp').value,cidade:$('#fc').value.trim(),alertas:$('#c1').checked,alfineart:$('#c2').checked,t:Date.now()-T0})})
  .then(r=>r.json().catch(()=>({})).then(j=>({ok:r.ok,j})))
- .then(({ok,j})=>{if(ok){m.textContent='Pronto, '+n.split(' ')[0]+'. Amanhã às 07:00 a primeira edição chega no seu e-mail.';$('#f').reset()}else m.textContent=j.erro||'Não foi possível concluir agora. Tente de novo em instantes.'})
+ .then(({ok,j})=>{if(ok){m.textContent='Pronto, '+n.split(' ')[0]+'. Enviamos um e-mail de boas-vindas para '+v+'. A primeira edição chega amanhã às 07:00.';$('#f').reset()}else m.textContent=j.erro||'Não foi possível concluir agora. Tente de novo em instantes.'})
  .catch(()=>{m.textContent='Sem conexão. Tente de novo em instantes.'}).finally(()=>{btn.disabled=false})});
 }
 </script>

@@ -1,0 +1,40 @@
+import crypto from 'node:crypto';
+export const SITE = 'https://valentynne.com.br';
+export const FROM = 'valentynne <edicao@valentynne.com.br>';
+export const OWNER = 'alexandrelemosfineart@gmail.com';
+export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export const token = email => crypto.createHmac('sha256', process.env.UNSUB_SECRET || process.env.RESEND_API_KEY || 'v').update(email.toLowerCase()).digest('hex').slice(0, 32);
+export const unsubUrl = email => `${SITE}/api/descadastro?e=${encodeURIComponent(email)}&t=${token(email)}`;
+export async function resend(path, method, body) {
+  const r = await fetch('https://api.resend.com' + path, {
+    method, headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+    body: body ? JSON.stringify(body) : undefined
+  });
+  const text = await r.text();
+  return { ok: r.ok, status: r.status, text };
+}
+export function welcomeHtml(nome, email) {
+  const n = esc(nome.split(/\s+/)[0]);
+  return `<!DOCTYPE html><html lang="pt-BR"><body style="margin:0;background:#f5f5f3;font-family:Helvetica,Arial,sans-serif;color:#0e0e0e">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f3"><tr><td align="center" style="padding:32px 12px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff">
+<tr><td style="padding:28px 32px 20px;border-bottom:1px solid #e3e3df">
+<span style="font-size:30px;font-weight:800;letter-spacing:-1px">valentynne</span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff4b1f;vertical-align:top;margin:4px 0 0 2px"></span>
+<div style="font-family:Courier New,monospace;font-size:12px;letter-spacing:1px;color:#696965;text-transform:uppercase;margin-top:6px">arte no mundo</div></td></tr>
+<tr><td style="background:#ff4b1f;padding:28px 32px">
+<div style="font-size:30px;line-height:1.05;font-weight:800;letter-spacing:-1px">bem-vindo(a), ${n}.</div>
+<div style="font-size:16px;line-height:1.55;margin-top:12px">Seu cadastro está confirmado. A partir de amanhã, todo dia às 07:00, você recebe a edição da valentynne.</div></td></tr>
+<tr><td style="padding:28px 32px;font-size:15.5px;line-height:1.6">
+<p style="margin:0 0 14px"><b>O que chega no seu e-mail:</b></p>
+<p style="margin:0 0 8px">— Leilões e mercado de arte, com os números que importam</p>
+<p style="margin:0 0 8px">— Exposições, feiras e a agenda da semana no Brasil e no mundo</p>
+<p style="margin:0 0 8px">— Arquitetura, interiores e design, da CASACOR às bienais</p>
+<p style="margin:0 0 20px">— Concursos de fotografia e seus prazos</p>
+<table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#0e0e0e;border-radius:999px"><a href="${SITE}" style="display:inline-block;padding:14px 24px;color:#ffffff;font-weight:700;text-decoration:none;font-size:15px">ler a edição de hoje →</a></td></tr></table>
+<p style="margin:24px 0 0;font-size:14px;color:#696965">Dica: abra ${SITE.replace('https://','')} no celular e adicione à tela inicial (no iPhone: Safari → Compartilhar → Adicionar à Tela de Início). A valentynne vira um app com ícone próprio.</p>
+</td></tr>
+<tr><td style="padding:20px 32px 28px;border-top:1px solid #e3e3df;font-size:12.5px;line-height:1.6;color:#696965">
+Apresentado por <b style="color:#0e0e0e">Alexandre Lemos Fine Art</b><br>
+Você recebe este e-mail porque se cadastrou em valentynne.com.br com ${esc(email)}. Não foi você? <a href="${unsubUrl(email)}" style="color:#696965">Cancelar o cadastro</a>.
+</td></tr></table></td></tr></table></body></html>`;
+}
