@@ -1,0 +1,242 @@
+{
+ "data": "2026-11-30",
+ "numero": 1,
+ "destaque": {
+  "kicker": "Feiras · Miami",
+  "titulo": "Miami abre nesta semana a feira mais disputada das Américas",
+  "texto": "A Art Basel Miami Beach reúne 272 expositores de mais de 40 países entre 4 e 6 de dezembro, com dias VIP em 2 e 3. A planta foi redesenhada: as galerias de primeira linha deixam de ficar num só bloco e passam a dividir o pavilhão com programas menores, numa área cerca de 12% mais compacta. O Zero 10, setor de arte digital, volta com 19 projetos, e a noite do Art Basel Awards acontece no dia 3.",
+  "leitura": "É o último grande termômetro do mercado antes da virada do ano. O que circula em Miami costuma pautar as conversas de colecionadores e arquitetos em janeiro.",
+  "fontes": [
+   [
+    "Art Basel",
+    "https://www.artbasel.com/stories/art-basel-announces-exhibitors-and-a-reconfigured-showfloor-for-miami-beach-2026"
+   ],
+   [
+    "Art Basel · Zero 10",
+    "https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026"
+   ]
+  ],
+  "imagem": {
+   "arquivo": "img/artbasel.jpg",
+   "url": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_1600/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36-1.png",
+   "credito": "Imagem: Art Basel",
+   "alt": "Público circulando entre estandes da Art Basel Miami Beach"
+  }
+ },
+ "leiloes": [
+  {
+   "valor": "190,4",
+   "un": "mi",
+   "titulo": "Van Gogh bate o próprio recorde",
+   "texto": "Châtaignier en fleurs (1890) foi vendido na Sotheby’s, em Nova York, acima da estimativa e da antiga marca do artista, de US$ 117,2 milhões em 2022. A venda foi mantida apesar de uma reivindicação de herdeiros.",
+   "fontes": [
+    [
+     "Jornal do Brasil",
+     "https://www.jb.com.br/caderno-b/2026/11/1061601-van-gogh-tem-tela-vendida-por-uss-1904-milhoes-em-leilao.html"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/vangogh.jpg",
+    "url": "https://midias.jb.com.br/_midias/jpg/2026/11/19/tela_chataignier-1188032.jpg?6aff5a2d47191",
+    "credito": "Foto: reprodução / Jornal do Brasil",
+    "alt": "Châtaignier en fleurs, de Van Gogh"
+   }
+  },
+  {
+   "valor": "15,1",
+   "un": "mi",
+   "titulo": "Kusama: novo teto para a artista",
+   "texto": "Uma tela vermelha da série Infinity Net, No. 3P.B. (1960), foi arrematada na Sotheby’s após quatro minutos de disputa por telefone. O recorde anterior, de 2022, era de US$ 10,5 milhões.",
+   "fontes": [
+    [
+     "Folha de Pernambuco",
+     "https://www.folhape.com.br/cultura/pintura-de-yayoi-kusama-atinge-valor-recorde-de-us-151-milhoes-na/524773/"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/kusama.jpg",
+    "url": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/11/capturar_47.jpg",
+    "credito": "Foto: Sotheby's/Divulgação",
+    "alt": "Pintura vermelha da série Infinity Net, de Yayoi Kusama"
+   }
+  },
+  {
+   "valor": "2,8",
+   "un": "bi",
+   "titulo": "A temporada de novembro em Nova York",
+   "texto": "Sotheby’s, Christie’s e Phillips projetaram cerca de US$ 2,8 bilhões para a temporada de outono, aproximadamente US$ 600 milhões acima de novembro de 2025 — sinal de que o mercado de topo voltou a respirar.",
+   "fontes": [
+    [
+     "BP Money",
+     "https://bpmoney.com.br/economia/internacional-economia/leiloes-arte-nova-york-28-bilhoes-disputa-van-gogh/"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/temporada-ny.jpg",
+    "url": "https://uploads.bpmoney.com.br/2026/11/UK5UX5U6ID23REFBSFO7XQR35U.jpg",
+    "credito": "Imagem: reprodução / BP Money",
+    "alt": "Pintura de Van Gogh usada na reportagem da BP Money"
+   }
+  }
+ ],
+ "brasil": [
+  {
+   "tag": "Arquitetura e interiores",
+   "titulo": "CASACOR chega aos 40 anos com novos patrocinadores",
+   "texto": "Docol, Portobello e Guararapes entram na temporada 2027, ano em que a mostra completa quatro décadas. As diretrizes foram apresentadas no Eixos CASACOR, no MASP. Do outro lado, a Dexco deixa o grupo de patrocinadores e aposta no próprio evento, o D3, com tema “Rituais do Morar” em fevereiro, em São Paulo.",
+   "fontes": [
+    [
+     "Eu Quero Investir",
+     "https://euqueroinvestir.com/estiloelazer/casacor-40-anos-novos-patrocinadores"
+    ],
+    [
+     "Elle",
+     "https://elle.com.br/?p=216892"
+    ],
+    [
+     "ABC da Comunicação",
+     "https://www.abcdacomunicacao.com.br/casacor-anuncia-novos-caminhos-da-marca-para-seus-40-anos-em-encontro/"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/casacor.jpg",
+    "url": "https://www.abcdacomunicacao.com.br/wp-content/uploads/Casa-cor.jpg",
+    "credito": "Imagem: reprodução / ABC da Comunicação",
+    "alt": "Convidados do Eixos CASACOR 2027"
+   }
+  },
+  {
+   "tag": "Minas Gerais",
+   "titulo": "Inhotim encerra o ano dos seus 20 anos",
+   "texto": "Apontado pelo The New York Times como o único destino brasileiro para visitar em 2026, o instituto em Brumadinho abriu o calendário comemorativo com a primeira panorâmica de Dalton Paula e programou uma retrospectiva das duas décadas.",
+   "fontes": [
+    [
+     "Elle",
+     "https://elle.com.br/cultura/inhotim-20-anos"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/inhotim.jpg",
+    "url": "https://images.elle.com.br/2026/04/aberturas_abril_inhotim-icaro_moreno-6-1240x1680.jpg",
+    "credito": "Detalhe de Contraplano, de Lais Myrrha · Foto: Icaro Moreno",
+    "alt": "Vista da paisagem de Inhotim através de obra de Lais Myrrha"
+   }
+  },
+  {
+   "tag": "Belo Horizonte",
+   "titulo": "Grandes formatos no Museu Inimá de Paula",
+   "texto": "A exposição “Arte em Grandes Formatos”, no Centro de BH, fica em cartaz até 24 de janeiro de 2027 — boa pauta para quem pensa obra em escala de parede.",
+   "fontes": [
+    [
+     "Itatiaia",
+     "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/inima.jpg",
+    "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg",
+    "credito": "Foto: Vitor Camarano/Museu Inimá de Paula",
+    "alt": "Sala da exposição Arte em Grandes Formatos"
+   }
+  },
+  {
+   "tag": "Internacional",
+   "titulo": "São Paulo será a cidade convidada da Bienal de Bogotá",
+   "texto": "A capital paulista foi confirmada como convidada de honra da Bienal Internacional de Arte y Ciudad de Bogotá, em setembro de 2027.",
+   "fontes": [
+    [
+     "Prefeitura de São Paulo",
+     "https://prefeitura.sp.gov.br/web/butanta/w/capital-%C3%A9-anunciada-cidade-convidada-de-honra-da-bienal-de-arte-y-ciudad-de-bogot%C3%A1-2027"
+    ]
+   ]
+  }
+ ],
+ "referencia": {
+  "k": "Referência do dia · Arquitetura de museu",
+  "titulo": "Lina Bo Bardi, cavaletes de cristal",
+  "ano": "MASP, 1968",
+  "texto": "Na sede da Avenida Paulista, Lina tirou as pinturas das paredes e as suspendeu em placas de vidro sobre blocos de concreto, espalhadas pelo salão aberto. O verso de cada obra trazia a ficha técnica — a etiqueta virava parte da experiência. Uma lição que todo arquiteto que expõe arte em casa reconhece: a obra precisa de ar à sua volta.",
+  "imagem": {
+   "arquivo": "img/lina.jpg",
+   "url": "https://static.designboom.com/wp-content/uploads/2024/06/lina-bo-bardi-designboom-full-2.jpg",
+   "credito": "Acervo em Transformação, MASP · imagem: cortesia do museu / designboom",
+   "alt": "Pinturas do acervo do MASP expostas nos cavaletes de cristal"
+  },
+  "fontes": [
+   [
+    "designboom",
+    "https://www.designboom.com/art/story-lina-bo-bardi-legendary-glass-easels-venice-art-biennale-06-04-2024/"
+   ]
+  ]
+ },
+ "fotografia": {
+  "titulo": "Sony World Photography Awards chega à 20ª edição",
+  "texto": "O maior concurso aberto de fotografia do mundo é gratuito e recebe inscrições até janeiro. A edição de aniversário traz uma nova categoria, Animal Portraits, e permite concorrer ao mesmo tempo nas competições de imagem única e de séries. O vencedor geral de Single Image leva US$ 5 mil; o Photographer of the Year ganha uma individual em Londres no ano seguinte.",
+  "prazos": [
+   [
+    "Single Image e Youth",
+    "05 jan · 16h GMT"
+   ],
+   [
+    "Series (antiga Professional)",
+    "12 jan · 16h GMT"
+   ],
+   [
+    "Julgamento",
+    "06 a 31 jan"
+   ]
+  ],
+  "fontes": [
+   [
+    "PetaPixel",
+    "https://petapixel.com/2026/09/24/15-photos-to-inspire-you-to-enter-the-sony-world-photography-awards-2027/"
+   ],
+   [
+    "World Photography Organisation",
+    "https://www.worldphoto.org/pro"
+   ]
+  ]
+ },
+ "agenda": [
+  [
+   "2026-12-02",
+   "Art Basel Miami Beach · dias VIP",
+   "Miami Beach Convention Center, 2 e 3 de dezembro"
+  ],
+  [
+   "2026-12-03",
+   "Art Basel Awards Night",
+   "New World Center, Miami Beach"
+  ],
+  [
+   "2026-12-04",
+   "Art Basel Miami Beach",
+   "Aberta ao público até 6 de dezembro"
+  ],
+  [
+   "2027-01-05",
+   "Sony World Photography Awards · Single Image",
+   "Prazo final, inscrição gratuita"
+  ],
+  [
+   "2027-01-12",
+   "Sony World Photography Awards · Series",
+   "Prazo final"
+  ],
+  [
+   "2027-01-24",
+   "Arte em Grandes Formatos",
+   "Último dia no Museu Inimá de Paula, BH"
+  ],
+  [
+   "2027-02-01",
+   "D3 · Rituais do Morar",
+   "Fevereiro, São Paulo · data exata a confirmar"
+  ],
+  [
+   "2027-09-01",
+   "Bienal de Arte y Ciudad de Bogotá",
+   "Setembro · São Paulo como convidada de honra"
+  ]
+ ]
+}
