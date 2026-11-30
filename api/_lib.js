@@ -36,6 +36,6 @@ export function welcomeHtml(nome, email) {
 </td></tr>
 <tr><td style="padding:20px 32px 28px;border-top:1px solid #e3e3df;font-size:12.5px;line-height:1.6;color:#696965">
 <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom:12px"><tr><td style="padding-right:10px"><a href="https://alexandrelemosfineart.com.br"><img src="${SITE}/img/al-fine-art.png" width="32" height="32" alt="AL" style="display:block;border:0"></a></td><td style="font-size:12.5px;line-height:1.5;color:#696965">Apresentado por <a href="https://alexandrelemosfineart.com.br" style="color:#0e0e0e;font-weight:700;text-decoration:none">Alexandre Lemos Fine Art</a><br><a href="https://alexandrelemosfineart.com.br" style="color:#696965">site</a> · <a href="https://www.instagram.com/alexandrelemosfineart/" style="color:#696965">instagram</a></td></tr></table>
-Você recebe este e-mail porque se cadastrou em valentynne.com.br com ${esc(email)}. Não foi você? <a href="${unsubUrl(email)}" style="color:#696965">Cancelar o cadastro</a>.
+Este é um e-mail automático, não é preciso respondê-lo. Para falar com a valentynne: <a href="mailto:valentynneoficial@gmail.com" style="color:#0e0e0e">valentynneoficial@gmail.com</a><br>Você recebe este e-mail porque se cadastrou em valentynne.com.br com ${esc(email)}. Não foi você? <a href="${unsubUrl(email)}" style="color:#696965">Cancelar o cadastro</a>.
 </td></tr></table></td></tr></table></body></html>`;
 }
