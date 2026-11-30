@@ -1,6 +1,6 @@
 // Cadastro Valentynne -> contato no Resend + e-mail de boas-vindas + aviso ao Alexandre
 // Vercel: RESEND_API_KEY (obrigatória), RESEND_SEGMENT_ID e UNSUB_SECRET (opcionais)
-import { FROM, OWNER, esc, resend, welcomeHtml, unsubUrl } from './_lib.js';
+import { FROM, OWNER, REPLY_TO, esc, resend, welcomeHtml, unsubUrl } from './_lib.js';
 const SEGMENT = process.env.RESEND_SEGMENT_ID || '52157199-9359-4bbc-b2ae-2203e1a3d933';
 const PERFIS = ['Arquiteto(a)', 'Designer de interiores', 'Colecionador(a)', 'Galerista ou marchand', 'Artista ou fotógrafo(a)', 'Amante da arte', 'Outro'];
 export default async function handler(req, res) {
@@ -26,7 +26,7 @@ export default async function handler(req, res) {
     if (!c.ok && !jaExiste) { console.error('contato', c.status, c.text); return res.status(502).json({ erro: 'Não foi possível concluir agora. Tente de novo em instantes.' }); }
     if (jaExiste) await resend('/contacts/' + encodeURIComponent(email), 'PATCH', { unsubscribed: false });
     const w = await resend('/emails', 'POST', {
-      from: FROM, to: [email], subject: 'Bem-vindo(a) à valentynne', html: welcomeHtml(nome, email),
+      from: FROM, reply_to: REPLY_TO, to: [email], subject: 'Bem-vindo(a) à valentynne', html: welcomeHtml(nome, email),
       headers: { 'List-Unsubscribe': `<${unsubUrl(email)}>` }
     });
     if (!w.ok) console.error('boas-vindas', w.status, w.text);

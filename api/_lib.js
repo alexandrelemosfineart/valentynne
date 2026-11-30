@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 export const SITE = 'https://valentynne.com.br';
 export const FROM = 'valentynne <edicao@valentynne.com.br>';
 export const OWNER = 'alexandrelemosfineart@gmail.com';
+export const REPLY_TO = 'valentynneoficial@gmail.com';
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const token = email => crypto.createHmac('sha256', process.env.UNSUB_SECRET || process.env.RESEND_API_KEY || 'v').update(email.toLowerCase()).digest('hex').slice(0, 32);
 export const unsubUrl = email => `${SITE}/api/descadastro?e=${encodeURIComponent(email)}&t=${token(email)}`;
