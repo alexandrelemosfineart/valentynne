@@ -595,6 +595,7 @@ function openGuide(){lastFocus=document.activeElement;$('#rd-k').textContent='ap
  draw(pick);rdc.querySelectorAll('[data-os]').forEach(b=>b.addEventListener('click',()=>draw(b.dataset.os)));
  rd.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>rd.classList.add('open')));$('.rd-x').focus();document.body.style.overflow='hidden';hideBn()}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-app]');if(a){e.preventDefault();openApp()}});
+if(location.hash==='#app'||location.hash==='#instalar')setTimeout(openApp,600);
 const bnEl=$('#appbn');let bnOff=false;try{bnOff=localStorage.getItem('vt-appbn')==='1'}catch(e){}
 const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 function hideBn(){bnEl.classList.remove('on');bnOff=true;try{localStorage.setItem('vt-appbn','1')}catch(e){}}

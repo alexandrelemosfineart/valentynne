@@ -29,10 +29,10 @@ export function welcomeHtml(nome, email) {
 <p style="margin:0 0 14px"><b>O que chega no seu e-mail:</b></p>
 <p style="margin:0 0 8px">— Leilões e mercado de arte, com os números que importam</p>
 <p style="margin:0 0 8px">— Exposições, feiras e a agenda da semana no Brasil e no mundo</p>
-<p style="margin:0 0 8px">— Arquitetura, interiores e design, da CASACOR às bienais</p>
+<p style="margin:0 0 8px">— Arquitetura, interiores e design</p>
 <p style="margin:0 0 20px">— Concursos de fotografia e seus prazos</p>
-<table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#0e0e0e;border-radius:999px"><a href="${SITE}" style="display:inline-block;padding:14px 24px;color:#ffffff;font-weight:700;text-decoration:none;font-size:15px">ler a edição de hoje →</a></td></tr></table>
-<p style="margin:24px 0 0;font-size:14px;color:#696965">Dica: abra ${SITE.replace('https://','')} no celular e adicione à tela inicial (no iPhone: Safari → Compartilhar → Adicionar à Tela de Início). A valentynne vira um app com ícone próprio.</p>
+<table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#ff4b1f;border-radius:999px"><a href="${SITE}" style="display:inline-block;padding:14px 24px;color:#0e0e0e;font-weight:700;text-decoration:none;font-size:15px">ler a edição de hoje →</a></td></tr></table>
+<p style="margin:28px 0 10px;font-size:14px;line-height:1.55;color:#696965">Tenha a valentynne como app no celular: ícone na tela inicial e a edição do dia num toque.</p><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="border:1.5px solid #ff4b1f;border-radius:999px"><a href="${SITE}/#app" style="display:inline-block;padding:11px 20px;color:#ff4b1f;font-weight:700;text-decoration:none;font-size:14px">instalar o app no celular →</a></td></tr></table>
 </td></tr>
 <tr><td style="padding:20px 32px 28px;border-top:1px solid #e3e3df;font-size:12.5px;line-height:1.6;color:#696965">
 <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom:12px"><tr><td style="padding-right:10px"><a href="https://alexandrelemosfineart.com.br"><img src="${SITE}/img/al-fine-art.png" width="32" height="32" alt="AL" style="display:block;border:0"></a></td><td style="font-size:12.5px;line-height:1.5;color:#696965">Apresentado por <a href="https://alexandrelemosfineart.com.br" style="color:#0e0e0e;font-weight:700;text-decoration:none">Alexandre Lemos Fine Art</a><br><a href="https://alexandrelemosfineart.com.br" style="color:#696965">site</a> · <a href="https://www.instagram.com/alexandrelemosfineart/" style="color:#696965">instagram</a></td></tr></table>
