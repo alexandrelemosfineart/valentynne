@@ -34,7 +34,7 @@ export function welcomeHtml(nome, email) {
 <p style="margin:24px 0 0;font-size:14px;color:#696965">Dica: abra ${SITE.replace('https://','')} no celular e adicione à tela inicial (no iPhone: Safari → Compartilhar → Adicionar à Tela de Início). A valentynne vira um app com ícone próprio.</p>
 </td></tr>
 <tr><td style="padding:20px 32px 28px;border-top:1px solid #e3e3df;font-size:12.5px;line-height:1.6;color:#696965">
-Apresentado por <b style="color:#0e0e0e">Alexandre Lemos Fine Art</b><br>
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom:12px"><tr><td style="padding-right:10px"><a href="https://alexandrelemosfineart.com.br"><img src="${SITE}/img/al-fine-art.png" width="32" height="32" alt="AL" style="display:block;border:0"></a></td><td style="font-size:12.5px;line-height:1.5;color:#696965">Apresentado por <a href="https://alexandrelemosfineart.com.br" style="color:#0e0e0e;font-weight:700;text-decoration:none">Alexandre Lemos Fine Art</a><br><a href="https://alexandrelemosfineart.com.br" style="color:#696965">site</a> · <a href="https://www.instagram.com/alexandrelemosfineart/" style="color:#696965">instagram</a></td></tr></table>
 Você recebe este e-mail porque se cadastrou em valentynne.com.br com ${esc(email)}. Não foi você? <a href="${unsubUrl(email)}" style="color:#696965">Cancelar o cadastro</a>.
 </td></tr></table></td></tr></table></body></html>`;
 }
