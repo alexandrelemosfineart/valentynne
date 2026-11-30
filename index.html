@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-vt="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -538,9 +538,7 @@ const btns=$$('.tog button');let fl=null;
 const sys=()=>matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
 function apply(th){root.dataset.vt=th;btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===th)));if(fl)setTimeout(()=>fl.theme(),RM?0:520)}
 let saved=null;try{saved=localStorage.getItem('vt-theme')}catch(e){}
-const host=()=>root.dataset.theme==='dark'||root.dataset.theme==='light'?root.dataset.theme:sys();
-apply(saved||host());
-new MutationObserver(()=>{if(!saved)apply(host())}).observe(root,{attributes:true,attributeFilter:['data-theme']});
+apply(saved==='dark'?'dark':'light');
 btns.forEach(b=>b.addEventListener('click',()=>{saved=b.dataset.t;apply(saved);try{localStorage.setItem('vt-theme',saved)}catch(e){}}));
 
 /* ---------- montagem ---------- */
