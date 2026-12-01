@@ -1,85 +1,139 @@
 {
- "data": "2026-11-30",
- "numero": 1,
+ "data": "2026-12-01",
+ "numero": 2,
  "destaque": {
   "kicker": "Feiras · Miami",
-  "titulo": "Miami abre nesta semana a feira mais disputada das Américas",
-  "texto": "A Art Basel Miami Beach reúne 272 expositores de mais de 40 países entre 4 e 6 de dezembro, com dias VIP em 2 e 3. A planta foi redesenhada: as galerias de primeira linha deixam de ficar num só bloco e passam a dividir o pavilhão com programas menores, numa área cerca de 12% mais compacta. O Zero 10, setor de arte digital, volta com 19 projetos, e a noite do Art Basel Awards acontece no dia 3.",
-  "leitura": "É o último grande termômetro do mercado antes da virada do ano. O que circula em Miami costuma pautar as conversas de colecionadores e arquitetos em janeiro.",
+  "titulo": "Começa a semana da arte em Miami, com a cidade inteira em cartaz",
+  "texto": "As feiras satélites abrem hoje antes da principal: Art Miami chega à 36ª edição com mais de 140 galerias de 25 países, a NADA reúne mais de 130 expositores no Ice Palace Studios e a Untitled e a Design Miami fazem suas prévias para convidados. A Art Basel Miami Beach recebe colecionadores nos dias 2 e 3 e abre ao público de 4 a 6 de dezembro, com 272 galerias. Fora dos pavilhões, os museus capricharam: o PAMM traz quase cem obras de Picasso, Klee e Matisse do Museum Berggruen, o ICA Miami faz a primeira panorâmica de Carroll Dunham em mais de 25 anos e o Faena ergue um globo espelhado gigante de Christopher Joshua Benton na praia.",
+  "leitura": "Para quem compra e para quem projeta, Miami funciona como vitrine do que vai circular nas casas e nos escritórios em 2027. Vale olhar também o Design Miami, que neste ano tem curadoria de Charlene Prempeh.",
   "fontes": [
    [
-    "Art Basel",
-    "https://www.artbasel.com/stories/art-basel-announces-exhibitors-and-a-reconfigured-showfloor-for-miami-beach-2026"
+    "Artsy",
+    "https://www.artsy.net/article/artsy-editorial-art-miami-art-week-2026"
    ],
    [
-    "Art Basel · Zero 10",
-    "https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026"
+    "Art Basel",
+    "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1"
+   ],
+   [
+    "Miami Living",
+    "https://www.miamilivingmagazine.com/post/best-events-miami-art-week-2026"
    ]
   ],
   "imagem": {
-   "arquivo": "img/artbasel.jpg",
-   "url": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_1600/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36-1.png",
-   "credito": "Imagem: Art Basel",
-   "alt": "Público circulando entre estandes da Art Basel Miami Beach"
+   "url": "https://d7hftxdivxxvm.cloudfront.net?height=630&quality=85&resize_to=fill&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2F3ehEOvgl9trt8Ygk9BnuTA%252FChristopherJoshuaBentonRendering%2B%25281%2529.jpg&width=1200",
+   "credito": "Christopher Joshua Benton, A Lore Supreme, 2026. © Christopher Joshua Benton. Courtesy of the artist and Faena Art (via Artsy)",
+   "alt": "Projeção do globo espelhado A Lore Supreme, de Christopher Joshua Benton, na praia do Faena"
   }
  },
  "leiloes": [
   {
-   "valor": "190,4",
+   "valor": "85,8",
    "un": "mi",
-   "titulo": "Van Gogh bate o próprio recorde",
-   "texto": "Châtaignier en fleurs (1890) foi vendido na Sotheby’s, em Nova York, acima da estimativa e da antiga marca do artista, de US$ 117,2 milhões em 2022. A venda foi mantida apesar de uma reivindicação de herdeiros.",
+   "titulo": "Kandinsky estabelece novo recorde",
+   "texto": "Betonte Ecken (1923) liderou a noite do século 20 na Christie's, em Nova York, no dia 17. O leilão somou US$ 627 milhões com taxas, bem acima dos US$ 471,7 milhões do ano passado, e marcou seis recordes de artista, entre eles Wifredo Lam e Fernando Botero.",
    "fontes": [
     [
-     "Jornal do Brasil",
-     "https://www.jb.com.br/caderno-b/2026/11/1061601-van-gogh-tem-tela-vendida-por-uss-1904-milhoes-em-leilao.html"
+     "The Art Newspaper",
+     "https://theartnewspaper.com/2026/11/18/kandinsky-record-and-a-trove-consigned-by-jeff-koons-buoy-christies-solid-20th-century-evening-sale-in-new-york"
     ]
    ],
    "imagem": {
-    "arquivo": "img/vangogh.jpg",
-    "url": "https://midias.jb.com.br/_midias/jpg/2026/11/19/tela_chataignier-1188032.jpg?6aff5a2d47191",
-    "credito": "Foto: reprodução / Jornal do Brasil",
-    "alt": "Châtaignier en fleurs, de Van Gogh"
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/d8fdc436103f4b1b23f98536bac2188ca87a8a83-1584x990.jpg?rect=0,20,1584,950&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credito": "Imagem: reprodução / The Art Newspaper",
+    "alt": "Leiloeiro da Christie's durante a venda de Betonte Ecken, de Kandinsky"
    }
   },
   {
-   "valor": "15,1",
+   "valor": "378,7",
    "un": "mi",
-   "titulo": "Kusama: novo teto para a artista",
-   "texto": "Uma tela vermelha da série Infinity Net, No. 3P.B. (1960), foi arrematada na Sotheby’s após quatro minutos de disputa por telefone. O recorde anterior, de 2022, era de US$ 10,5 milhões.",
+   "titulo": "Sotheby's abre a temporada com recorde de Kusama",
+   "texto": "Na noite de 16 de novembro, a casa somou US$ 378,7 milhões em dois leilões. A tela No. 3P.B., de Yayoi Kusama, chegou a US$ 15 milhões, e a coleção Baum vendeu todos os 24 lotes, liderada por Joan Mitchell.",
    "fontes": [
     [
-     "Folha de Pernambuco",
-     "https://www.folhape.com.br/cultura/pintura-de-yayoi-kusama-atinge-valor-recorde-de-us-151-milhoes-na/524773/"
+     "The Art Newspaper",
+     "https://theartnewspaper.com/2026/11/16/yayoi-kusama-sets-15m-auction-record-as-sothebys-opens-new-york-mega-sales"
     ]
    ],
    "imagem": {
-    "arquivo": "img/kusama.jpg",
-    "url": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/11/capturar_47.jpg",
-    "credito": "Foto: Sotheby's/Divulgação",
-    "alt": "Pintura vermelha da série Infinity Net, de Yayoi Kusama"
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/5d7526c019560ba67f160f7a7569b334d9399973-4000x2667.jpg?rect=0,134,4000,2400&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credito": "Courtesy Sotheby's / The Art Newspaper",
+    "alt": "Leilão da pintura No. 3P.B., de Yayoi Kusama, na Sotheby's"
    }
   },
   {
-   "valor": "2,8",
-   "un": "bi",
-   "titulo": "A temporada de novembro em Nova York",
-   "texto": "Sotheby’s, Christie’s e Phillips projetaram cerca de US$ 2,8 bilhões para a temporada de outono, aproximadamente US$ 600 milhões acima de novembro de 2025 — sinal de que o mercado de topo voltou a respirar.",
+   "valor": "255,8",
+   "un": "mi",
+   "titulo": "Hong Kong passa de HK$ 2 bilhões no outono",
+   "texto": "As vendas principais de Sotheby's, Christie's e Phillips entre 28 e 30 de setembro superaram HK$ 2 bilhões, ante HK$ 1,3 bilhão na primavera. A Sotheby's teve 91% dos lotes vendidos e cinco recordes de artista.",
    "fontes": [
     [
-     "BP Money",
-     "https://bpmoney.com.br/economia/internacional-economia/leiloes-arte-nova-york-28-bilhoes-disputa-van-gogh/"
+     "South China Morning Post",
+     "https://www.scmp.com/lifestyle/arts/article/3369448/hong-kong-autumn-2026-art-auctions-top-hk2-billion-kusama-works-get-cool-reception"
     ]
    ],
    "imagem": {
-    "arquivo": "img/temporada-ny.jpg",
-    "url": "https://uploads.bpmoney.com.br/2026/11/UK5UX5U6ID23REFBSFO7XQR35U.jpg",
-    "credito": "Imagem: reprodução / BP Money",
-    "alt": "Pintura de Van Gogh usada na reportagem da BP Money"
+    "url": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/10/01/367d6f57-c363-400f-8f16-187416937012_8bbd6ee8.jpg?itok=7_6FTI0d&v=1790856968",
+    "credito": "Photo: Sotheby's",
+    "alt": "Chatte et chaton (1932), de Foujita, vendida na Sotheby's de Hong Kong"
    }
   }
  ],
  "brasil": [
+  {
+   "tag": "São Paulo",
+   "titulo": "Instituto Tomie Ohtake faz 25 anos com a maior mostra da artista",
+   "texto": "“Tomie Ohtake – O sol daqui” reúne cerca de 150 itens, cerca de cem deles pinturas, organizados por década ao longo de mais de seis décadas de produção, com cartas, fotos e estudos do ateliê. A curadoria é coletiva, de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo. Entrada gratuita, de terça a domingo, até 21 de fevereiro.",
+   "fontes": [
+    [
+     "Jornal do Brasil",
+     "https://www.jb.com.br/caderno-b/2026/11/1061568-instituto-tomie-ohtake-comemora-25-anos-com-exposicao-sobre-tomie-ohtake.html"
+    ],
+    [
+     "Catraca Livre",
+     "https://catracalivre.com.br/gira/instituto-tomie-ohtake-abre-grande-retrospectiva-gratuita-da-artista-em-celebracao-aos-seus-25-anos/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://midias.jb.com.br/_midias/jpg/2026/11/16/tomie_ohtake-1187066.jpg?6afb26db77e7e",
+    "credito": "Foto: Instituto Tomie Ohtake",
+    "alt": "A artista Tomie Ohtake"
+   }
+  },
+  {
+   "tag": "Belo Horizonte",
+   "titulo": "Grandes formatos no Museu Inimá de Paula",
+   "texto": "A exposição “Arte em Grandes Formatos”, no Centro de BH, fica em cartaz até 24 de janeiro de 2027 — boa pauta para quem pensa obra em escala de parede.",
+   "fontes": [
+    [
+     "Itatiaia",
+     "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/inima.jpg",
+    "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg",
+    "credito": "Foto: Vitor Camarano/Museu Inimá de Paula",
+    "alt": "Sala da exposição Arte em Grandes Formatos"
+   }
+  },
+  {
+   "tag": "Minas Gerais",
+   "titulo": "Inhotim encerra o ano dos seus 20 anos",
+   "texto": "Apontado pelo The New York Times como o único destino brasileiro para visitar em 2026, o instituto em Brumadinho abriu o calendário comemorativo com a primeira panorâmica de Dalton Paula e programou uma retrospectiva das duas décadas.",
+   "fontes": [
+    [
+     "Elle",
+     "https://elle.com.br/cultura/inhotim-20-anos"
+    ]
+   ],
+   "imagem": {
+    "arquivo": "img/inhotim.jpg",
+    "url": "https://images.elle.com.br/2026/04/aberturas_abril_inhotim-icaro_moreno-6-1240x1680.jpg",
+    "credito": "Detalhe de Contraplano, de Lais Myrrha · Foto: Icaro Moreno",
+    "alt": "Vista da paisagem de Inhotim através de obra de Lais Myrrha"
+   }
+  },
   {
    "tag": "Arquitetura e interiores",
    "titulo": "CASACOR chega aos 40 anos com novos patrocinadores",
@@ -104,98 +158,61 @@
     "credito": "Imagem: reprodução / ABC da Comunicação",
     "alt": "Convidados do Eixos CASACOR 2027"
    }
-  },
-  {
-   "tag": "Minas Gerais",
-   "titulo": "Inhotim encerra o ano dos seus 20 anos",
-   "texto": "Apontado pelo The New York Times como o único destino brasileiro para visitar em 2026, o instituto em Brumadinho abriu o calendário comemorativo com a primeira panorâmica de Dalton Paula e programou uma retrospectiva das duas décadas.",
-   "fontes": [
-    [
-     "Elle",
-     "https://elle.com.br/cultura/inhotim-20-anos"
-    ]
-   ],
-   "imagem": {
-    "arquivo": "img/inhotim.jpg",
-    "url": "https://images.elle.com.br/2026/04/aberturas_abril_inhotim-icaro_moreno-6-1240x1680.jpg",
-    "credito": "Detalhe de Contraplano, de Lais Myrrha · Foto: Icaro Moreno",
-    "alt": "Vista da paisagem de Inhotim através de obra de Lais Myrrha"
-   }
-  },
-  {
-   "tag": "Belo Horizonte",
-   "titulo": "Grandes formatos no Museu Inimá de Paula",
-   "texto": "A exposição “Arte em Grandes Formatos”, no Centro de BH, fica em cartaz até 24 de janeiro de 2027 — boa pauta para quem pensa obra em escala de parede.",
-   "fontes": [
-    [
-     "Itatiaia",
-     "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
-    ]
-   ],
-   "imagem": {
-    "arquivo": "img/inima.jpg",
-    "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg",
-    "credito": "Foto: Vitor Camarano/Museu Inimá de Paula",
-    "alt": "Sala da exposição Arte em Grandes Formatos"
-   }
-  },
-  {
-   "tag": "Internacional",
-   "titulo": "São Paulo será a cidade convidada da Bienal de Bogotá",
-   "texto": "A capital paulista foi confirmada como convidada de honra da Bienal Internacional de Arte y Ciudad de Bogotá, em setembro de 2027.",
-   "fontes": [
-    [
-     "Prefeitura de São Paulo",
-     "https://prefeitura.sp.gov.br/web/butanta/w/capital-%C3%A9-anunciada-cidade-convidada-de-honra-da-bienal-de-arte-y-ciudad-de-bogot%C3%A1-2027"
-    ]
-   ]
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Arquitetura de museu",
-  "titulo": "Lina Bo Bardi, cavaletes de cristal",
-  "ano": "MASP, 1968",
-  "texto": "Na sede da Avenida Paulista, Lina tirou as pinturas das paredes e as suspendeu em placas de vidro sobre blocos de concreto, espalhadas pelo salão aberto. O verso de cada obra trazia a ficha técnica — a etiqueta virava parte da experiência. Uma lição que todo arquiteto que expõe arte em casa reconhece: a obra precisa de ar à sua volta.",
-  "imagem": {
-   "arquivo": "img/lina.jpg",
-   "url": "https://static.designboom.com/wp-content/uploads/2024/06/lina-bo-bardi-designboom-full-2.jpg",
-   "credito": "Acervo em Transformação, MASP · imagem: cortesia do museu / designboom",
-   "alt": "Pinturas do acervo do MASP expostas nos cavaletes de cristal"
-  },
+  "k": "Referência do dia · Arquitetura",
+  "titulo": "Lina Bo Bardi, SESC Pompeia",
+  "ano": "São Paulo, 1977–1986",
+  "texto": "Em vez de demolir as fábricas dos anos 1920 que ocupavam o terreno, Lina manteve os galpões de concreto e tijolo e os transformou em biblioteca, teatro, oficinas e área de exposições, com um espelho d'água de seixos que lembra o rio São Francisco. Do outro lado, três torres de concreto bruto ligadas por passarelas aéreas abrigam o esporte, com janelas recortadas como buracos na parede. Neste ano, o espelho d'água ganhou réplica numa mostra sobre a arquiteta em Xangai. Uma aula de como reaproveitar sem apagar a história.",
   "fontes": [
    [
-    "designboom",
-    "https://www.designboom.com/art/story-lina-bo-bardi-legendary-glass-easels-venice-art-biennale-06-04-2024/"
+    "Twentieth Century Society",
+    "https://c20society.org.uk/building-of-the-month/sesc-pompeia-sao-paulo-brazil"
+   ],
+   [
+    "Dezeen",
+    "https://www.dezeen.com/2026/08/19/lina-bo-bardi-exhibition-open-architecture-shanghai/"
    ]
-  ]
+  ],
+  "imagem": {
+   "url": "https://c20society.org.uk/wp-content/uploads/2021/02/Image-1-PM.jpg",
+   "credito": "© Paulisson Miura/Flickr. CC BY 2.0",
+   "alt": "Torres de concreto e passarelas do SESC Pompeia"
+  }
  },
  "fotografia": {
-  "titulo": "Sony World Photography Awards chega à 20ª edição",
-  "texto": "O maior concurso aberto de fotografia do mundo é gratuito e recebe inscrições até janeiro. A edição de aniversário traz uma nova categoria, Animal Portraits, e permite concorrer ao mesmo tempo nas competições de imagem única e de séries. O vencedor geral de Single Image leva US$ 5 mil; o Photographer of the Year ganha uma individual em Londres no ano seguinte.",
+  "titulo": "LensCulture Art Photography Awards fecha inscrições em 16 de dezembro",
+  "texto": "Voltado à fotografia autoral, o concurso aceita trabalho conceitual, experimental, analógico e sem câmera. A primeira imagem avulsa é gratuita. Os prêmios somam US$ 10 mil (US$ 3.500 para a melhor série e US$ 2.000 para a melhor imagem única), e os vencedores expõem em Londres durante a Photo London 2027. O júri inclui nomes da Tate Modern, do Getty Museum e da Photographers' Gallery.",
   "prazos": [
    [
-    "Single Image e Youth",
-    "05 jan · 16h GMT"
+    "LensCulture Art Photography Awards",
+    "16 dez 2026"
    ],
    [
-    "Series (antiga Professional)",
-    "12 jan · 16h GMT"
+    "Sony World Photography Awards · Single Image",
+    "05 jan 2027"
    ],
    [
-    "Julgamento",
-    "06 a 31 jan"
+    "Fine Art Photography Awards",
+    "14 fev 2027"
    ]
   ],
   "fontes": [
    [
-    "PetaPixel",
-    "https://petapixel.com/2026/09/24/15-photos-to-inspire-you-to-enter-the-sony-world-photography-awards-2027/"
+    "LensCulture",
+    "https://www.lensculture.com/photo-competitions/art-photography-awards"
    ],
    [
-    "World Photography Organisation",
-    "https://www.worldphoto.org/pro"
+    "All About Photo",
+    "https://www.all-about-photo.com/photography-contest/5551/fine-art-photography-awards-2027"
    ]
-  ]
+  ],
+  "imagem": {
+   "url": "https://images.lensculture.com/image/184e7701-ee0a-46c5-ca4c-031f9baea400/large",
+   "credito": "Imagem: reprodução / LensCulture",
+   "alt": "Imagem de divulgação do LensCulture Art Photography Awards"
+  }
  },
  "agenda": [
   [
@@ -214,6 +231,16 @@
    "Aberta ao público até 6 de dezembro"
   ],
   [
+   "2026-12-06",
+   "Art Miami e CONTEXT · último dia",
+   "One Herald Plaza, Miami"
+  ],
+  [
+   "2026-12-16",
+   "LensCulture Art Photography Awards",
+   "Prazo final de inscrição"
+  ],
+  [
    "2027-01-05",
    "Sony World Photography Awards · Single Image",
    "Prazo final, inscrição gratuita"
@@ -229,14 +256,14 @@
    "Último dia no Museu Inimá de Paula, BH"
   ],
   [
-   "2027-02-01",
-   "D3 · Rituais do Morar",
-   "Fevereiro, São Paulo · data exata a confirmar"
+   "2027-02-14",
+   "Fine Art Photography Awards",
+   "Prazo final de inscrição"
   ],
   [
-   "2027-09-01",
-   "Bienal de Arte y Ciudad de Bogotá",
-   "Setembro · São Paulo como convidada de honra"
+   "2027-02-21",
+   "Tomie Ohtake – O sol daqui",
+   "Último dia no Instituto Tomie Ohtake, SP"
   ]
  ]
 }
