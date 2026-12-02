@@ -155,6 +155,8 @@ a{color:inherit}button{font:inherit;color:inherit}
 .ag .t{font-weight:750;font-size:20px;line-height:1.15;text-transform:lowercase;letter-spacing:-.01em}
 .ag .p{color:var(--mute);font-size:15px;margin-top:4px}
 .ag .cd{white-space:nowrap;color:var(--mute)}.ag .cd.hot{color:var(--acc);font-weight:500}
+.ag li>a.go{display:contents;color:inherit;text-decoration:none}.ag li:has(a.go){cursor:pointer}.ag li:has(a.go):hover .t{color:var(--acc)}.ag .t .ar,.col .t .ar{font-weight:400;opacity:.55;margin-left:.25em}
+a.col{color:inherit;text-decoration:none}a.col:hover .t{text-decoration:underline;text-underline-offset:3px}
 
 .nl{background:var(--acc);color:var(--acc-ink);margin-top:clamp(60px,8vw,120px)}
 .nl .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end;padding-block:clamp(44px,6vw,96px)}
@@ -436,11 +438,11 @@ function render(){
  $('#obra').textContent=`obra generativa ao vivo · edição ${String(E.numero).padStart(3,'0')}`;
 
  const L=E.destaque||{};const lead=reg({cat:L.kicker||'destaque',titulo:L.titulo,texto:L.texto,leitura:L.leitura,fontes:L.fontes,imagem:L.imagem});
- const ag=(E.agenda||[]).map(([iso,t,p])=>({iso,t,p,...days(iso)})).filter(a=>a.n>=0).sort((a,b)=>a.x-b.x);
+ const ag=(E.agenda||[]).map(([iso,t,p,u])=>({iso,t,p,u:(typeof u==='string'&&/^https:\/\/\S+$/.test(u))?u:'',...days(iso)})).filter(a=>a.n>=0).sort((a,b)=>a.x-b.x);
  const next=ag.slice(0,3),rest=ag.slice(3);
  $('#band').innerHTML=`<div class="lead rv"><span class="live mono">esta semana</span><h1>${esc(lead.titulo)}</h1><p>${esc(lead.texto)}</p>
   <button type="button" class="btn" data-id="${lead.id}">ler a matéria <span aria-hidden="true">→</span></button></div>`+
-  next.map(a=>`<div class="col rv"><span class="mono">${pad(a.x.getDate())}.${pad(a.x.getMonth()+1)} · próximos dias</span><span class="t">${esc(a.t)}</span><span class="p">${esc(a.p)}</span><span class="cd">${esc(when(a.n,approx(a.p)))}</span></div>`).join('');
+  next.map(a=>{const tg=a.u?'a':'div',at=a.u?` href="${esc(a.u)}" target="_blank" rel="noopener"`:'';return `<${tg} class="col rv"${at}><span class="mono">${pad(a.x.getDate())}.${pad(a.x.getMonth()+1)} · próximos dias</span><span class="t">${esc(a.t)}${a.u?'<span class="ar">↗</span>':''}</span><span class="p">${esc(a.p)}</span><span class="cd">${esc(when(a.n,approx(a.p)))}</span></${tg}>`}).join('');
 
  const LI=L.imagem||{},hsrc=[LI.arquivo,LI.url].find(x=>typeof x==='string'&&/^(img\/[\w.\-\/]+|https:\/\/\S+)$/.test(x));
  if(hsrc){const h=$('.hero');h.classList.add('photo');const img=document.createElement('img');img.className='hp';img.alt=LI.alt||lead.titulo;img.src=hsrc;
@@ -468,7 +470,8 @@ function render(){
 
  const list=rest.length?rest:ag;
  $('#ag').innerHTML=list.map(a=>{const ap=approx(a.p);const lbl=ap?`${MES[a.x.getMonth()]} ${String(a.x.getFullYear()).slice(2)}`:`${pad(a.x.getDate())} ${MES[a.x.getMonth()]}`;const w=when(a.n,ap);
-  return `<li class="rv"><span class="d">${esc(lbl)}</span><div class="b"><div class="t">${esc(a.t)}</div><div class="p">${esc(a.p)}</div></div><span class="cd mono${a.n<=10&&!ap?' hot':''}">${esc(w)}</span></li>`}).join('')||'<li><span class="p">Sem eventos futuros nesta edição.</span></li>';
+  const inner=`<span class="d">${esc(lbl)}</span><div class="b"><div class="t">${esc(a.t)}${a.u?'<span class="ar">↗</span>':''}</div><div class="p">${esc(a.p)}</div></div><span class="cd mono${a.n<=10&&!ap?' hot':''}">${esc(w)}</span>`;
+  return `<li class="rv">${a.u?`<a class="go" href="${esc(a.u)}" target="_blank" rel="noopener" title="Abrir a fonte em nova aba">${inner}</a>`:inner}</li>`}).join('')||'<li><span class="p">Sem eventos futuros nesta edição.</span></li>';
 }
 
 /* ---------- íris (fotografia) ---------- */
