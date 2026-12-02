@@ -401,8 +401,9 @@ function cover(key){
 const IT={};let nObra=0;
 function reg(o){o.id='i'+Object.keys(IT).length;o.no=++nObra;IT[o.id]=o;return o}
 const fontes=f=>(Array.isArray(f)&&f.length)?'<div class="src mono">fonte: '+f.map(([n,u])=>/^https?:/.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n)).join(' · ')+'</div>':'';
-function media(o){const im=o.imagem||{};const ok=x=>typeof x==='string'&&/^(img\/[\w.\-\/]+|https:\/\/\S+)$/.test(x);const a=ok(im.arquivo)?im.arquivo:'',u=ok(im.url)?im.url:'',src=a||u;
- if(src)return `<img src="${esc(src)}" alt="${esc(im.alt||o.titulo)}" data-fb="${esc(o.titulo)}" data-no="${o.no}"${a&&u?` data-u2="${esc(u)}"`:''}>`+(im.credito?`<span class="cr">${esc(im.credito)}</span>`:'');
+const px=x=>/^https:\/\//.test(x||'')?'/api/img?u='+encodeURIComponent(x):x;
+function media(o){const im=o.imagem||{};const ok=x=>typeof x==='string'&&/^(img\/[\w.\-\/]+|https:\/\/\S+)$/.test(x);const a=ok(im.arquivo)?im.arquivo:'',u=ok(im.url)?im.url:'',src=a||px(u),u2=a?px(u):u;
+ if(src)return `<img src="${esc(src)}" alt="${esc(im.alt||o.titulo)}" data-fb="${esc(o.titulo)}" data-no="${o.no}"${u&&u2!==src?` data-u2="${esc(u2)}"`:''}>`+(im.credito?`<span class="cr">${esc(im.credito)}</span>`:'');
  const cv=cover(o.titulo);return cv.svg+`<span class="no">obra nº ${pad(o.no)} · ${esc(cv.style)}</span>`}
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG'||t.dataset.fb==null)return;if(t.dataset.u2){const u=t.dataset.u2;delete t.dataset.u2;t.src=u;return}
  const cv=cover(t.dataset.fb),w=t.parentElement;if(!w)return;const cr=w.querySelector('.cr');if(cr)cr.remove();t.insertAdjacentHTML('afterend',cv.svg+`<span class="no">obra nº ${pad(+t.dataset.no||0)} · ${esc(cv.style)}</span>`);t.remove()},true);
@@ -444,9 +445,9 @@ function render(){
   <button type="button" class="btn" data-id="${lead.id}">ler a matéria <span aria-hidden="true">→</span></button></div>`+
   next.map(a=>{const tg=a.u?'a':'div',at=a.u?` href="${esc(a.u)}" target="_blank" rel="noopener"`:'';return `<${tg} class="col rv"${at}><span class="mono">${pad(a.x.getDate())}.${pad(a.x.getMonth()+1)} · próximos dias</span><span class="t">${esc(a.t)}${a.u?'<span class="ar">↗</span>':''}</span><span class="p">${esc(a.p)}</span><span class="cd">${esc(when(a.n,approx(a.p)))}</span></${tg}>`}).join('');
 
- const LI=L.imagem||{},hsrc=[LI.arquivo,LI.url].find(x=>typeof x==='string'&&/^(img\/[\w.\-\/]+|https:\/\/\S+)$/.test(x));
+ const LI=L.imagem||{},hsrc=px([LI.arquivo,LI.url].find(x=>typeof x==='string'&&/^(img\/[\w.\-\/]+|https:\/\/\S+)$/.test(x)));let htry=[px(LI.url),LI.url].filter((x,i,a)=>x&&x!==hsrc&&a.indexOf(x)===i);
  if(hsrc){const h=$('.hero');h.classList.add('photo');const img=document.createElement('img');img.className='hp';img.alt=LI.alt||lead.titulo;img.src=hsrc;
-  img.addEventListener('error',()=>{if(LI.url&&img.src!==LI.url&&hsrc!==LI.url){img.src=LI.url;return}img.remove();h.classList.remove('photo');$('#obra').textContent='obra generativa ao vivo';fl=fl||flow()});
+  img.addEventListener('error',()=>{if(htry.length){img.src=htry.shift();return}img.remove();h.classList.remove('photo');$('#obra').textContent='obra generativa ao vivo';fl=fl||flow()});
   h.insertBefore(img,h.firstChild);$('#flow').style.display='none';$('#obra').textContent=LI.credito?LI.credito:'';$('.hero .cap span:last-child').textContent=lead.cat||''}
  const lots=(E.leiloes||[]).map(l=>reg({cat:'mercado',src:(l.fontes&&l.fontes[0]||[])[0],valor:l.valor,un:l.un,titulo:l.titulo,texto:l.texto,fontes:l.fontes,imagem:l.imagem}));
  const tapeItems=[...lots.map(l=>`${esc(l.titulo)}<b>US$ ${esc(l.valor)} ${esc(l.un)}</b>`),...ag.slice(0,4).map(a=>`${esc(a.t)}<b>${esc(when(a.n,approx(a.p)))}</b>`)];
@@ -460,9 +461,9 @@ function render(){
 
  const R=E.referencia||{};
  $('#ref').innerHTML=`<div><span class="mono">${esc(R.k)}</span><h2>${esc(R.titulo)}</h2><div class="yr">${esc(R.ano)}</div></div><div><p>${esc(R.texto)}</p>${fontes(R.fontes)}</div>`;
- const RI=R.imagem||{},rs=[RI.arquivo,RI.url].find(x=>typeof x==='string'&&/^(img\/[\w.\-\/]+|https:\/\/\S+)$/.test(x));
+ const RI=R.imagem||{},rs=px([RI.arquivo,RI.url].find(x=>typeof x==='string'&&/^(img\/[\w.\-\/]+|https:\/\/\S+)$/.test(x)));let rtry=[px(RI.url),RI.url].filter((x,i,a)=>x&&x!==rs&&a.indexOf(x)===i);
  if(rs){const f=document.createElement('div');f.className='ph2 rv';f.innerHTML=`<img alt="${esc(RI.alt||R.titulo)}" src="${esc(rs)}">`+(RI.credito?`<span class="cr">${esc(RI.credito)}</span>`:'');
-  const sc=$('#scene');sc.style.display='none';sc.after(f);f.querySelector('img').addEventListener('error',()=>{if(RI.url&&rs!==RI.url&&!f.dataset.t){f.dataset.t=1;f.querySelector('img').src=RI.url;return}f.remove();sc.style.display=''})}
+  const sc=$('#scene');sc.style.display='none';sc.after(f);f.querySelector('img').addEventListener('error',()=>{if(rtry.length){f.querySelector('img').src=rtry.shift();return}f.remove();sc.style.display=''})}
 
  const F=E.fotografia||{};
  $('#ph').innerHTML=`<div class="rv">${aperture()}</div><div class="rv"><span class="mono" style="color:var(--mute)">concurso aberto</span><h3>${esc(F.titulo)}</h3><p>${esc(F.texto)}</p>
