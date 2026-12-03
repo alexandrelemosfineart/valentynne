@@ -1,85 +1,149 @@
 {
- "data": "2026-12-02",
- "numero": 3,
+ "data": "2026-12-03",
+ "numero": 4,
  "destaque": {
   "kicker": "Feiras · Miami",
-  "titulo": "Art Basel Miami Beach abre menor e com novo percurso",
-  "texto": "A feira recebe hoje e amanhã os convidados VIP no Miami Beach Convention Center e abre ao público de 4 a 6 de dezembro. São 272 expositores de mais de 40 países, mas o setor principal, Galleries, caiu de 226 para 204 galerias, e a área ocupada encolheu cerca de 12%. A planta foi redesenhada sob a direção de Bridget Finn: as cinco praças de descanso viraram quatro, maiores, e os setores Survey, Positions e Nova passaram para o lado leste, num percurso que vai da obra histórica à produção dos últimos três anos. O setor digital Zero 10 faz sua maior apresentação, a coletiva \"Generation\". Finn resume a proposta como reintroduzir \"momentos de descoberta\" ao longo da feira.",
-  "leitura": "Menos estandes significa curadoria mais apertada: o que chegar ao pavilhão passou por um filtro mais rigoroso. Para quem compra, o percurso cronológico facilita comparar preços entre gerações; para quem projeta, vale reservar tempo à instalação Elliptical Sky Plane, de James Turrell, montada do lado de fora do centro de convenções.",
+  "titulo": "Primeiro dia da Art Basel Miami Beach tem vendas de até US$ 6 milhões",
+  "texto": "A pré-estreia para convidados, ontem, no Miami Beach Convention Center, teve o negócio mais alto numa pintura de Joan Miró de 1944, vendida por US$ 6 milhões. A Hauser & Wirth fechou Q5 (2020), de Mark Bradford, por US$ 3,5 milhões, e uma tela recente de George Condo saiu por cerca do mesmo valor. A White Cube vendeu obras de Julie Mehretu e Tracey Emin acima de US$ 2 milhões cada, um El Anatsui por US$ 1,9 milhão e um Damien Hirst por US$ 1,5 milhão. Na faixa intermediária, as dez pinturas de Emil Sands, a partir de US$ 24 mil, esgotaram antes do meio-dia. A Mendes Wood DM leva Crisálida, primeira escultura em bronze de Rosana Paulino, criada para o Pavilhão do Brasil na Bienal de Veneza. A feira abre ao público de amanhã a domingo.",
+  "leitura": "O topo ficou abaixo do de 2025, quando um Richter de US$ 5,5 milhões liderava e vários lotes passavam de US$ 3 milhões; desta vez o movimento veio da faixa até US$ 60 mil, com obras de artistas mais jovens vendidas no primeiro dia. Para colecionadores, é sinal de que preço bem calibrado ainda fecha negócio rápido; para galerias, de que a curadoria mais enxuta da feira favoreceu estandes com obras novas.",
   "fontes": [
    [
-    "Whitewall",
-    "https://whitewall.art/art/bridget-finn-interview-whitewaller-miami-beach-2026/"
+    "Miami Herald (via Yahoo News)",
+    "https://www.yahoo.com/news/articles/art-basel-miami-beach-debuts-212615608.html"
    ],
    [
-    "Art Basel",
-    "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach"
+    "FAD Magazine",
+    "https://fadmagazine.com/2026/11/22/art-basel-miami-beach-2026-highlights/"
    ],
    [
-    "The Brief (via The Art Newspaper)",
-    "https://www.thebrief.news/en/standard/article/48805/art-basel-miami-beach-opens-smaller-and-reshuffled-for-2026"
+    "Observer (via P·P·O·W), sobre 2025",
+    "https://ppowgallery.com/index.php/news/art-basel-miami-beach-opens-strong-as-market-confidence-meets-curatorial-risk"
    ]
   ],
   "imagem": {
-   "url": "https://whitewall.art/wp-content/uploads/2026/11/Bridget-Finn-courtesy-of-Art-Basel.jpg",
-   "credito": "Bridget Finn, courtesy of Art Basel (via Whitewall)",
-   "alt": "Retrato de Bridget Finn, diretora da Art Basel Miami Beach"
+   "url": "https://fadmagazine.com/wp-content/uploads/Print_approx_21_x_14_cm_2022_10_25_AB_jackman_46_HiRes.jpg",
+   "credito": "Art Basel Miami Beach General Impressions. Courtesy of Art Basel (via FAD Magazine)",
+   "alt": "Visitantes nos corredores da Art Basel Miami Beach"
   }
  },
  "leiloes": [
   {
-   "valor": "2,03",
-   "un": "bi",
-   "titulo": "Novembro em Nova York tem o melhor total desde 2022",
-   "texto": "As vendas noturnas da temporada somaram US$ 2,03 bilhões, alta de 7,5% sobre 2025. A Sotheby's ficou com 57% do total, cerca de US$ 1,16 bilhão. O lance, porém, foi seletivo: nas vendas de vários proprietários, os martelos pararam em média em 69% da estimativa alta, ante cerca de 80% um ano antes.",
-   "fontes": [
-    [
-     "USA Art News (dados ARTnews)",
-     "https://usaartnews.com/auctions/november-auction-sales-hit-203-billion-highest-since-2022/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://usaartnews.com/wp-content/uploads/2026/11/november-auction-sales-hit-203-billion-highest-since-2022-0.webp",
-    "credito": "Imagem: ARTnews (via USA Art News)",
-    "alt": "Sala de leilão em Nova York durante a temporada de novembro"
-   }
-  },
-  {
-   "valor": "44,6",
+   "valor": "16",
    "un": "mi",
-   "titulo": "Cabeça de Modigliani lidera a noite da Phillips",
-   "texto": "Tête (1911-1912), escultura em calcário, saiu por US$ 44,6 milhões com taxas, acima da estimativa de US$ 28 a 35 milhões. O leilão de 17 de novembro somou US$ 104,4 milhões, 55% a mais que no ano anterior, com David Hockney a US$ 12,2 milhões e Calder a US$ 7,5 milhões.",
+   "titulo": "Terrina de Meissonnier vira a prata mais cara já leiloada",
+   "texto": "A terrina Luís XV em forma de concha, feita em Paris entre 1734 e 1736 por Juste-Aurèle Meissonnier para o duque de Kingston, saiu por £ 12,1 milhões com taxas (cerca de US$ 16 milhões) na Christie's de Londres, em 1º de dezembro, o dobro da estimativa máxima de £ 6 milhões. Supera o recorde de US$ 10,4 milhões de 1996; o leilão somou £ 24,2 milhões.",
    "fontes": [
     [
      "The Art Newspaper",
-     "https://theartnewspaper.com/2026/11/18/modigliani-heads-phillipss-new-york-evening-sale-at-446m"
+     "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%C2%A3121m"
+    ],
+    [
+     "Artnet News",
+     "https://news.artnet.com/market/christies-silver-soup-tureen-meissonnier-auction-record-2844151"
     ]
    ],
    "imagem": {
-    "url": "https://cdn.sanity.io/images/cxgd3urn/production/3b9b9e5e0d4fcaf65b7e14ef8a6a206677e06464-11648x8736.jpg?rect=0,874,11648,6989&w=1200&h=720&q=85&fit=crop&auto=format",
-    "credito": "Courtesy Phillips (via The Art Newspaper)",
-    "alt": "Escultura Tête, de Amedeo Modigliani, no leilão da Phillips"
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/258c18f84aac3bdffe4dc4bb8c2a224c988a449e-4000x3081.jpg?rect=0,341,4000,2400&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credito": "Courtesy Christie's (via The Art Newspaper)",
+    "alt": "Terrina de prata em forma de concha de Juste-Aurèle Meissonnier"
    }
   },
   {
-   "valor": "190,4",
+   "valor": "25",
    "un": "mi",
-   "titulo": "Van Gogh puxa 20 recordes de artista no mês",
-   "texto": "Levantamento da Artsy reúne os recordes de novembro, encabeçados por Châtaigniers en fleurs (1890), de Van Gogh, na Sotheby's. A lista inclui Sam Francis (US$ 17,1 milhões), Aaron Douglas (US$ 14,5 milhões) e os latino-americanos Wifredo Lam (US$ 11,6 milhões) e Fernando Botero (US$ 5,2 milhões).",
+   "titulo": "Sotheby's dedica leilão inteiro aos Lalanne",
+   "texto": "Les Lalanne: Beyond Imagination, primeiro leilão de vários proprietários só com Claude e François-Xavier Lalanne, acontece em 8 de dezembro no edifício Breuer, em Nova York, com estimativa conjunta de cerca de US$ 25 milhões. O Gorille de Sûreté I, de François-Xavier, é avaliado em US$ 8 a 12 milhões; a exposição pública vai até 7 de dezembro.",
    "fontes": [
     [
-     "Artsy",
-     "https://www.artsy.net/article/artsy-editorial-20-new-artist-auction-records-set-november-2026"
+     "Galerie Magazine",
+     "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
+    ],
+    [
+     "ELLE Decor (via Yahoo)",
+     "https://www.yahoo.com/lifestyle/articles/landmark-lalanne-sale-heading-sotheby-180715483.html"
+    ],
+    [
+     "Sotheby's",
+     "https://www.sothebys.com/en/digital-catalogues/les-lalanne-beyond-imagination"
     ]
    ],
    "imagem": {
-    "url": "https://d7hftxdivxxvm.cloudfront.net?height=630&quality=85&resize_to=fill&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FoxnmoMeV62uz0uve4deKuQ%252FVan%2BGogh%2BHandlers%2B_1500x1000.jpg&width=1200",
-    "credito": "Courtesy of Sotheby's (via Artsy)",
-    "alt": "Châtaigniers en fleurs, de Van Gogh, apresentada na Sotheby's"
+    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/Francois-Xavier-Lalanne-Three-Mouton-de-Pierre-and-Two-Agneau.jpg.jpg",
+    "credito": "François-Xavier Lalanne, Three Mouton de Pierre and Two Agneau. Photo: Courtesy of Sotheby's (via Galerie Magazine)",
+    "alt": "Esculturas de carneiros de François-Xavier Lalanne"
+   }
+  },
+  {
+   "valor": "85,8",
+   "un": "mi",
+   "titulo": "Kandinsky bate recorde na noite de US$ 627 milhões da Christie's",
+   "texto": "Betonte Ecken (1922-23) foi arrematada por US$ 85,8 milhões com taxas, recorde para Wassily Kandinsky, acima da estimativa de US$ 60 a 80 milhões. A venda noturna de arte do século 20, em 17 de novembro em Nova York, somou US$ 627 milhões.",
+   "fontes": [
+    [
+     "The Art Newspaper",
+     "https://theartnewspaper.com/2026/11/18/kandinsky-record-and-a-trove-consigned-by-jeff-koons-buoy-christies-solid-20th-century-evening-sale-in-new-york"
+    ]
+   ],
+   "imagem": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/d8fdc436103f4b1b23f98536bac2188ca87a8a83-1584x990.jpg?rect=0,20,1584,950&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credito": "Imagem: reprodução / The Art Newspaper",
+    "alt": "Leiloeiro Adrien Meyer vende Betonte Ecken, de Kandinsky, na Christie's"
    }
   }
  ],
  "brasil": [
+  {
+   "tag": "Belo Horizonte",
+   "titulo": "Feira JUNTA abre sábado em Santa Tereza",
+   "texto": "A 15ª edição da feira de arte contemporânea ocupa a Galeria Mama Cadela nos dias 5, 6, 12 e 13 de dezembro, das 10h às 20h, com entrada gratuita. São cerca de 50 artistas, de pintura e gravura a vídeo e performance, com obras originais e prints em várias faixas de preço.",
+   "fontes": [
+    [
+     "Agenda BH",
+     "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://agendabh.com.br/wp-content/uploads/2026/12/unnamed-23-990x447.jpg",
+    "credito": "Imagem: reprodução / Agenda BH",
+    "alt": "Divulgação da feira JUNTA em Belo Horizonte"
+   }
+  },
+  {
+   "tag": "Belo Horizonte",
+   "titulo": "Bienal de São Paulo deixa o Palácio das Artes no domingo",
+   "texto": "A itinerância da 36ª Bienal, com cerca de 80 obras de 21 artistas, entre eles Maria Auxiliadora, Ming Smith e Nádia Taquary, termina no domingo, 6 de dezembro. Entrada gratuita, de terça a sábado das 9h30 às 21h e domingo das 17h às 21h.",
+   "fontes": [
+    [
+     "SouBH",
+     "https://soubh.uai.com.br/noticias/cultura/rascunho-automaticobienal-de-sao-paulo-reune-80-obras-no-palacio-das-artes-em-bh/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://soubh.uai.com.br/wp-content/uploads/2026/09/bienal.jpeg",
+    "credito": "Foto: Divulgação (via SouBH)",
+    "alt": "Obra da itinerância da 36ª Bienal de São Paulo no Palácio das Artes"
+   }
+  },
+  {
+   "tag": "São Paulo",
+   "titulo": "Instituto Tomie Ohtake reabre com retrospectiva da artista",
+   "texto": "Para celebrar 25 anos e a reforma do prédio, o instituto apresenta \"Tomie Ohtake – O sol daqui\", com mais de 100 obras de seis décadas em pintura, gravura e escultura, organizadas por década e ao lado de cartas, fotografias e estudos da casa-ateliê, muitos inéditos. Curadoria de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo; entrada gratuita, até 21 de fevereiro.",
+   "fontes": [
+    [
+     "Acessa.com",
+     "https://www.acessa.com/noticias/2026/11/344335-instituto-tomie-ohtake-celebra-25-anos-com-exposicao-especial.html"
+    ],
+    [
+     "Jornal do Brasil",
+     "https://www.jb.com.br/caderno-b/2026/11/1061568-instituto-tomie-ohtake-comemora-25-anos-com-exposicao-sobre-tomie-ohtake.html"
+    ]
+   ],
+   "imagem": {
+    "url": "https://www.acessa.com/_midias/jpg/2026/11/16/1050x700/1_fotografias_de_tomie_ohtake_desenhando_e_pintando_no_atelie_dec__1970_4-1052315.jpg",
+    "credito": "Imagem: reprodução / Acessa.com (Arte Instituto Tomie Ohtake/Divulgação)",
+    "alt": "Tomie Ohtake desenhando no ateliê, década de 1970"
+   }
+  },
   {
    "tag": "Rio de Janeiro",
    "titulo": "Gordon Parks chega ao CCBB Rio",
@@ -102,38 +166,6 @@
     "url": "https://neofeed.com.br/wp-content/uploads/2025/10/O-homem-invisivel-Harlem-Nova-York-1952-Foto-de-Gordon-Parks-Cortesia-%C2%A9-Fundacao-Gordon-Parks.webp",
     "credito": "O homem invisível, Harlem, Nova York, 1952. Foto: Gordon Parks/Cortesia © Fundação Gordon Parks (via NeoFeed)",
     "alt": "Fotografia O homem invisível, de Gordon Parks, no Harlem"
-   }
-  },
-  {
-   "tag": "Belo Horizonte",
-   "titulo": "Feira JUNTA comemora dez anos em Santa Tereza",
-   "texto": "A 15ª edição da feira de arte contemporânea ocupa a Galeria Mama Cadela nos dias 5, 6, 12 e 13 de dezembro, das 10h às 20h, com entrada gratuita. São cerca de 50 artistas, de pintura e gravura a vídeo e performance, com obras originais e prints em várias faixas de preço.",
-   "fontes": [
-    [
-     "Agenda BH",
-     "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://agendabh.com.br/wp-content/uploads/2026/12/unnamed-23-990x447.jpg",
-    "credito": "Imagem: reprodução / Agenda BH",
-    "alt": "Divulgação da feira JUNTA em Belo Horizonte"
-   }
-  },
-  {
-   "tag": "Belo Horizonte",
-   "titulo": "Últimos dias da Bienal de São Paulo no Palácio das Artes",
-   "texto": "A itinerância da 36ª Bienal, com cerca de 80 obras de 21 artistas, entre eles Maria Auxiliadora, Ming Smith e Nádia Taquary, termina no domingo, 6 de dezembro. Entrada gratuita, de terça a sábado das 9h30 às 21h e domingo das 17h às 21h.",
-   "fontes": [
-    [
-     "SouBH",
-     "https://soubh.uai.com.br/noticias/cultura/rascunho-automaticobienal-de-sao-paulo-reune-80-obras-no-palacio-das-artes-em-bh/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://soubh.uai.com.br/wp-content/uploads/2026/09/bienal.jpeg",
-    "credito": "Foto: Divulgação (via SouBH)",
-    "alt": "Obra da itinerância da 36ª Bienal de São Paulo no Palácio das Artes"
    }
   },
   {
@@ -239,6 +271,12 @@
    "36ª Bienal de São Paulo · itinerância",
    "Último dia no Palácio das Artes, BH",
    "https://soubh.uai.com.br/noticias/cultura/rascunho-automaticobienal-de-sao-paulo-reune-80-obras-no-palacio-das-artes-em-bh/"
+  ],
+  [
+   "2026-12-08",
+   "Les Lalanne: Beyond Imagination",
+   "Leilão na Sotheby's, Breuer, Nova York",
+   "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
   ],
   [
    "2026-12-09",
