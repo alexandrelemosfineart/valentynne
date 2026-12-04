@@ -1,45 +1,45 @@
 {
- "data": "2026-12-03",
- "numero": 4,
+ "data": "2026-12-04",
+ "numero": 5,
  "destaque": {
   "kicker": "Feiras · Miami",
-  "titulo": "Primeiro dia da Art Basel Miami Beach tem vendas de até US$ 6 milhões",
-  "texto": "A pré-estreia para convidados, ontem, no Miami Beach Convention Center, teve o negócio mais alto numa pintura de Joan Miró de 1944, vendida por US$ 6 milhões. A Hauser & Wirth fechou Q5 (2020), de Mark Bradford, por US$ 3,5 milhões, e uma tela recente de George Condo saiu por cerca do mesmo valor. A White Cube vendeu obras de Julie Mehretu e Tracey Emin acima de US$ 2 milhões cada, um El Anatsui por US$ 1,9 milhão e um Damien Hirst por US$ 1,5 milhão. Na faixa intermediária, as dez pinturas de Emil Sands, a partir de US$ 24 mil, esgotaram antes do meio-dia. A Mendes Wood DM leva Crisálida, primeira escultura em bronze de Rosana Paulino, criada para o Pavilhão do Brasil na Bienal de Veneza. A feira abre ao público de amanhã a domingo.",
-  "leitura": "O topo ficou abaixo do de 2025, quando um Richter de US$ 5,5 milhões liderava e vários lotes passavam de US$ 3 milhões; desta vez o movimento veio da faixa até US$ 60 mil, com obras de artistas mais jovens vendidas no primeiro dia. Para colecionadores, é sinal de que preço bem calibrado ainda fecha negócio rápido; para galerias, de que a curadoria mais enxuta da feira favoreceu estandes com obras novas.",
+  "titulo": "Basquiat de mais de US$ 20 milhões lidera uma Art Basel Miami Beach mais lenta",
+  "texto": "A Gagosian vendeu Untitled (1981-82), de Jean-Michel Basquiat, por mais de US$ 20 milhões na pré-estreia da Art Basel Miami Beach, segundo relatos do mercado. Foi o maior negócio do primeiro dia, à frente da tela de Joan Miró de 1944, Personnages et oiseau dans la nuit, vendida pela Hauser & Wirth por US$ 6 milhões. Fora desses picos, o ritmo foi contido: galeristas relataram menos vendas de sete dígitos que em anos anteriores e compradores sem pressa para fechar. Thaddaeus Ropac observou a presença rara de colecionadores europeus e asiáticos, o que deu à feira um perfil essencialmente americano. A feira segue aberta ao público até domingo, 6 de dezembro.",
+  "leitura": "O mercado de topo se concentra em poucas obras de nomes consagrados, enquanto a faixa intermediária depende de preço bem ajustado. Para colecionadores, a falta de urgência abre espaço para negociação; para galerias, reforça a importância de compradores locais e de estandes com curadoria precisa.",
   "fontes": [
    [
-    "Miami Herald (via Yahoo News)",
-    "https://www.yahoo.com/news/articles/art-basel-miami-beach-debuts-212615608.html"
+    "Art Insider",
+    "https://www.art-insider.com/art-basel-miami-beach-2026-opening-sales-basquiat/9284"
    ],
    [
-    "FAD Magazine",
-    "https://fadmagazine.com/2026/11/22/art-basel-miami-beach-2026-highlights/"
+    "The Brief",
+    "https://www.thebrief.news/en/standard/article/49747/basquiat-sells-for-over-us20-million-at-a-quieter-art-basel-miami-beach"
    ],
    [
-    "Observer (via P·P·O·W), sobre 2025",
-    "https://ppowgallery.com/index.php/news/art-basel-miami-beach-opens-strong-as-market-confidence-meets-curatorial-risk"
+    "ARTnews",
+    "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/"
    ]
   ],
   "imagem": {
-   "url": "https://fadmagazine.com/wp-content/uploads/Print_approx_21_x_14_cm_2022_10_25_AB_jackman_46_HiRes.jpg",
-   "credito": "Art Basel Miami Beach General Impressions. Courtesy of Art Basel (via FAD Magazine)",
-   "alt": "Visitantes nos corredores da Art Basel Miami Beach"
+   "url": "https://www.art-insider.com/wp-content/uploads/2026/12/art-basel-miami-beach-2026-opening-sales-basquiat-photo.jpg",
+   "credito": "Miami Beach Convention Center. Photo: Magnolia677, CC BY 4.0, via Wikimedia Commons (via Art Insider)",
+   "alt": "Fachada do Miami Beach Convention Center, sede da Art Basel Miami Beach"
   }
  },
  "leiloes": [
   {
-   "valor": "16",
+   "valor": "40,7",
    "un": "mi",
-   "titulo": "Terrina de Meissonnier vira a prata mais cara já leiloada",
-   "texto": "A terrina Luís XV em forma de concha, feita em Paris entre 1734 e 1736 por Juste-Aurèle Meissonnier para o duque de Kingston, saiu por £ 12,1 milhões com taxas (cerca de US$ 16 milhões) na Christie's de Londres, em 1º de dezembro, o dobro da estimativa máxima de £ 6 milhões. Supera o recorde de US$ 10,4 milhões de 1996; o leilão somou £ 24,2 milhões.",
+   "titulo": "Coleção Blaquier-Arrieta soma £ 30,9 milhões na Christie's",
+   "texto": "As duas partes da coleção Blaquier-Arrieta, em Londres, totalizaram £ 30.899.528 (cerca de US$ 40,7 milhões), puxadas pela terrina rococó de Juste-Aurèle Meissonnier, vendida por £ 12,1 milhões, recorde mundial para prata em leilão. Houve licitantes registrados de 41 países, e 34% dos novos cadastros foram de millennials e geração Z.",
    "fontes": [
+    [
+     "Wisevoter",
+     "https://wisevoter.com/world/2026/12/04/christies-blaquier-arrieta-auction-30-9-million"
+    ],
     [
      "The Art Newspaper",
      "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%C2%A3121m"
-    ],
-    [
-     "Artnet News",
-     "https://news.artnet.com/market/christies-silver-soup-tureen-meissonnier-auction-record-2844151"
     ]
    ],
    "imagem": {
@@ -49,22 +49,18 @@
    }
   },
   {
-   "valor": "25",
+   "valor": "187",
    "un": "mi",
-   "titulo": "Sotheby's dedica leilão inteiro aos Lalanne",
-   "texto": "Les Lalanne: Beyond Imagination, primeiro leilão de vários proprietários só com Claude e François-Xavier Lalanne, acontece em 8 de dezembro no edifício Breuer, em Nova York, com estimativa conjunta de cerca de US$ 25 milhões. O Gorille de Sûreté I, de François-Xavier, é avaliado em US$ 8 a 12 milhões; a exposição pública vai até 7 de dezembro.",
+   "titulo": "Design soma US$ 187 milhões na Sotheby's em 2026",
+   "texto": "A Sotheby's prepara em dezembro sua maior série de leilões de design em Nova York, com cinco vendas e estimativa conjunta de cerca de US$ 40 milhões, incluindo Les Lalanne: Beyond Imagination, em 8 de dezembro. No ano, o departamento já vendeu US$ 187 milhões, alta de mais de 50%, e a venda Important Design de Paris fez € 17,7 milhões.",
    "fontes": [
+    [
+     "Wisevoter (via Artdaily)",
+     "https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/sothebys-largest-new-york-design-auction-series"
+    ],
     [
      "Galerie Magazine",
      "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
-    ],
-    [
-     "ELLE Decor (via Yahoo)",
-     "https://www.yahoo.com/lifestyle/articles/landmark-lalanne-sale-heading-sotheby-180715483.html"
-    ],
-    [
-     "Sotheby's",
-     "https://www.sothebys.com/en/digital-catalogues/les-lalanne-beyond-imagination"
     ]
    ],
    "imagem": {
@@ -93,8 +89,28 @@
  ],
  "brasil": [
   {
+   "tag": "Rio de Janeiro",
+   "titulo": "FotoRio 2026 abre 15 exposições de fotografia",
+   "texto": "O festival inaugura amanhã, às 16h, doze mostras no Centro Cultural Justiça Federal, visitáveis de 6 de dezembro a 14 de fevereiro, de terça a domingo, com entrada gratuita. Entre os destaques estão M'kumba, de Gui Christ, premiado no Sony World Photography Awards, Querido Pai, de Danilo Zocatelli, e Terra Vermelha, de Tommaso Protti, sobre a Amazônia. Há ainda mostras na Acaso Cultural, em Botafogo, e no Centro Municipal de Artes Hélio Oiticica.",
+   "fontes": [
+    [
+     "Dasartes",
+     "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
+    ],
+    [
+     "TRF2 / CCJF",
+     "https://www.trf2.jus.br/jf2/noticia-jf2/2026/ccjf-fotorio-2026-reune-15-exposicoes-no-rio-com-artistas-premiados-presenca"
+    ]
+   ],
+   "imagem": {
+    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/11/26094140/Mkumba_001-scaled-e1795696946861-300x237.jpg",
+    "credito": "A verdadeira imagem de Yemanjá. Salvador (2023). Foto: Gui Christ (via Dasartes)",
+    "alt": "Fotografia da série M'kumba, de Gui Christ"
+   }
+  },
+  {
    "tag": "Belo Horizonte",
-   "titulo": "Feira JUNTA abre sábado em Santa Tereza",
+   "titulo": "Feira JUNTA abre amanhã em Santa Tereza",
    "texto": "A 15ª edição da feira de arte contemporânea ocupa a Galeria Mama Cadela nos dias 5, 6, 12 e 13 de dezembro, das 10h às 20h, com entrada gratuita. São cerca de 50 artistas, de pintura e gravura a vídeo e performance, com obras originais e prints em várias faixas de preço.",
    "fontes": [
     [
@@ -122,26 +138,6 @@
     "url": "https://soubh.uai.com.br/wp-content/uploads/2026/09/bienal.jpeg",
     "credito": "Foto: Divulgação (via SouBH)",
     "alt": "Obra da itinerância da 36ª Bienal de São Paulo no Palácio das Artes"
-   }
-  },
-  {
-   "tag": "São Paulo",
-   "titulo": "Instituto Tomie Ohtake reabre com retrospectiva da artista",
-   "texto": "Para celebrar 25 anos e a reforma do prédio, o instituto apresenta \"Tomie Ohtake – O sol daqui\", com mais de 100 obras de seis décadas em pintura, gravura e escultura, organizadas por década e ao lado de cartas, fotografias e estudos da casa-ateliê, muitos inéditos. Curadoria de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo; entrada gratuita, até 21 de fevereiro.",
-   "fontes": [
-    [
-     "Acessa.com",
-     "https://www.acessa.com/noticias/2026/11/344335-instituto-tomie-ohtake-celebra-25-anos-com-exposicao-especial.html"
-    ],
-    [
-     "Jornal do Brasil",
-     "https://www.jb.com.br/caderno-b/2026/11/1061568-instituto-tomie-ohtake-comemora-25-anos-com-exposicao-sobre-tomie-ohtake.html"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.acessa.com/_midias/jpg/2026/11/16/1050x700/1_fotografias_de_tomie_ohtake_desenhando_e_pintando_no_atelie_dec__1970_4-1052315.jpg",
-    "credito": "Imagem: reprodução / Acessa.com (Arte Instituto Tomie Ohtake/Divulgação)",
-    "alt": "Tomie Ohtake desenhando no ateliê, década de 1970"
    }
   },
   {
@@ -191,32 +187,40 @@
  ],
  "referencia": {
   "k": "Referência do dia · Arquitetura",
-  "titulo": "Oscar Niemeyer, Conjunto Moderno da Pampulha",
-  "ano": "Belo Horizonte, 1940–1943",
-  "texto": "Encomendado por Juscelino Kubitschek, então prefeito, o conjunto em torno da lagoa levou a curva ao concreto armado e serviu de ensaio para Brasília. Niemeyer desenhou o cassino que hoje é o Museu de Arte da Pampulha, a Casa do Baile, o Iate Tênis Clube e a Igreja de São Francisco de Assis, com azulejos de Candido Portinari, esculturas de Alfredo Ceschiatti e jardins de Roberto Burle Marx. Patrimônio Mundial da Unesco desde 2016, é a prova de que arquitetura, arte e paisagem podem nascer como um só projeto.",
+  "titulo": "Rodrigo Cerviño Lopez, Galeria Adriana Varejão",
+  "ano": "Inhotim, Brumadinho, 2008",
+  "texto": "Uma caixa de concreto suspensa sobre um espelho d'água, quase sem aberturas, guarda as obras de Adriana Varejão no Inhotim. O arquiteto chamou o pavilhão de edifício cego: por fora nada revela do interior, e a lâmina d'água devolve a mata ao redor. O projeto partiu do corte deixado no terreno por um antigo galpão de manutenção, que virou a base da galeria. É um exemplo claro de como uma arquitetura contida pode servir à obra de um único artista e à paisagem ao mesmo tempo.",
   "fontes": [
    [
-    "Agência Gov",
-    "https://agenciagov.ebc.com.br/noticias/202608/conjunto-moderno-da-pampulha-um-marco-da-arquitetura-brasileira-reconhecido-pela-unesco"
+    "Inhotim",
+    "https://www.inhotim.org.br/en/item-do-acervo/galeria-adriana-varejao-2/"
    ],
    [
-    "UFMG",
-    "https://www.ufmg.br/augm2025/cultura/conheca-o-conjunto-moderno-da-pampulha/"
+    "Dezeen",
+    "https://www.dezeen.com/?p=26636"
    ]
   ],
   "imagem": {
-   "url": "https://agenciagov.ebc.com.br/noticias/202608/conjunto-moderno-da-pampulha-um-marco-da-arquitetura-brasileira-reconhecido-pela-unesco/@@download/image/pampulha.jpeg",
-   "credito": "Foto: Divulgação MTur (via Agência Gov)",
-   "alt": "Igreja de São Francisco de Assis, na Pampulha"
+   "url": "https://www.inhotim.org.br/wp-content/uploads/2021/04/inhotim_acervos_galeria_adriana_varejao_1-1.jpg",
+   "credito": "Galeria Adriana Varejão, Rodrigo Cerviño, 2008. Foto: Eduardo Eckenfels (via Inhotim)",
+   "alt": "Galeria Adriana Varejão, caixa de concreto sobre espelho d'água no Inhotim"
   }
  },
  "fotografia": {
-  "titulo": "Sony World Photography Awards: inscrição gratuita até 5 de janeiro",
-  "texto": "A competição Single Image, de foto avulsa, fecha em 5 de janeiro, e a Series, para ensaios, em 12 de janeiro, sempre às 16h de Londres. A inscrição é gratuita e o julgamento é anônimo. O Photographer of the Year leva US$ 25 mil e uma individual na edição seguinte, e o melhor da Single Image recebe US$ 5 mil. Nesta edição entram as categorias Histories (Series) e Animal Portraits (Single Image).",
+  "titulo": "World Press Photo abre inscrições com prêmios de Natureza e Esporte",
+  "texto": "O concurso de 2027 recebe inscrições gratuitas de profissionais até 13 de janeiro e passa a ter dois novos reconhecimentos, o Nature Award e o Sports Award, escolhidos pelo júri entre os inscritos nas categorias Singles e Stories, sem inscrição separada. Os prêmios chegam a € 11 mil. Antes disso, vencem os prazos do Exposure One, em 8 de dezembro, e do Oppo Photography Awards, gratuito e com US$ 76,5 mil em prêmios, em 31 de dezembro.",
   "prazos": [
+   [
+    "Exposure One Nature Photography Contest",
+    "08 dez 2026"
+   ],
    [
     "LensCulture Art Photography Awards",
     "16 dez 2026"
+   ],
+   [
+    "Oppo Photography Awards",
+    "31 dez 2026"
    ],
    [
     "Sony World Photography Awards · Single Image",
@@ -227,33 +231,35 @@
     "12 jan 2027"
    ],
    [
-    "Fine Art Photography Awards",
-    "14 fev 2027"
+    "World Press Photo Contest",
+    "13 jan 2027"
+   ],
+   [
+    "World Food Photography Awards",
+    "07 fev 2027"
    ]
   ],
   "fontes": [
    [
-    "Sony",
-    "https://www.sony.co.uk/presscentre/sony-world-photography-awards-2027-competition-launch"
+    "Digital Camera World",
+    "https://www.digitalcameraworld.com/photography/awards-and-competitions/all-award-winning-photographers-started-somewhere-10-photography-contests-to-get-your-work-noticed-this-december"
    ],
    [
-    "World Photography Organisation",
-    "https://www.worldphoto.org/pro"
+    "PetaPixel",
+    "https://petapixel.com/2026/10/20/world-press-photo-adds-nature-and-sports-awards-for-2027-contest/"
+   ],
+   [
+    "World Press Photo",
+    "https://www.worldpressphoto.org/contest/how-to-enter"
    ]
   ],
   "imagem": {
-   "url": "https://www.worldphoto.org/sites/default/files/styles/social_card/public/image_media-files-05/Series_0.jpg?h=4bfe631c&itok=Fk7Ec8EB",
-   "credito": "Imagem: reprodução / World Photography Organisation",
-   "alt": "Imagem de divulgação da competição Series do Sony World Photography Awards"
+   "url": "https://cdn.mos.cms.futurecdn.net/EHAGGbkFgMdtThsfF5kNjV-2126-80.jpg",
+   "credito": "Peter Travers / Future (via Digital Camera World)",
+   "alt": "Fotógrafo em ação, imagem de abertura do guia de concursos de dezembro"
   }
  },
  "agenda": [
-  [
-   "2026-12-03",
-   "Art Basel Awards Night",
-   "New World Center, Miami Beach",
-   "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach"
-  ],
   [
    "2026-12-04",
    "Art Basel Miami Beach",
@@ -265,6 +271,12 @@
    "JUNTA · Feira de Arte Contemporânea",
    "Galeria Mama Cadela, BH; também 6, 12 e 13 de dezembro",
    "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
+  ],
+  [
+   "2026-12-05",
+   "FotoRio 2026",
+   "Abertura de 12 mostras no CCJF, Rio, às 16h",
+   "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
   ],
   [
    "2026-12-06",
@@ -297,22 +309,16 @@
    "https://www.sony.co.uk/presscentre/sony-world-photography-awards-2027-competition-launch"
   ],
   [
-   "2027-01-12",
-   "Sony World Photography Awards · Series",
-   "Prazo final",
-   "https://www.worldphoto.org/pro"
+   "2027-01-13",
+   "World Press Photo Contest",
+   "Prazo final, inscrição gratuita",
+   "https://www.worldpressphoto.org/contest/how-to-enter"
   ],
   [
    "2027-01-24",
    "Arte em Grandes Formatos",
    "Último dia no Museu Inimá de Paula, BH",
    "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
-  ],
-  [
-   "2027-02-21",
-   "Tomie Ohtake – O sol daqui",
-   "Último dia no Instituto Tomie Ohtake, SP",
-   "https://catracalivre.com.br/gira/instituto-tomie-ohtake-abre-grande-retrospectiva-gratuita-da-artista-em-celebracao-aos-seus-25-anos/"
   ]
  ]
 }
