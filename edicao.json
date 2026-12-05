@@ -1,19 +1,15 @@
 {
- "data": "2026-12-04",
- "numero": 5,
+ "data": "2026-12-05",
+ "numero": 6,
  "destaque": {
-  "kicker": "Feiras · Miami",
-  "titulo": "Basquiat de mais de US$ 20 milhões lidera uma Art Basel Miami Beach mais lenta",
-  "texto": "A Gagosian vendeu Untitled (1981-82), de Jean-Michel Basquiat, por mais de US$ 20 milhões na pré-estreia da Art Basel Miami Beach, segundo relatos do mercado. Foi o maior negócio do primeiro dia, à frente da tela de Joan Miró de 1944, Personnages et oiseau dans la nuit, vendida pela Hauser & Wirth por US$ 6 milhões. Fora desses picos, o ritmo foi contido: galeristas relataram menos vendas de sete dígitos que em anos anteriores e compradores sem pressa para fechar. Thaddaeus Ropac observou a presença rara de colecionadores europeus e asiáticos, o que deu à feira um perfil essencialmente americano. A feira segue aberta ao público até domingo, 6 de dezembro.",
-  "leitura": "O mercado de topo se concentra em poucas obras de nomes consagrados, enquanto a faixa intermediária depende de preço bem ajustado. Para colecionadores, a falta de urgência abre espaço para negociação; para galerias, reforça a importância de compradores locais e de estandes com curadoria precisa.",
+  "kicker": "Mercado · Miami",
+  "titulo": "Art Basel Miami Beach fecha um ano de recuperação, mas sem euforia",
+  "texto": "Passados os dias VIP, o balanço da Art Basel Miami Beach confirma um mercado mais confiante que no início do ano, porém cauteloso. A Hauser & Wirth vendeu um Picasso por US$ 12 milhões, além de obras de Henry Taylor e Pat Steir por US$ 1 milhão cada; a Gladstone negociou Flowers 2 (2010), de Alex Katz, por US$ 1,5 milhão, e a Xavier Hufkens vendeu Broadway in Rain (1965), de Alice Neel, por US$ 1,4 milhão. Os custos seguem em alta e os compradores levam mais tempo para decidir. A própria feira encolheu cerca de 12% em área e passou de 226 para 204 galerias no setor principal. Nas feiras-satélite, Untitled e Nada, galerias relatam vendas a colecionadores com menos de 40 anos, em faixas de US$ 3.500 a US$ 40 mil.",
+  "leitura": "O mercado está dividido entre o topo, sustentado por nomes históricos, e a faixa emergente, onde o preço acessível e a curadoria cuidadosa fazem a diferença. Para quem coleciona ou especifica arte em projetos, é um momento de negociar com calma e olhar com atenção para artistas em início de trajetória.",
   "fontes": [
    [
-    "Art Insider",
-    "https://www.art-insider.com/art-basel-miami-beach-2026-opening-sales-basquiat/9284"
-   ],
-   [
-    "The Brief",
-    "https://www.thebrief.news/en/standard/article/49747/basquiat-sells-for-over-us20-million-at-a-quieter-art-basel-miami-beach"
+    "The Art Newspaper",
+    "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market"
    ],
    [
     "ARTnews",
@@ -21,85 +17,77 @@
    ]
   ],
   "imagem": {
-   "url": "https://www.art-insider.com/wp-content/uploads/2026/12/art-basel-miami-beach-2026-opening-sales-basquiat-photo.jpg",
-   "credito": "Miami Beach Convention Center. Photo: Magnolia677, CC BY 4.0, via Wikimedia Commons (via Art Insider)",
-   "alt": "Fachada do Miami Beach Convention Center, sede da Art Basel Miami Beach"
+   "url": "https://cdn.sanity.io/images/cxgd3urn/production/850d71ba947955b91d703a1eaacaf030277c6917-2400x3600.jpg?rect=0,789,2400,1440&w=1200&h=720&q=85&fit=crop&auto=format",
+   "credito": "Dollar Signs (1981), de Andy Warhol, no estande da Gagosian. Foto: Liliana Mora (via The Art Newspaper)",
+   "alt": "Pintura Dollar Signs, de Andy Warhol, no estande da Gagosian na Art Basel Miami Beach"
   }
  },
  "leiloes": [
   {
-   "valor": "40,7",
+   "valor": "8,2",
    "un": "mi",
-   "titulo": "Coleção Blaquier-Arrieta soma £ 30,9 milhões na Christie's",
-   "texto": "As duas partes da coleção Blaquier-Arrieta, em Londres, totalizaram £ 30.899.528 (cerca de US$ 40,7 milhões), puxadas pela terrina rococó de Juste-Aurèle Meissonnier, vendida por £ 12,1 milhões, recorde mundial para prata em leilão. Houve licitantes registrados de 41 países, e 34% dos novos cadastros foram de millennials e geração Z.",
+   "titulo": "O Pensador, de Rodin, vai a leilão em Genebra com estimativa de até US$ 8,2 milhões",
+   "texto": "A casa Piguet leiloa em 9 de dezembro um bronze de O Pensador fundido postumamente pela Alexis Rudier, com 71,6 cm de altura, achado num apartamento durante um inventário familiar. A estimativa vai de US$ 4,7 a 8,2 milhões; o recorde para a obra é de US$ 15,3 milhões, na Sotheby's de Nova York, em 2013.",
    "fontes": [
     [
-     "Wisevoter",
-     "https://wisevoter.com/world/2026/12/04/christies-blaquier-arrieta-auction-30-9-million"
-    ],
-    [
-     "The Art Newspaper",
-     "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%C2%A3121m"
+     "Dasartes",
+     "https://dasartes.com.br/de-arte-a-z/leilao-de-o-pensador-de-rodin-pode-alcancar-us-82-milhoes-na-suica/"
     ]
    ],
    "imagem": {
-    "url": "https://cdn.sanity.io/images/cxgd3urn/production/258c18f84aac3bdffe4dc4bb8c2a224c988a449e-4000x3081.jpg?rect=0,341,4000,2400&w=1200&h=720&q=85&fit=crop&auto=format",
-    "credito": "Courtesy Christie's (via The Art Newspaper)",
-    "alt": "Terrina de prata em forma de concha de Juste-Aurèle Meissonnier"
+    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/04082633/1649620951625337d702757_1649620951_3x2_rt-300x200.png",
+    "credito": "Foto: reprodução (via Dasartes)",
+    "alt": "Escultura O Pensador, de Auguste Rodin"
    }
   },
   {
-   "valor": "187",
+   "valor": "4,3",
    "un": "mi",
-   "titulo": "Design soma US$ 187 milhões na Sotheby's em 2026",
-   "texto": "A Sotheby's prepara em dezembro sua maior série de leilões de design em Nova York, com cinco vendas e estimativa conjunta de cerca de US$ 40 milhões, incluindo Les Lalanne: Beyond Imagination, em 8 de dezembro. No ano, o departamento já vendeu US$ 187 milhões, alta de mais de 50%, e a venda Important Design de Paris fez € 17,7 milhões.",
+   "titulo": "Julio Le Parc multiplica estimativa na Christie's Paris",
+   "texto": "A venda online de arte dos séculos 20 e 21 da Christie's em Paris, encerrada em 3 de dezembro, somou US$ 4,3 milhões, dentro do previsto, com 152 de 186 lotes vendidos. Continuel lumière avec formes en contorsion (1966), do argentino Julio Le Parc, saiu por US$ 361,3 mil, mais de seis vezes a estimativa mínima.",
    "fontes": [
     [
-     "Wisevoter (via Artdaily)",
-     "https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/sothebys-largest-new-york-design-auction-series"
-    ],
-    [
-     "Galerie Magazine",
-     "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
+     "HENI News",
+     "https://heni.com/news/article/christie-s-20-21-century-art-art-contemporain-incluant-un-hommage-a-hans-mayer-et-denise-rene-auction-in-paris-2026-12-03"
     ]
    ],
    "imagem": {
-    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/Francois-Xavier-Lalanne-Three-Mouton-de-Pierre-and-Two-Agneau.jpg.jpg",
-    "credito": "François-Xavier Lalanne, Three Mouton de Pierre and Two Agneau. Photo: Courtesy of Sotheby's (via Galerie Magazine)",
-    "alt": "Esculturas de carneiros de François-Xavier Lalanne"
+    "url": "https://resources.heni.com/4e4350f6-3835-4900-8c90-c3424ed54906.jpg?width=1024&format=jpeg",
+    "credito": "Image courtesy of Christie's (via HENI News)",
+    "alt": "Obras da venda de arte do século 20 e 21 da Christie's em Paris"
    }
   },
   {
-   "valor": "85,8",
+   "valor": "3,1",
    "un": "mi",
-   "titulo": "Kandinsky bate recorde na noite de US$ 627 milhões da Christie's",
-   "texto": "Betonte Ecken (1922-23) foi arrematada por US$ 85,8 milhões com taxas, recorde para Wassily Kandinsky, acima da estimativa de US$ 60 a 80 milhões. A venda noturna de arte do século 20, em 17 de novembro em Nova York, somou US$ 627 milhões.",
+   "titulo": "Phillips Londres soma £ 2,4 milhões com recorde de Gideon Rubin",
+   "texto": "A venda de arte moderna e contemporânea da Phillips em Londres, em 3 de dezembro, totalizou £ 2.385.339 (cerca de US$ 3,1 milhões) e marcou novo recorde mundial para o pintor Gideon Rubin. O lote mais alto citado foi Untitled (Alhalkere - My Country), da australiana Emily Kam Kngwarray, por £ 109.650.",
    "fontes": [
     [
-     "The Art Newspaper",
-     "https://theartnewspaper.com/2026/11/18/kandinsky-record-and-a-trove-consigned-by-jeff-koons-buoy-christies-solid-20th-century-evening-sale-in-new-york"
+     "GSM Global News",
+     "https://gsmglobalnews.com/article/d20261203-mail-phillipsart1.html"
     ]
    ],
    "imagem": {
-    "url": "https://cdn.sanity.io/images/cxgd3urn/production/d8fdc436103f4b1b23f98536bac2188ca87a8a83-1584x990.jpg?rect=0,20,1584,950&w=1200&h=720&q=85&fit=crop&auto=format",
-    "credito": "Imagem: reprodução / The Art Newspaper",
-    "alt": "Leiloeiro Adrien Meyer vende Betonte Ecken, de Kandinsky, na Christie's"
+    "url": "https://gsmglobalnews.com/images/news/d20261203-mail-phillipsart1.jpg",
+    "credito": "Photo: Berkeley Square, London. CC BY-SA 2.0, via Wikimedia Commons (via GSM Global News)",
+    "alt": "Berkeley Square, em Londres, sede da Phillips"
    }
   }
  ],
  "brasil": [
   {
    "tag": "Rio de Janeiro",
-   "titulo": "FotoRio 2026 abre 15 exposições de fotografia",
-   "texto": "O festival inaugura amanhã, às 16h, doze mostras no Centro Cultural Justiça Federal, visitáveis de 6 de dezembro a 14 de fevereiro, de terça a domingo, com entrada gratuita. Entre os destaques estão M'kumba, de Gui Christ, premiado no Sony World Photography Awards, Querido Pai, de Danilo Zocatelli, e Terra Vermelha, de Tommaso Protti, sobre a Amazônia. Há ainda mostras na Acaso Cultural, em Botafogo, e no Centro Municipal de Artes Hélio Oiticica.",
+   "titulo": "FotoRio 2026 abre hoje 12 mostras no centro do Rio",
+   "texto": "A abertura é às 16h no Centro Cultural Justiça Federal, com visitação de 6 de dezembro a 14 de fevereiro, de terça a domingo, das 11h às 19h, e entrada gratuita. Entre os trabalhos está Querido Pai, de Danilo Zocatelli, radicado na Inglaterra e finalista do Prêmio Dior de Fotografia em 2025, que encena com o próprio pai, no interior do Brasil, a relação entre pai e filho. Há ainda M'kumba, de Gui Christ, e Terra Vermelha, de Tommaso Protti.",
    "fontes": [
+    [
+     "Estado de Minas",
+     "https://www.em.com.br/mundo-corporativo/2026/12/7548201-fotorio-2026-destaca-danilo-zocatelli-e-sua-exposicao.html"
+    ],
     [
      "Dasartes",
      "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
-    ],
-    [
-     "TRF2 / CCJF",
-     "https://www.trf2.jus.br/jf2/noticia-jf2/2026/ccjf-fotorio-2026-reune-15-exposicoes-no-rio-com-artistas-premiados-presenca"
     ]
    ],
    "imagem": {
@@ -109,19 +97,35 @@
    }
   },
   {
-   "tag": "Belo Horizonte",
-   "titulo": "Feira JUNTA abre amanhã em Santa Tereza",
-   "texto": "A 15ª edição da feira de arte contemporânea ocupa a Galeria Mama Cadela nos dias 5, 6, 12 e 13 de dezembro, das 10h às 20h, com entrada gratuita. São cerca de 50 artistas, de pintura e gravura a vídeo e performance, com obras originais e prints em várias faixas de preço.",
+   "tag": "Grande BH",
+   "titulo": "Cerâmicas de Luiza Soares ocupam a Estação das Artes, em Contagem",
+   "texto": "Proliferar a Forma e Desdobrar o Corpo, primeira individual da ceramista, abre hoje às 16h na Estação das Artes Bernardo Monteiro, com entrada gratuita, e segue até 31 de janeiro. São três salas: esculturas de cogumelos, algumas com mais de um metro, formas orgânicas que remetem ao corpo feminino e um vídeo sobre o processo da artista. A expografia é de Gabriel Castro, da Mobio Arquitetura.",
    "fontes": [
     [
-     "Agenda BH",
-     "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
+     "O Tempo",
+     "https://www.otempo.com.br/entretenimento/2026/12/4/cogumelos-inspiram-esculturas-em-ceramica-da-primeira-exposicao-individual-de-luiza-soares"
     ]
    ],
    "imagem": {
-    "url": "https://agendabh.com.br/wp-content/uploads/2026/12/unnamed-23-990x447.jpg",
-    "credito": "Imagem: reprodução / Agenda BH",
-    "alt": "Divulgação da feira JUNTA em Belo Horizonte"
+    "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/4/entretenimento-luiza-soares-contagem-1796406900.jpg",
+    "credito": "Foto: Breno Mayer/Divulgação (via O Tempo)",
+    "alt": "Esculturas em cerâmica de Luiza Soares inspiradas em cogumelos"
+   }
+  },
+  {
+   "tag": "São Paulo",
+   "titulo": "Museu do Futebol abre mostra com fotos premiadas",
+   "texto": "Reinvenções do Jogo reúne, a partir de hoje, 29 fotografias vencedoras dos concursos anuais do museu, registros históricos do acervo do Instituto Moreira Salles e um mural de Marina Ceglie da Silva e Cleber TTC. Visitação de terça a domingo, das 9h às 18h, no Pacaembu, com ingresso a R$ 25.",
+   "fontes": [
+    [
+     "Agência SP",
+     "https://www.agenciasp.sp.gov.br/cultura/agenda-viva-sp-destaca-exposicoes-ineditas-e-chegada-do-clima-natalino/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://www.agenciasp.sp.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-20-at-11-07-18-1024x682.webp",
+    "credito": "Foto: Nilton Fukuda / Secretaria da Cultura, Economia e Indústria Criativas do Estado de São Paulo (via Agência SP)",
+    "alt": "Exposição Reinvenções do Jogo no Museu do Futebol"
    }
   },
   {
@@ -163,52 +167,32 @@
     "credito": "O homem invisível, Harlem, Nova York, 1952. Foto: Gordon Parks/Cortesia © Fundação Gordon Parks (via NeoFeed)",
     "alt": "Fotografia O homem invisível, de Gordon Parks, no Harlem"
    }
-  },
-  {
-   "tag": "Minas Gerais",
-   "titulo": "Inhotim fecha os 20 anos contando a própria história",
-   "texto": "A exposição \"A Céu Aberto\", com curadoria de Lucas Menezes, percorre 19 galerias e mais de 900 obras de 50 artistas, com uma maquete de 15 m² do museu-jardim. A instalação sonora The Murder of Crows, de Janet Cardiff e George Bures Miller, com 98 alto-falantes, voltou à Galeria Galpão.",
-   "fontes": [
-    [
-     "Acessa.com (Agência Brasil)",
-     "https://www.acessa.com/noticias/2026/11/344301-inhotim-encerra-celebracoes-de-seus-20-anos-com-duas-novas-atracoes.html"
-    ],
-    [
-     "Tribuna do Sertão",
-     "https://www.tribunadosertao.com.br/variedades/2026/11/15/1022442-inhotim-encerra-celebracoes-de-seus-20-anos-com-novas-atracoes"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.acessa.com/_midias/jpg/2026/11/15/1050x700/1_exposicao_a_ceu_aberto01-1052071.jpg",
-    "credito": "Foto: Exposição A Céu Aberto (via Acessa.com)",
-    "alt": "Maquete do museu-jardim na exposição A Céu Aberto, em Inhotim"
-   }
   }
  ],
  "referencia": {
   "k": "Referência do dia · Arquitetura",
-  "titulo": "Rodrigo Cerviño Lopez, Galeria Adriana Varejão",
-  "ano": "Inhotim, Brumadinho, 2008",
-  "texto": "Uma caixa de concreto suspensa sobre um espelho d'água, quase sem aberturas, guarda as obras de Adriana Varejão no Inhotim. O arquiteto chamou o pavilhão de edifício cego: por fora nada revela do interior, e a lâmina d'água devolve a mata ao redor. O projeto partiu do corte deixado no terreno por um antigo galpão de manutenção, que virou a base da galeria. É um exemplo claro de como uma arquitetura contida pode servir à obra de um único artista e à paisagem ao mesmo tempo.",
+  "titulo": "Oscar Niemeyer, Igreja de São Francisco de Assis",
+  "ano": "Pampulha, Belo Horizonte, 1943",
+  "texto": "Abóbadas parabólicas de concreto fazem da igrejinha da Pampulha o edifício mais ousado do conjunto que Niemeyer projetou para Juscelino Kubitschek. A obra reúne a Via Sacra em 14 painéis e o mural do altar de Candido Portinari, o paisagismo de Roberto Burle Marx e os baixos-relevos em bronze de Alfredo Ceschiatti no batistério. A forma incomum fez a Igreja recusar a consagração por 14 anos, até 1959. Desde 2016, o Conjunto Moderno da Pampulha é Patrimônio Mundial da Unesco, um lembrete de como arquitetura, pintura e paisagem podem nascer juntas.",
   "fontes": [
    [
-    "Inhotim",
-    "https://www.inhotim.org.br/en/item-do-acervo/galeria-adriana-varejao-2/"
+    "Google Arts & Culture / Unesco",
+    "https://artsandculture.google.com/asset/são-francisco-de-assis-church-pampulha-modern-ensemble/twFEpKrH9Qn6Yw?hl=en"
    ],
    [
-    "Dezeen",
-    "https://www.dezeen.com/?p=26636"
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Church_of_Saint_Francis_of_Assisi,_Pampulha"
    ]
   ],
   "imagem": {
-   "url": "https://www.inhotim.org.br/wp-content/uploads/2021/04/inhotim_acervos_galeria_adriana_varejao_1-1.jpg",
-   "credito": "Galeria Adriana Varejão, Rodrigo Cerviño, 2008. Foto: Eduardo Eckenfels (via Inhotim)",
-   "alt": "Galeria Adriana Varejão, caixa de concreto sobre espelho d'água no Inhotim"
+   "url": "https://lh3.googleusercontent.com/ci/AL18g_RKM06Bvkh0XhRoAl0saHOwZI6q8GummKSWcMuP8zoNe4I3zywhzjl21fVzhv2ZXu-gAPlCtzA",
+   "credito": "Embratur (via Unesco World Heritage / Google Arts & Culture)",
+   "alt": "Igreja de São Francisco de Assis, na Pampulha, com suas abóbadas de concreto"
   }
  },
  "fotografia": {
   "titulo": "World Press Photo abre inscrições com prêmios de Natureza e Esporte",
-  "texto": "O concurso de 2027 recebe inscrições gratuitas de profissionais até 13 de janeiro e passa a ter dois novos reconhecimentos, o Nature Award e o Sports Award, escolhidos pelo júri entre os inscritos nas categorias Singles e Stories, sem inscrição separada. Os prêmios chegam a € 11 mil. Antes disso, vencem os prazos do Exposure One, em 8 de dezembro, e do Oppo Photography Awards, gratuito e com US$ 76,5 mil em prêmios, em 31 de dezembro.",
+  "texto": "O concurso de 2027 recebe inscrições gratuitas de profissionais até 13 de janeiro e ganha dois novos reconhecimentos, o Nature Award e o Sports Award, escolhidos pelo júri entre os inscritos nas categorias Singles e Stories, sem inscrição separada. Os prêmios chegam a € 11 mil. Antes disso, vencem o Exposure One, na próxima terça, 8 de dezembro, o LensCulture Art Photography Awards, em 16 de dezembro, e o Oppo Photography Awards, gratuito e com US$ 76,5 mil em prêmios, em 31 de dezembro.",
   "prazos": [
    [
     "Exposure One Nature Photography Contest",
@@ -261,22 +245,28 @@
  },
  "agenda": [
   [
-   "2026-12-04",
-   "Art Basel Miami Beach",
-   "Aberta ao público até 6 de dezembro",
-   "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach"
-  ],
-  [
-   "2026-12-05",
-   "JUNTA · Feira de Arte Contemporânea",
-   "Galeria Mama Cadela, BH; também 6, 12 e 13 de dezembro",
-   "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
-  ],
-  [
    "2026-12-05",
    "FotoRio 2026",
    "Abertura de 12 mostras no CCJF, Rio, às 16h",
-   "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
+   "https://www.em.com.br/mundo-corporativo/2026/12/7548201-fotorio-2026-destaca-danilo-zocatelli-e-sua-exposicao.html"
+  ],
+  [
+   "2026-12-05",
+   "Luiza Soares · Proliferar a Forma e Desdobrar o Corpo",
+   "Abertura às 16h, Estação das Artes, Contagem",
+   "https://www.otempo.com.br/entretenimento/2026/12/4/cogumelos-inspiram-esculturas-em-ceramica-da-primeira-exposicao-individual-de-luiza-soares"
+  ],
+  [
+   "2026-12-05",
+   "Reinvenções do Jogo",
+   "Abertura no Museu do Futebol, São Paulo",
+   "https://www.agenciasp.sp.gov.br/cultura/agenda-viva-sp-destaca-exposicoes-ineditas-e-chegada-do-clima-natalino/"
+  ],
+  [
+   "2026-12-06",
+   "Art Basel Miami Beach",
+   "Último dia aberta ao público",
+   "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach"
   ],
   [
    "2026-12-06",
@@ -292,33 +282,27 @@
   ],
   [
    "2026-12-09",
+   "O Pensador, de Rodin",
+   "Leilão na Piguet, Genebra",
+   "https://dasartes.com.br/de-arte-a-z/leilao-de-o-pensador-de-rodin-pode-alcancar-us-82-milhoes-na-suica/"
+  ],
+  [
+   "2026-12-09",
    "Gordon Parks: A América sou eu",
    "Abertura no CCBB Rio, até 8 de março",
    "https://conexaoin.com.br/ccbb-rio-encerra-2026-com-exposicao-internacional-estreias-nos-palcos-e-programacao-especial-de-fim-de-ano/"
+  ],
+  [
+   "2026-12-12",
+   "JUNTA · Feira de Arte Contemporânea",
+   "Galeria Mama Cadela, BH; também 13 de dezembro",
+   "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
   ],
   [
    "2026-12-16",
    "LensCulture Art Photography Awards",
    "Prazo final de inscrição",
    "https://www.lensculture.com/photo-competitions/art-photography-awards"
-  ],
-  [
-   "2027-01-05",
-   "Sony World Photography Awards · Single Image",
-   "Prazo final, inscrição gratuita",
-   "https://www.sony.co.uk/presscentre/sony-world-photography-awards-2027-competition-launch"
-  ],
-  [
-   "2027-01-13",
-   "World Press Photo Contest",
-   "Prazo final, inscrição gratuita",
-   "https://www.worldpressphoto.org/contest/how-to-enter"
-  ],
-  [
-   "2027-01-24",
-   "Arte em Grandes Formatos",
-   "Último dia no Museu Inimá de Paula, BH",
-   "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
   ]
  ]
 }
