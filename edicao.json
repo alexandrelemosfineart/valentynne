@@ -1,198 +1,166 @@
 {
- "data": "2026-12-05",
- "numero": 6,
+ "data": "2026-12-06",
+ "numero": 7,
  "destaque": {
-  "kicker": "Mercado · Miami",
-  "titulo": "Art Basel Miami Beach fecha um ano de recuperação, mas sem euforia",
-  "texto": "Passados os dias VIP, o balanço da Art Basel Miami Beach confirma um mercado mais confiante que no início do ano, porém cauteloso. A Hauser & Wirth vendeu um Picasso por US$ 12 milhões, além de obras de Henry Taylor e Pat Steir por US$ 1 milhão cada; a Gladstone negociou Flowers 2 (2010), de Alex Katz, por US$ 1,5 milhão, e a Xavier Hufkens vendeu Broadway in Rain (1965), de Alice Neel, por US$ 1,4 milhão. Os custos seguem em alta e os compradores levam mais tempo para decidir. A própria feira encolheu cerca de 12% em área e passou de 226 para 204 galerias no setor principal. Nas feiras-satélite, Untitled e Nada, galerias relatam vendas a colecionadores com menos de 40 anos, em faixas de US$ 3.500 a US$ 40 mil.",
-  "leitura": "O mercado está dividido entre o topo, sustentado por nomes históricos, e a faixa emergente, onde o preço acessível e a curadoria cuidadosa fazem a diferença. Para quem coleciona ou especifica arte em projetos, é um momento de negociar com calma e olhar com atenção para artistas em início de trajetória.",
+  "kicker": "Arquitetura · Memphis",
+  "titulo": "Memphis Art Museum abre hoje em prédio de Herzog & de Meuron às margens do Mississippi",
+  "texto": "O antigo Memphis Brooks Museum of Art deixa o Overton Park e reabre neste domingo, 6 de dezembro, com novo nome e sede própria num quarteirão inteiro do centro de Memphis, no alto do barranco sobre o rio Mississippi. O edifício, de cerca de 11.700 m², é dos suíços Herzog & de Meuron, com o escritório local Archimania como arquiteto responsável; o jardim de esculturas na cobertura, de aproximadamente 4.600 m², leva a assinatura do Olin. O projeto custou US$ 222 milhões, amplia em 50% a área de galerias e multiplica por sete os espaços de convivência. O acervo de quase 10 mil objetos ganha uma montagem que mistura épocas e geografias em 15 núcleos temáticos, e a mostra de abertura é a primeira panorâmica do Hooks Brothers Studio, estúdio fotográfico negro da Beale Street que retratou a comunidade da cidade entre 1907 e 1984. Moradores do condado de Shelby passam a entrar de graça.",
+  "leitura": "Mais um museu americano aposta na arquitetura de autor e na mudança para o centro da cidade como estratégia de público: a meta é passar de 125 mil para 300 mil visitantes por ano. Para arquitetos e curadores, vale observar a decisão de abolir a hierarquia entre gêneros e períodos na montagem do acervo, e o lugar de honra dado à fotografia de estúdio.",
   "fontes": [
    [
     "The Art Newspaper",
-    "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market"
+    "https://www.theartnewspaper.com/2026/12/03/new-memphis-art-museum-opens-2026"
    ],
    [
-    "ARTnews",
-    "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/"
+    "Memphis Flyer",
+    "https://www.memphisflyer.com/memphis-art-museum-opens-december-6/"
    ]
   ],
   "imagem": {
-   "url": "https://cdn.sanity.io/images/cxgd3urn/production/850d71ba947955b91d703a1eaacaf030277c6917-2400x3600.jpg?rect=0,789,2400,1440&w=1200&h=720&q=85&fit=crop&auto=format",
-   "credito": "Dollar Signs (1981), de Andy Warhol, no estande da Gagosian. Foto: Liliana Mora (via The Art Newspaper)",
-   "alt": "Pintura Dollar Signs, de Andy Warhol, no estande da Gagosian na Art Basel Miami Beach"
+   "url": "https://cdn.sanity.io/images/cxgd3urn/production/ef70e96cab887fc636844dbdf043aed79a31b9a1-2000x1334.jpg?rect=0,67,2000,1200&w=1200&h=720&q=85&fit=crop&auto=format",
+   "credito": "Foto: © Iwan Baan, cortesia Memphis Art Museum (via The Art Newspaper)",
+   "alt": "Novo edifício do Memphis Art Museum, de Herzog & de Meuron, no centro de Memphis"
   }
  },
  "leiloes": [
   {
-   "valor": "8,2",
+   "valor": "15,9",
    "un": "mi",
-   "titulo": "O Pensador, de Rodin, vai a leilão em Genebra com estimativa de até US$ 8,2 milhões",
-   "texto": "A casa Piguet leiloa em 9 de dezembro um bronze de O Pensador fundido postumamente pela Alexis Rudier, com 71,6 cm de altura, achado num apartamento durante um inventário familiar. A estimativa vai de US$ 4,7 a 8,2 milhões; o recorde para a obra é de US$ 15,3 milhões, na Sotheby's de Nova York, em 2013.",
+   "titulo": "Terrina de prata de Meissonnier bate recorde mundial na Christie's Londres",
+   "texto": "Peça em forma de concha estilizada criada nos anos 1730 pelo ourives francês Juste-Aurèle Meissonnier, a terrina foi arrematada na terça, 1º de dezembro, por £ 12,1 milhões (cerca de US$ 15,9 milhões), o dobro da estimativa máxima de £ 6 milhões. É o maior valor já pago em leilão por um objeto de prata. O comprador não foi identificado.",
    "fontes": [
     [
-     "Dasartes",
-     "https://dasartes.com.br/de-arte-a-z/leilao-de-o-pensador-de-rodin-pode-alcancar-us-82-milhoes-na-suica/"
+     "NBC New York / AP",
+     "https://www.nbcnewyork.com/news/national-international/silver-soup-dish-auction-records-sells-16-million/6578433/"
     ]
    ],
    "imagem": {
-    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/04082633/1649620951625337d702757_1649620951_3x2_rt-300x200.png",
-    "credito": "Foto: reprodução (via Dasartes)",
-    "alt": "Escultura O Pensador, de Auguste Rodin"
+    "url": "https://media.nbcnewyork.com/2026/12/GettyImages-2305984690.jpg?quality=85&strip=all&crop=0px%2C308px%2C5837px%2C3283px&resize=1200%2C675",
+    "credito": "Foto: Alishia Abodunde/Getty Images (via NBC New York)",
+    "alt": "Terrina de prata de Juste-Aurèle Meissonnier exposta na Christie's de Londres"
    }
   },
   {
-   "valor": "4,3",
+   "valor": "25",
    "un": "mi",
-   "titulo": "Julio Le Parc multiplica estimativa na Christie's Paris",
-   "texto": "A venda online de arte dos séculos 20 e 21 da Christie's em Paris, encerrada em 3 de dezembro, somou US$ 4,3 milhões, dentro do previsto, com 152 de 186 lotes vendidos. Continuel lumière avec formes en contorsion (1966), do argentino Julio Le Parc, saiu por US$ 361,3 mil, mais de seis vezes a estimativa mínima.",
+   "titulo": "Sotheby's dedica leilão inteiro a Les Lalanne em Nova York",
+   "texto": "Les Lalanne: Beyond Imagination, primeiro leilão de vários proprietários da Sotheby's só com obras de Claude e François-Xavier Lalanne, acontece na terça, 8 de dezembro, no Breuer, com mais de 30 peças e estimativa total de cerca de US$ 25 milhões. O lote principal, Gorille de Sûreté I, está avaliado entre US$ 8 e 12 milhões. A venda abre a série de cinco leilões de design da casa em dezembro, estimada em cerca de US$ 40 milhões.",
    "fontes": [
     [
-     "HENI News",
-     "https://heni.com/news/article/christie-s-20-21-century-art-art-contemporain-incluant-un-hommage-a-hans-mayer-et-denise-rene-auction-in-paris-2026-12-03"
+     "Galerie",
+     "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
+    ],
+    [
+     "Wise Voter",
+     "https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/sothebys-largest-new-york-design-auction-series"
     ]
    ],
    "imagem": {
-    "url": "https://resources.heni.com/4e4350f6-3835-4900-8c90-c3424ed54906.jpg?width=1024&format=jpeg",
-    "credito": "Image courtesy of Christie's (via HENI News)",
-    "alt": "Obras da venda de arte do século 20 e 21 da Christie's em Paris"
+    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/Francois-Xavier-Lalanne-Three-Mouton-de-Pierre-and-Two-Agneau.jpg.jpg",
+    "credito": "Photo: Courtesy of Sotheby's (via Galerie)",
+    "alt": "Esculturas de carneiros de François-Xavier Lalanne"
    }
   },
   {
-   "valor": "3,1",
+   "valor": "5,1",
    "un": "mi",
-   "titulo": "Phillips Londres soma £ 2,4 milhões com recorde de Gideon Rubin",
-   "texto": "A venda de arte moderna e contemporânea da Phillips em Londres, em 3 de dezembro, totalizou £ 2.385.339 (cerca de US$ 3,1 milhões) e marcou novo recorde mundial para o pintor Gideon Rubin. O lote mais alto citado foi Untitled (Alhalkere - My Country), da australiana Emily Kam Kngwarray, por £ 109.650.",
+   "titulo": "Patek Philippe de 1961 alcança recorde na Christie's Nova York",
+   "texto": "Um Patek Philippe de hora dupla, referência 345/1, desenhado por Louis Cottier por volta de 1961 em ouro branco e amarelo, foi vendido em 4 de dezembro por cerca de US$ 5,1 milhões, muito acima da estimativa de US$ 800 mil a 1,6 milhão. Guardado pela mesma família por 65 anos e inédito no mercado, é um de apenas sete exemplares; segundo a imprensa, o valor é recorde para a casa em Nova York.",
    "fontes": [
     [
-     "GSM Global News",
-     "https://gsmglobalnews.com/article/d20261203-mail-phillipsart1.html"
+     "Daily Digest",
+     "https://dailydigest.com/story/rare-patek-philippe-fetches-51-million-a-christies-new-york-record-918179"
+    ],
+    [
+     "JCK",
+     "https://www.jckonline.com/?p=249167"
     ]
    ],
    "imagem": {
-    "url": "https://gsmglobalnews.com/images/news/d20261203-mail-phillipsart1.jpg",
-    "credito": "Photo: Berkeley Square, London. CC BY-SA 2.0, via Wikimedia Commons (via GSM Global News)",
-    "alt": "Berkeley Square, em Londres, sede da Phillips"
+    "url": "https://www.jckonline.com/wp-content/uploads/2026/12/Patek-Philippe-by-Louis-Cottier-Ref-345-1.jpg",
+    "credito": "Photos © Christie's Images Ltd. 2026 (via JCK)",
+    "alt": "Relógio Patek Philippe de hora dupla desenhado por Louis Cottier"
    }
   }
  ],
  "brasil": [
   {
    "tag": "Rio de Janeiro",
-   "titulo": "FotoRio 2026 abre hoje 12 mostras no centro do Rio",
-   "texto": "A abertura é às 16h no Centro Cultural Justiça Federal, com visitação de 6 de dezembro a 14 de fevereiro, de terça a domingo, das 11h às 19h, e entrada gratuita. Entre os trabalhos está Querido Pai, de Danilo Zocatelli, radicado na Inglaterra e finalista do Prêmio Dior de Fotografia em 2025, que encena com o próprio pai, no interior do Brasil, a relação entre pai e filho. Há ainda M'kumba, de Gui Christ, e Terra Vermelha, de Tommaso Protti.",
+   "titulo": "Parque Lage espalha obras de mais de 70 artistas ao ar livre",
+   "texto": "A mostra Ar livre artes visuais, organizada por Xico Chaves, integra trabalhos à paisagem do parque e da Floresta da Tijuca até 14 de fevereiro, com nomes como Ernesto Neto, Laura Lima, Marcos Chaves, Elizabeth Jobim e Rubem Grilo. Hoje, das 10h às 17h, a Escola de Artes Visuais ainda recebe a Feira de Impressos, com zines, fotos e gravuras, e a mostra Quatro meses, quatro visadas, com curadoria de Clarissa Diniz e Marcelo Campos. Tudo gratuito.",
    "fontes": [
     [
-     "Estado de Minas",
-     "https://www.em.com.br/mundo-corporativo/2026/12/7548201-fotorio-2026-destaca-danilo-zocatelli-e-sua-exposicao.html"
-    ],
-    [
-     "Dasartes",
-     "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
+     "ABIH-RJ",
+     "https://abihrj.com.br/noticias/eav-parque-lage-feira-impressos-feira-crespa-exposicao-ar-livre-4-a-6-dezembro-2026"
     ]
    ],
    "imagem": {
-    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/11/26094140/Mkumba_001-scaled-e1795696946861-300x237.jpg",
-    "credito": "A verdadeira imagem de Yemanjá. Salvador (2023). Foto: Gui Christ (via Dasartes)",
-    "alt": "Fotografia da série M'kumba, de Gui Christ"
+    "url": "https://abihrj.com.br/wp-content/uploads/2026/12/eav-parque-lage-feira-impressos-feira-crespa-exposicao-ar-livre-4-a-6-dezembro-2026.webp",
+    "credito": "Foto: Divulgação/Secec-RJ (via ABIH-RJ)",
+    "alt": "Feira de Impressos na alameda da Escola de Artes Visuais do Parque Lage"
    }
   },
   {
-   "tag": "Grande BH",
-   "titulo": "Cerâmicas de Luiza Soares ocupam a Estação das Artes, em Contagem",
-   "texto": "Proliferar a Forma e Desdobrar o Corpo, primeira individual da ceramista, abre hoje às 16h na Estação das Artes Bernardo Monteiro, com entrada gratuita, e segue até 31 de janeiro. São três salas: esculturas de cogumelos, algumas com mais de um metro, formas orgânicas que remetem ao corpo feminino e um vídeo sobre o processo da artista. A expografia é de Gabriel Castro, da Mobio Arquitetura.",
+   "tag": "Minas Gerais",
+   "titulo": "Inhotim fecha os 20 anos com obras novas e entrada gratuita às quartas",
+   "texto": "Em dezembro, o instituto em Brumadinho mantém em cartaz Contraplano, obra ao ar livre de Lais Myrrha num dos pontos mais altos do parque, Dupla Cura, de Dalton Paula, com mais de cem trabalhos, e a coletiva de 22 artistas indígenas que marca os dez anos da galeria Maxita Yano. The Murder of Crows, de Janet Cardiff e George Miller, voltou à Galeria Galpão. A entrada é gratuita às quartas e no último domingo do mês, 27, com retirada prévia no Sympla; o parque fecha em 24, 25 e 31 de dezembro.",
    "fontes": [
     [
-     "O Tempo",
-     "https://www.otempo.com.br/entretenimento/2026/12/4/cogumelos-inspiram-esculturas-em-ceramica-da-primeira-exposicao-individual-de-luiza-soares"
+     "Inhotim",
+     "https://www.inhotim.org.br/en/eventos/dezembro-no-inhotim-3/"
     ]
    ],
    "imagem": {
-    "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/4/entretenimento-luiza-soares-contagem-1796406900.jpg",
-    "credito": "Foto: Breno Mayer/Divulgação (via O Tempo)",
-    "alt": "Esculturas em cerâmica de Luiza Soares inspiradas em cogumelos"
+    "url": "https://www.inhotim.org.br/wp-content/uploads/2026/11/Dezembro-no-Inhotim_PAGINA_YujiKodato-32.jpg-1024x1024.png",
+    "credito": "Foto: Yuji Kodato (via Inhotim)",
+    "alt": "Paisagem e obra no Instituto Inhotim, em Brumadinho"
    }
   },
   {
    "tag": "São Paulo",
-   "titulo": "Museu do Futebol abre mostra com fotos premiadas",
-   "texto": "Reinvenções do Jogo reúne, a partir de hoje, 29 fotografias vencedoras dos concursos anuais do museu, registros históricos do acervo do Instituto Moreira Salles e um mural de Marina Ceglie da Silva e Cleber TTC. Visitação de terça a domingo, das 9h às 18h, no Pacaembu, com ingresso a R$ 25.",
+   "titulo": "Instituto Tomie Ohtake celebra 25 anos com grande retrospectiva da artista",
+   "texto": "Tomie Ohtake – O sol daqui reúne cerca de 150 itens, entre eles uns cem quadros, das primeiras pinturas figurativas feitas na Mooca às abstrações, gravuras e obras públicas, como as ondas de concreto da avenida 23 de Maio. Cartas, colagens e registros das pinturas cegas do fim dos anos 1950 aparecem pela primeira vez. A curadoria é coletiva, e a mostra segue até 21 de fevereiro, de terça a domingo, das 11h às 19h, com entrada gratuita.",
    "fontes": [
     [
-     "Agência SP",
-     "https://www.agenciasp.sp.gov.br/cultura/agenda-viva-sp-destaca-exposicoes-ineditas-e-chegada-do-clima-natalino/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.agenciasp.sp.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-20-at-11-07-18-1024x682.webp",
-    "credito": "Foto: Nilton Fukuda / Secretaria da Cultura, Economia e Indústria Criativas do Estado de São Paulo (via Agência SP)",
-    "alt": "Exposição Reinvenções do Jogo no Museu do Futebol"
-   }
-  },
-  {
-   "tag": "Belo Horizonte",
-   "titulo": "Bienal de São Paulo deixa o Palácio das Artes no domingo",
-   "texto": "A itinerância da 36ª Bienal, com cerca de 80 obras de 21 artistas, entre eles Maria Auxiliadora, Ming Smith e Nádia Taquary, termina no domingo, 6 de dezembro. Entrada gratuita, de terça a sábado das 9h30 às 21h e domingo das 17h às 21h.",
-   "fontes": [
-    [
-     "SouBH",
-     "https://soubh.uai.com.br/noticias/cultura/rascunho-automaticobienal-de-sao-paulo-reune-80-obras-no-palacio-das-artes-em-bh/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://soubh.uai.com.br/wp-content/uploads/2026/09/bienal.jpeg",
-    "credito": "Foto: Divulgação (via SouBH)",
-    "alt": "Obra da itinerância da 36ª Bienal de São Paulo no Palácio das Artes"
-   }
-  },
-  {
-   "tag": "Rio de Janeiro",
-   "titulo": "Gordon Parks chega ao CCBB Rio",
-   "texto": "\"Gordon Parks: A América sou eu\", maior mostra do fotógrafo americano na América Latina, abre em 9 de dezembro no 2º andar do CCBB e fica até 8 de março. Realizada pelo Instituto Moreira Salles com a Gordon Parks Foundation e curadoria de Janaína Damasceno, reúne cerca de 200 fotografias, além de filmes e revistas, com imagens da passagem de Parks pelo Rio em 1961.",
-   "fontes": [
-    [
-     "Conexão In",
-     "https://conexaoin.com.br/ccbb-rio-encerra-2026-com-exposicao-internacional-estreias-nos-palcos-e-programacao-especial-de-fim-de-ano/"
-    ],
-    [
-     "Gordon Parks Foundation",
-     "https://gordonparksfoundation.org/exhibitions/museum-exhibitions/gordon-parks-america-is-me-gordon-parks-a-america-sou-eu"
+     "Catraca Livre",
+     "https://catracalivre.com.br/gira/instituto-tomie-ohtake-abre-grande-retrospectiva-gratuita-da-artista-em-celebracao-aos-seus-25-anos/"
     ],
     [
      "NeoFeed",
-     "https://neofeed.com.br/finde/quando-ver-tambem-e-escutar-a-licao-do-fotografo-gordon-parks/"
+     "https://neofeed.com.br/finde/tomie-ohtake-sob-o-sol-brasileiro-os-25-anos-do-instituto-da-artista/"
     ]
    ],
    "imagem": {
-    "url": "https://neofeed.com.br/wp-content/uploads/2025/10/O-homem-invisivel-Harlem-Nova-York-1952-Foto-de-Gordon-Parks-Cortesia-%C2%A9-Fundacao-Gordon-Parks.webp",
-    "credito": "O homem invisível, Harlem, Nova York, 1952. Foto: Gordon Parks/Cortesia © Fundação Gordon Parks (via NeoFeed)",
-    "alt": "Fotografia O homem invisível, de Gordon Parks, no Harlem"
+    "url": "https://catracalivre.com.br/i/IC18dQ9uEd4X9bKC80VaFRUedbX0lRyVfyuKyMJ6YDY/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMS8xOTUzLTU0eDUzY20tc2NhbGVkLmpwZw",
+    "credito": "Imagem: reprodução / Catraca Livre",
+    "alt": "Pintura de Tomie Ohtake na retrospectiva O sol daqui"
    }
   }
  ],
  "referencia": {
   "k": "Referência do dia · Arquitetura",
-  "titulo": "Oscar Niemeyer, Igreja de São Francisco de Assis",
-  "ano": "Pampulha, Belo Horizonte, 1943",
-  "texto": "Abóbadas parabólicas de concreto fazem da igrejinha da Pampulha o edifício mais ousado do conjunto que Niemeyer projetou para Juscelino Kubitschek. A obra reúne a Via Sacra em 14 painéis e o mural do altar de Candido Portinari, o paisagismo de Roberto Burle Marx e os baixos-relevos em bronze de Alfredo Ceschiatti no batistério. A forma incomum fez a Igreja recusar a consagração por 14 anos, até 1959. Desde 2016, o Conjunto Moderno da Pampulha é Patrimônio Mundial da Unesco, um lembrete de como arquitetura, pintura e paisagem podem nascer juntas.",
+  "titulo": "Lina Bo Bardi, Museu de Arte de São Paulo (MASP)",
+  "ano": "Avenida Paulista, São Paulo, 1968",
+  "texto": "Inaugurado em 7 de novembro de 1968 no terreno do antigo Belvedere Trianon, o MASP de Lina Bo Bardi suspende a pinacoteca sobre um vão livre de cerca de 74 metros, sem pilares intermediários, para preservar a vista do vale e entregar à cidade uma praça coberta. O cálculo estrutural teve papel decisivo de José Carlos de Figueiredo Ferraz. Dentro, os cavaletes de cristal tiravam as pinturas das paredes e as punham no meio do salão, lado a lado, sem hierarquia, uma ideia retomada pelo museu desde 2015. É uma aula sobre como um edifício pode ser, ao mesmo tempo, abrigo para arte e espaço público.",
   "fontes": [
    [
-    "Google Arts & Culture / Unesco",
-    "https://artsandculture.google.com/asset/são-francisco-de-assis-church-pampulha-modern-ensemble/twFEpKrH9Qn6Yw?hl=en"
+    "ArchDaily",
+    "https://www.archdaily.com/1114134/lina-bo-bardis-masp-turns-50?video=true"
    ],
    [
-    "Wikipedia",
-    "https://en.wikipedia.org/wiki/Church_of_Saint_Francis_of_Assisi,_Pampulha"
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/cbradar/como-foi-construido-o-vao-livre-do-masp/"
    ]
   ],
   "imagem": {
-   "url": "https://lh3.googleusercontent.com/ci/AL18g_RKM06Bvkh0XhRoAl0saHOwZI6q8GummKSWcMuP8zoNe4I3zywhzjl21fVzhv2ZXu-gAPlCtzA",
-   "credito": "Embratur (via Unesco World Heritage / Google Arts & Culture)",
-   "alt": "Igreja de São Francisco de Assis, na Pampulha, com suas abóbadas de concreto"
+   "url": "https://images.adsttc.com/media/images/5bda/f9c0/f197/cc45/e900/0385/large_jpg/Vista_externa_do_MASP_na_avenida_Paulista__década_de_1980._Crédito_Luiz_Ossaka._Arquivo_do_Centro_de_Pesquisa_do_MASP.jpg?1541077431",
+   "credito": "Foto: Luiz Ossaka. Arquivo do Centro de Pesquisa do MASP (via ArchDaily)",
+   "alt": "Vista externa do MASP na avenida Paulista nos anos 1980"
   }
  },
  "fotografia": {
-  "titulo": "World Press Photo abre inscrições com prêmios de Natureza e Esporte",
-  "texto": "O concurso de 2027 recebe inscrições gratuitas de profissionais até 13 de janeiro e ganha dois novos reconhecimentos, o Nature Award e o Sports Award, escolhidos pelo júri entre os inscritos nas categorias Singles e Stories, sem inscrição separada. Os prêmios chegam a € 11 mil. Antes disso, vencem o Exposure One, na próxima terça, 8 de dezembro, o LensCulture Art Photography Awards, em 16 de dezembro, e o Oppo Photography Awards, gratuito e com US$ 76,5 mil em prêmios, em 31 de dezembro.",
+  "titulo": "Sony World Photography Awards chega à 20ª edição com categoria para arquivos",
+  "texto": "A premiação gratuita da World Photography Organisation tem prazos em janeiro: 5 de janeiro para Single Image (o antigo Open) e Youth, e 12 de janeiro para Series, o antigo Professional. Entre as novidades estão a categoria Histories, para projetos sobre memória pessoal e coletiva que podem incluir material de arquivo, e Animal Portraits. O Fotógrafo do Ano leva US$ 25 mil e uma apresentação individual na exposição de Somerset House, em Londres; o vencedor geral de Single Image recebe US$ 5 mil. Os trabalhos são julgados de forma anônima.",
   "prazos": [
    [
     "Exposure One Nature Photography Contest",
@@ -207,7 +175,7 @@
     "31 dez 2026"
    ],
    [
-    "Sony World Photography Awards · Single Image",
+    "Sony World Photography Awards · Single Image e Youth",
     "05 jan 2027"
    ],
    [
@@ -225,54 +193,30 @@
   ],
   "fontes": [
    [
-    "Digital Camera World",
-    "https://www.digitalcameraworld.com/photography/awards-and-competitions/all-award-winning-photographers-started-somewhere-10-photography-contests-to-get-your-work-noticed-this-december"
+    "Sony UK",
+    "https://www.sony.co.uk/presscentre/sony-world-photography-awards-2027-competition-launch"
    ],
    [
     "PetaPixel",
-    "https://petapixel.com/2026/10/20/world-press-photo-adds-nature-and-sports-awards-for-2027-contest/"
+    "https://petapixel.com/2026/09/24/15-photos-to-inspire-you-to-enter-the-sony-world-photography-awards-2027/"
    ],
    [
-    "World Press Photo",
-    "https://www.worldpressphoto.org/contest/how-to-enter"
+    "World Photography Organisation",
+    "https://www.worldphoto.org/sony-world-photography-awards/open"
    ]
   ],
   "imagem": {
-   "url": "https://cdn.mos.cms.futurecdn.net/EHAGGbkFgMdtThsfF5kNjV-2126-80.jpg",
-   "credito": "Peter Travers / Future (via Digital Camera World)",
-   "alt": "Fotógrafo em ação, imagem de abertura do guia de concursos de dezembro"
+   "url": "https://www.worldphoto.org/sites/default/files/styles/max_2600x2600/public/image_media-files-05/Single%20Image_0.jpg?itok=ekao7x5d",
+   "credito": "Imagem: reprodução / World Photography Organisation",
+   "alt": "Imagem de divulgação da competição Single Image do Sony World Photography Awards"
   }
  },
  "agenda": [
   [
-   "2026-12-05",
-   "FotoRio 2026",
-   "Abertura de 12 mostras no CCJF, Rio, às 16h",
-   "https://www.em.com.br/mundo-corporativo/2026/12/7548201-fotorio-2026-destaca-danilo-zocatelli-e-sua-exposicao.html"
-  ],
-  [
-   "2026-12-05",
-   "Luiza Soares · Proliferar a Forma e Desdobrar o Corpo",
-   "Abertura às 16h, Estação das Artes, Contagem",
-   "https://www.otempo.com.br/entretenimento/2026/12/4/cogumelos-inspiram-esculturas-em-ceramica-da-primeira-exposicao-individual-de-luiza-soares"
-  ],
-  [
-   "2026-12-05",
-   "Reinvenções do Jogo",
-   "Abertura no Museu do Futebol, São Paulo",
-   "https://www.agenciasp.sp.gov.br/cultura/agenda-viva-sp-destaca-exposicoes-ineditas-e-chegada-do-clima-natalino/"
-  ],
-  [
    "2026-12-06",
-   "Art Basel Miami Beach",
-   "Último dia aberta ao público",
-   "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach"
-  ],
-  [
-   "2026-12-06",
-   "36ª Bienal de São Paulo · itinerância",
-   "Último dia no Palácio das Artes, BH",
-   "https://soubh.uai.com.br/noticias/cultura/rascunho-automaticobienal-de-sao-paulo-reune-80-obras-no-palacio-das-artes-em-bh/"
+   "Memphis Art Museum",
+   "Abertura da nova sede de Herzog & de Meuron, Memphis",
+   "https://www.memphisflyer.com/memphis-art-museum-opens-december-6/"
   ],
   [
    "2026-12-08",
@@ -293,6 +237,12 @@
    "https://conexaoin.com.br/ccbb-rio-encerra-2026-com-exposicao-internacional-estreias-nos-palcos-e-programacao-especial-de-fim-de-ano/"
   ],
   [
+   "2026-12-10",
+   "Turner Prize 2026",
+   "Anúncio do vencedor em Middlesbrough",
+   "https://alt-africa.com/2026/12/03/skin-to-present-turner-prize-2026-in-middlesbrough"
+  ],
+  [
    "2026-12-12",
    "JUNTA · Feira de Arte Contemporânea",
    "Galeria Mama Cadela, BH; também 13 de dezembro",
@@ -303,6 +253,18 @@
    "LensCulture Art Photography Awards",
    "Prazo final de inscrição",
    "https://www.lensculture.com/photo-competitions/art-photography-awards"
+  ],
+  [
+   "2026-12-18",
+   "Prêmio Décio Noviello · fotografia",
+   "Abertura das mostras no Palácio das Artes, BH",
+   "https://dasartes.com.br/de-arte-a-z/fundacao-clovis-salgado-abre-inscricoes-para-6a-edicao-do-premio-decio-noviello/"
+  ],
+  [
+   "2027-01-05",
+   "Sony World Photography Awards",
+   "Prazo de Single Image e Youth",
+   "https://www.worldphoto.org/sony-world-photography-awards/open"
   ]
  ]
 }
