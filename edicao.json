@@ -1,139 +1,131 @@
 {
- "data": "2026-12-06",
- "numero": 7,
+ "data": "2026-12-07",
+ "numero": 8,
  "destaque": {
-  "kicker": "Arquitetura · Memphis",
-  "titulo": "Memphis Art Museum abre hoje em prédio de Herzog & de Meuron às margens do Mississippi",
-  "texto": "O antigo Memphis Brooks Museum of Art deixa o Overton Park e reabre neste domingo, 6 de dezembro, com novo nome e sede própria num quarteirão inteiro do centro de Memphis, no alto do barranco sobre o rio Mississippi. O edifício, de cerca de 11.700 m², é dos suíços Herzog & de Meuron, com o escritório local Archimania como arquiteto responsável; o jardim de esculturas na cobertura, de aproximadamente 4.600 m², leva a assinatura do Olin. O projeto custou US$ 222 milhões, amplia em 50% a área de galerias e multiplica por sete os espaços de convivência. O acervo de quase 10 mil objetos ganha uma montagem que mistura épocas e geografias em 15 núcleos temáticos, e a mostra de abertura é a primeira panorâmica do Hooks Brothers Studio, estúdio fotográfico negro da Beale Street que retratou a comunidade da cidade entre 1907 e 1984. Moradores do condado de Shelby passam a entrar de graça.",
-  "leitura": "Mais um museu americano aposta na arquitetura de autor e na mudança para o centro da cidade como estratégia de público: a meta é passar de 125 mil para 300 mil visitantes por ano. Para arquitetos e curadores, vale observar a decisão de abolir a hierarquia entre gêneros e períodos na montagem do acervo, e o lugar de honra dado à fotografia de estúdio.",
+  "kicker": "Paisagem · Rio de Janeiro",
+  "titulo": "ABERTO chega ao Rio e ocupa o Sítio Roberto Burle Marx com 120 obras de 66 artistas",
+  "texto": "Criada em 2022 por Filipe Assis para ocupar casas de forte valor arquitetônico e acesso restrito, como a residência de Oscar Niemeyer em São Paulo e a Maison La Roche, de Le Corbusier, em Paris, a ABERTO faz sua sexta edição pela primeira vez fora de São Paulo: no Sítio Roberto Burle Marx, em Barra de Guaratiba, patrimônio mundial da Unesco. São cerca de 120 obras de 66 artistas brasileiros e estrangeiros, distribuídas por mais de 400 mil m² em quatro núcleos: Jardim de Esculturas, Residência, Cozinha de Pedra e Ateliê. Entre os nomes estão Adriana Varejão, Beatriz Milhazes, Lucas Arruda, Ernesto Neto, Luiz Zerbini, Lygia Pape, Tunga, Tomie Ohtake, Dalton Paula e o fotógrafo Mauro Restiffe. A curadoria é de Filipe Assis com Kiki Mazzucchelli e Claudia Moreira Salles, que assina também a cenografia, e Lauro Cavalcanti como convidado. Até 14 de fevereiro, de quarta a domingo, das 9h às 17h; ingressos de R$ 40 a R$ 55.",
+  "leitura": "O sítio que Burle Marx comprou em 1949 e transformou em laboratório de mais de 3.500 espécies tropicais vira, por dez semanas, uma grande galeria a céu aberto. Para arquitetos e paisagistas, é a chance rara de ver a casa, o ateliê e os jardins ativados por arte contemporânea; para colecionadores, um recorte forte da produção brasileira atual no mesmo percurso de modernistas históricos.",
   "fontes": [
    [
-    "The Art Newspaper",
-    "https://www.theartnewspaper.com/2026/12/03/new-memphis-art-museum-opens-2026"
+    "Forbes Brasil",
+    "https://forbes.com.br/forbes-life/2026/12/aberto6-no-sitio-burle-marx-e-a-exposicao-imperdivel-do-verao-no-rio-de-janeiro/"
    ],
    [
-    "Memphis Flyer",
-    "https://www.memphisflyer.com/memphis-art-museum-opens-december-6/"
+    "Diário do Rio",
+    "https://diariodorio.com/agenda/2026/12/03/aberto-chega-ao-rio-pela-primeira-vez-e-ocupa-o-sitio-roberto-burle-marx-com-120-obras-de-arte-contemporanea.html"
    ]
   ],
   "imagem": {
-   "url": "https://cdn.sanity.io/images/cxgd3urn/production/ef70e96cab887fc636844dbdf043aed79a31b9a1-2000x1334.jpg?rect=0,67,2000,1200&w=1200&h=720&q=85&fit=crop&auto=format",
-   "credito": "Foto: © Iwan Baan, cortesia Memphis Art Museum (via The Art Newspaper)",
-   "alt": "Novo edifício do Memphis Art Museum, de Herzog & de Meuron, no centro de Memphis"
+   "url": "https://forbes.com.br/wp-content/uploads/2026/12/aberto-1200x675.jpg",
+   "credito": "Foto: Peter Wrede (via Forbes Brasil)",
+   "alt": "Jardins do Sítio Roberto Burle Marx, em Barra de Guaratiba, sede da ABERTO 6"
   }
  },
  "leiloes": [
   {
-   "valor": "15,9",
+   "valor": "8,8",
    "un": "mi",
-   "titulo": "Terrina de prata de Meissonnier bate recorde mundial na Christie's Londres",
-   "texto": "Peça em forma de concha estilizada criada nos anos 1730 pelo ourives francês Juste-Aurèle Meissonnier, a terrina foi arrematada na terça, 1º de dezembro, por £ 12,1 milhões (cerca de US$ 15,9 milhões), o dobro da estimativa máxima de £ 6 milhões. É o maior valor já pago em leilão por um objeto de prata. O comprador não foi identificado.",
+   "titulo": "F.P. Journe de 1999 lidera leilão de relógios da Phillips em Nova York",
+   "texto": "O Tourbillon Souscription nº 13, em platina, é um dos 20 primeiros exemplares vendidos por subscrição para financiar o nascimento da marca de François-Paul Journe. Com o contrato original de 1998 e o estojo de madeira, foi arrematado por US$ 8,832 milhões no The New York Watch Auction: XV, muito acima da estimativa de mais de US$ 1 milhão.",
    "fontes": [
     [
-     "NBC New York / AP",
-     "https://www.nbcnewyork.com/news/national-international/silver-soup-dish-auction-records-sells-16-million/6578433/"
+     "Phillips",
+     "https://www.phillips.com/detail/fp-journe/NY080226/10"
     ]
    ],
    "imagem": {
-    "url": "https://media.nbcnewyork.com/2026/12/GettyImages-2305984690.jpg?quality=85&strip=all&crop=0px%2C308px%2C5837px%2C3283px&resize=1200%2C675",
-    "credito": "Foto: Alishia Abodunde/Getty Images (via NBC New York)",
-    "alt": "Terrina de prata de Juste-Aurèle Meissonnier exposta na Christie's de Londres"
+    "url": "https://dist.phillips.com/auction-assets/NY080226/241899_001.jpg?fit=bounds&optimize=medium&width=1302&height=2000",
+    "credito": "Imagem: reprodução / Phillips",
+    "alt": "Relógio F.P. Journe Tourbillon Souscription nº 13, de 1999"
    }
   },
   {
-   "valor": "25",
+   "valor": "6",
    "un": "mi",
-   "titulo": "Sotheby's dedica leilão inteiro a Les Lalanne em Nova York",
-   "texto": "Les Lalanne: Beyond Imagination, primeiro leilão de vários proprietários da Sotheby's só com obras de Claude e François-Xavier Lalanne, acontece na terça, 8 de dezembro, no Breuer, com mais de 30 peças e estimativa total de cerca de US$ 25 milhões. O lote principal, Gorille de Sûreté I, está avaliado entre US$ 8 e 12 milhões. A venda abre a série de cinco leilões de design da casa em dezembro, estimada em cerca de US$ 40 milhões.",
+   "titulo": "Miró de US$ 6 milhões puxa as vendas na Art Basel Miami Beach",
+   "texto": "Nos primeiros dias da feira, a Hauser & Wirth vendeu uma pintura de Joan Miró por US$ 6 milhões, além de States of Mind, de George Condo, e Q5, de Mark Bradford, por cerca de US$ 3,5 milhões cada. A David Zwirner colocou uma tela de Cecily Brown de 2012 por US$ 5,8 milhões, enquanto galerias do sul da Flórida relataram vendas consistentes na faixa de US$ 7,5 mil a US$ 35 mil.",
    "fontes": [
     [
-     "Galerie",
-     "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
-    ],
-    [
-     "Wise Voter",
-     "https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/sothebys-largest-new-york-design-auction-series"
+     "The Art Newspaper",
+     "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
     ]
    ],
    "imagem": {
-    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/Francois-Xavier-Lalanne-Three-Mouton-de-Pierre-and-Two-Agneau.jpg.jpg",
-    "credito": "Photo: Courtesy of Sotheby's (via Galerie)",
-    "alt": "Esculturas de carneiros de François-Xavier Lalanne"
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/57a1838502eee9376a8074f2227b4d53dea7a6b8-3199x2133.jpg?rect=0,108,3199,1919&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credito": "Foto: Liliana Mora (via The Art Newspaper)",
+    "alt": "Visitantes na Art Basel Miami Beach 2026"
    }
   },
   {
-   "valor": "5,1",
+   "valor": "2,9",
    "un": "mi",
-   "titulo": "Patek Philippe de 1961 alcança recorde na Christie's Nova York",
-   "texto": "Um Patek Philippe de hora dupla, referência 345/1, desenhado por Louis Cottier por volta de 1961 em ouro branco e amarelo, foi vendido em 4 de dezembro por cerca de US$ 5,1 milhões, muito acima da estimativa de US$ 800 mil a 1,6 milhão. Guardado pela mesma família por 65 anos e inédito no mercado, é um de apenas sete exemplares; segundo a imprensa, o valor é recorde para a casa em Nova York.",
+   "titulo": "Calder abre a lista da venda de arte moderna da Bonhams em Paris",
+   "texto": "A venda de arte pós-guerra e contemporânea de 3 de dezembro, na avenue Hoche, somou € 2,9 milhões. No topo ficou um stabile sem título de Alexander Calder, de cerca de 1945, arrematado por € 512,6 mil, acima da estimativa de € 250 mil a 350 mil.",
    "fontes": [
     [
-     "Daily Digest",
-     "https://dailydigest.com/story/rare-patek-philippe-fetches-51-million-a-christies-new-york-record-918179"
+     "World Art News",
+     "https://worldart.news/2026/12/04/calder-bonnard-512600-bonhams-paris-auction/"
     ],
     [
-     "JCK",
-     "https://www.jckonline.com/?p=249167"
+     "Martin Cid Magazine",
+     "https://www.martincid.com/art/pierre-bonnard-calder-andre-breton-picabia-bonhams-paris/"
     ]
    ],
    "imagem": {
-    "url": "https://www.jckonline.com/wp-content/uploads/2026/12/Patek-Philippe-by-Louis-Cottier-Ref-345-1.jpg",
-    "credito": "Photos © Christie's Images Ltd. 2026 (via JCK)",
-    "alt": "Relógio Patek Philippe de hora dupla desenhado por Louis Cottier"
+    "url": "https://i0.wp.com/worldart.news/wp-content/uploads/2026/12/alexander-calder-untitled-1945-square.jpg?fit=1400%2C1400&ssl=1",
+    "credito": "Image courtesy of Bonhams (via World Art News)",
+    "alt": "Obra sem título de Alexander Calder, de cerca de 1945"
    }
   }
  ],
  "brasil": [
   {
    "tag": "Rio de Janeiro",
-   "titulo": "Parque Lage espalha obras de mais de 70 artistas ao ar livre",
-   "texto": "A mostra Ar livre artes visuais, organizada por Xico Chaves, integra trabalhos à paisagem do parque e da Floresta da Tijuca até 14 de fevereiro, com nomes como Ernesto Neto, Laura Lima, Marcos Chaves, Elizabeth Jobim e Rubem Grilo. Hoje, das 10h às 17h, a Escola de Artes Visuais ainda recebe a Feira de Impressos, com zines, fotos e gravuras, e a mostra Quatro meses, quatro visadas, com curadoria de Clarissa Diniz e Marcelo Campos. Tudo gratuito.",
+   "titulo": "CCBB Rio recebe a maior mostra de Gordon Parks já feita na América Latina",
+   "texto": "Gordon Parks: A América sou eu abre na quarta, 9 de dezembro, com cerca de 200 itens entre fotografias, filmes e documentos do fotógrafo, cineasta e escritor americano que registrou a vida negra nos Estados Unidos a partir dos anos 1940. A mostra fica em cartaz até 8 de março.",
    "fontes": [
     [
-     "ABIH-RJ",
-     "https://abihrj.com.br/noticias/eav-parque-lage-feira-impressos-feira-crespa-exposicao-ar-livre-4-a-6-dezembro-2026"
+     "Conexão In",
+     "https://conexaoin.com.br/ccbb-rio-encerra-2026-com-exposicao-internacional-estreias-nos-palcos-e-programacao-especial-de-fim-de-ano/"
     ]
    ],
    "imagem": {
-    "url": "https://abihrj.com.br/wp-content/uploads/2026/12/eav-parque-lage-feira-impressos-feira-crespa-exposicao-ar-livre-4-a-6-dezembro-2026.webp",
-    "credito": "Foto: Divulgação/Secec-RJ (via ABIH-RJ)",
-    "alt": "Feira de Impressos na alameda da Escola de Artes Visuais do Parque Lage"
+    "url": "https://ims.com.br/wp-content/uploads/2025/09/43.029_GordonParks_1920x1080.jpg",
+    "credito": "Imagem: reprodução / Instituto Moreira Salles",
+    "alt": "Fotografia de Gordon Parks na divulgação da mostra A América sou eu"
    }
   },
   {
    "tag": "Minas Gerais",
-   "titulo": "Inhotim fecha os 20 anos com obras novas e entrada gratuita às quartas",
-   "texto": "Em dezembro, o instituto em Brumadinho mantém em cartaz Contraplano, obra ao ar livre de Lais Myrrha num dos pontos mais altos do parque, Dupla Cura, de Dalton Paula, com mais de cem trabalhos, e a coletiva de 22 artistas indígenas que marca os dez anos da galeria Maxita Yano. The Murder of Crows, de Janet Cardiff e George Miller, voltou à Galeria Galpão. A entrada é gratuita às quartas e no último domingo do mês, 27, com retirada prévia no Sympla; o parque fecha em 24, 25 e 31 de dezembro.",
+   "titulo": "JUNTA comemora dez anos com segunda semana de feira em Santa Tereza",
+   "texto": "A feira de arte contemporânea de Belo Horizonte encerra sua edição comemorativa na Galeria Mama Cadela, no bairro Santa Tereza, nos dias 12 e 13 de dezembro, das 10h às 20h. São cerca de 50 artistas, com entrada gratuita.",
    "fontes": [
     [
-     "Inhotim",
-     "https://www.inhotim.org.br/en/eventos/dezembro-no-inhotim-3/"
+     "Agenda BH",
+     "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
     ]
    ],
    "imagem": {
-    "url": "https://www.inhotim.org.br/wp-content/uploads/2026/11/Dezembro-no-Inhotim_PAGINA_YujiKodato-32.jpg-1024x1024.png",
-    "credito": "Foto: Yuji Kodato (via Inhotim)",
-    "alt": "Paisagem e obra no Instituto Inhotim, em Brumadinho"
+    "url": "https://agendabh.com.br/wp-content/uploads/2026/12/unnamed-23-990x447.jpg",
+    "credito": "Imagem: reprodução / Agenda BH",
+    "alt": "Divulgação da JUNTA, feira de arte contemporânea em Belo Horizonte"
    }
   },
   {
    "tag": "São Paulo",
-   "titulo": "Instituto Tomie Ohtake celebra 25 anos com grande retrospectiva da artista",
-   "texto": "Tomie Ohtake – O sol daqui reúne cerca de 150 itens, entre eles uns cem quadros, das primeiras pinturas figurativas feitas na Mooca às abstrações, gravuras e obras públicas, como as ondas de concreto da avenida 23 de Maio. Cartas, colagens e registros das pinturas cegas do fim dos anos 1950 aparecem pela primeira vez. A curadoria é coletiva, e a mostra segue até 21 de fevereiro, de terça a domingo, das 11h às 19h, com entrada gratuita.",
+   "titulo": "Museu da Língua Portuguesa reúne Vik Muniz e Bispo do Rosário em nova temporária",
+   "texto": "Com curadoria da escritora e filósofa Keyna Eleison, Tomar a palavra/Reescrever o mapa abre em 11 de dezembro e reúne cerca de 50 trabalhos de artistas visuais, músicos, arquitetos, cozinheiros e pensadores das Américas, da África, da Ásia e da Europa. Entre os destaques estão o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, de Vik Muniz, feita com fragmentos de cédulas descartadas pela Casa da Moeda. Até junho de 2027; ingresso de R$ 25, gratuito às terças e domingos.",
    "fontes": [
     [
      "Catraca Livre",
-     "https://catracalivre.com.br/gira/instituto-tomie-ohtake-abre-grande-retrospectiva-gratuita-da-artista-em-celebracao-aos-seus-25-anos/"
-    ],
-    [
-     "NeoFeed",
-     "https://neofeed.com.br/finde/tomie-ohtake-sob-o-sol-brasileiro-os-25-anos-do-instituto-da-artista/"
+     "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
     ]
    ],
    "imagem": {
-    "url": "https://catracalivre.com.br/i/IC18dQ9uEd4X9bKC80VaFRUedbX0lRyVfyuKyMJ6YDY/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMS8xOTUzLTU0eDUzY20tc2NhbGVkLmpwZw",
+    "url": "https://catracalivre.com.br/i/zNWgGYfT1VUIvqRAsEwELuVvIki-9WWRPfICdJqc6Uc/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi9hbmEtc2lsdmEtc2lsLTEyNS1vcmlnaW5hbC0xLXNjYWxlZC1lMTc5NjE0OTIzMjkyNS5qcGc",
     "credito": "Imagem: reprodução / Catraca Livre",
-    "alt": "Pintura de Tomie Ohtake na retrospectiva O sol daqui"
+    "alt": "Obra da exposição Tomar a palavra/Reescrever o mapa"
    }
   }
  ],
@@ -159,13 +151,9 @@
   }
  },
  "fotografia": {
-  "titulo": "Sony World Photography Awards chega à 20ª edição com categoria para arquivos",
-  "texto": "A premiação gratuita da World Photography Organisation tem prazos em janeiro: 5 de janeiro para Single Image (o antigo Open) e Youth, e 12 de janeiro para Series, o antigo Professional. Entre as novidades estão a categoria Histories, para projetos sobre memória pessoal e coletiva que podem incluir material de arquivo, e Animal Portraits. O Fotógrafo do Ano leva US$ 25 mil e uma apresentação individual na exposição de Somerset House, em Londres; o vencedor geral de Single Image recebe US$ 5 mil. Os trabalhos são julgados de forma anônima.",
+  "titulo": "World Press Photo abre inscrições de 2027 com prêmios para natureza e esporte",
+  "texto": "O principal concurso de fotojornalismo do mundo recebe trabalhos desde 1º de dezembro e encerra as inscrições em 13 de janeiro, às 13h no horário de Amsterdã. A participação é restrita a profissionais, que precisam comprovar a atividade com credencial de imprensa, filiação a associação fotográfica ou crédito publicado em 2025 ou 2026. A novidade são dois prêmios transversais, Natureza e Esporte, com três vencedores cada, escolhidos pelo júri entre todas as inscrições de fotos únicas e séries, sem inscrição separada.",
   "prazos": [
-   [
-    "Exposure One Nature Photography Contest",
-    "08 dez 2026"
-   ],
    [
     "LensCulture Art Photography Awards",
     "16 dez 2026"
@@ -193,31 +181,21 @@
   ],
   "fontes": [
    [
-    "Sony UK",
-    "https://www.sony.co.uk/presscentre/sony-world-photography-awards-2027-competition-launch"
+    "World Press Photo",
+    "https://www.worldpressphoto.org/contest/how-to-enter"
    ],
    [
-    "PetaPixel",
-    "https://petapixel.com/2026/09/24/15-photos-to-inspire-you-to-enter-the-sony-world-photography-awards-2027/"
-   ],
-   [
-    "World Photography Organisation",
-    "https://www.worldphoto.org/sony-world-photography-awards/open"
+    "Camera Jabber",
+    "https://camerajabber.com/photography-news/world-press-photo-adds-new-nature-and-sports-awards-for-2027-contest/"
    ]
   ],
   "imagem": {
-   "url": "https://www.worldphoto.org/sites/default/files/styles/max_2600x2600/public/image_media-files-05/Single%20Image_0.jpg?itok=ekao7x5d",
-   "credito": "Imagem: reprodução / World Photography Organisation",
-   "alt": "Imagem de divulgação da competição Single Image do Sony World Photography Awards"
+   "url": "https://www.worldpressphoto.org/getmedia/e5d6321c-270b-4063-9b10-ae222492dcf2/WPP-2026Contest-Africa-SIN-IhsaanHaffejee.jpg?maxsidesize=900&resizemode=force",
+   "credito": "Foto: Ihsaan Haffejee, for GroundUp (via World Press Photo)",
+   "alt": "Fotografia premiada na região África do World Press Photo 2026"
   }
  },
  "agenda": [
-  [
-   "2026-12-06",
-   "Memphis Art Museum",
-   "Abertura da nova sede de Herzog & de Meuron, Memphis",
-   "https://www.memphisflyer.com/memphis-art-museum-opens-december-6/"
-  ],
   [
    "2026-12-08",
    "Les Lalanne: Beyond Imagination",
@@ -243,6 +221,18 @@
    "https://alt-africa.com/2026/12/03/skin-to-present-turner-prize-2026-in-middlesbrough"
   ],
   [
+   "2026-12-10",
+   "Breaking Ground",
+   "Primeiro leilão de arte da Sotheby's em Abu Dhabi",
+   "https://thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation"
+  ],
+  [
+   "2026-12-11",
+   "Tomar a palavra/Reescrever o mapa",
+   "Abertura no Museu da Língua Portuguesa, São Paulo",
+   "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
+  ],
+  [
    "2026-12-12",
    "JUNTA · Feira de Arte Contemporânea",
    "Galeria Mama Cadela, BH; também 13 de dezembro",
@@ -261,10 +251,10 @@
    "https://dasartes.com.br/de-arte-a-z/fundacao-clovis-salgado-abre-inscricoes-para-6a-edicao-do-premio-decio-noviello/"
   ],
   [
-   "2027-01-05",
-   "Sony World Photography Awards",
-   "Prazo de Single Image e Youth",
-   "https://www.worldphoto.org/sony-world-photography-awards/open"
+   "2027-01-13",
+   "World Press Photo Contest",
+   "Prazo final de inscrição",
+   "https://www.worldpressphoto.org/contest/how-to-enter"
   ]
  ]
 }
