@@ -1,194 +1,182 @@
 {
- "data": "2026-12-09",
- "numero": 10,
+ "data": "2026-12-10",
+ "numero": 11,
  "destaque": {
-  "kicker": "Museus · Belo Horizonte",
-  "titulo": "Museu Minas Gerais Vale reabre hoje na Praça da Liberdade após dois anos de restauro",
-  "texto": "O antigo Memorial Minas Gerais Vale, inaugurado em 2010, volta ao público nesta quarta-feira, 9 de dezembro, com novo nome e o prédio de 1897, tombado pelo Iepha-MG, restaurado entre 2024 e 2026. A obra recuperou ornamentos originais de paredes e tetos, cobriu o pátio interno e trouxe rampa na entrada, maquetes e réplicas táteis, audiodescrição e textos em braile. A nova exposição de longa duração, sobre a identidade mineira, ocupa 18 espaços com mais de 50 artistas, escritores, fotógrafos e músicos, entre eles Amílcar de Castro, Walter Firmo, Djonga e o Grupo Corpo, além de uma réplica do crânio de Luzia. No terceiro andar, a temporária Brasil: Terra Indígena reúne mais de 2 mil peças e fotografias de 45 artistas indígenas, e O que se abre por dentro apresenta Thatiane Mendes, Pedro Milagres e Sarah Coeli, selecionados pelo 8º Edital Novos Artistas. Entrada gratuita, de terça a sábado, com horário estendido às quintas.",
-  "leitura": "A reabertura devolve ao Circuito Liberdade um de seus edifícios mais emblemáticos e recoloca a Praça como o principal endereço cultural de BH neste fim de ano. Para arquitetos e designers, o restauro é um caso de estudo sobre como incorporar acessibilidade a um prédio tombado sem apagar sua ornamentação; para fotógrafos, a presença de Walter Firmo e dos 45 autores indígenas faz da visita uma pauta obrigatória.",
+  "kicker": "Leilões · Londres",
+  "titulo": "Turner e Rembrandt levam a Sotheby's ao maior total de sua história em Old Masters",
+  "texto": "A venda noturna de Old Masters e pintura do século 19 da Sotheby's em Londres, na noite de 9 de dezembro, somou US$ 101,5 milhões (£ 78 milhões), o maior resultado já obtido pela casa nessa categoria, ainda que ligeiramente abaixo da estimativa máxima de £ 81,6 milhões. No topo ficou Rome, from Mount Aventine, de J.M.W. Turner, de 1836, arrematada por US$ 45,49 milhões (£ 35 milhões com taxas), abaixo da estimativa publicada de £ 45 milhões; a mesma tela havia sido vendida pela própria Sotheby's em 2014 por £ 30,3 milhões, então recorde do artista. Um Rembrandt alcançou US$ 24,57 milhões, mais que o dobro da estimativa máxima de £ 8 milhões, e uma paisagem de Albrecht Altdorfer de 1520 saiu por US$ 6,77 milhões. Na véspera, a Christie's fizera US$ 57,48 milhões (£ 44,38 milhões), acima da estimativa, com cinco recordes de artista, liderados por Velho, de Quentin Metsys, a £ 11,32 milhões.",
+  "leitura": "A semana londrina confirma a migração de colecionadores para nomes consagrados num ano de cautela com o contemporâneo: obras com procedência longa e lugar garantido na história da arte voltaram a sustentar os maiores lances. Para quem coleciona ou assessora acervos, o recado é de liquidez para o topo do mercado; para galeristas e fotógrafos, vale notar que a paisagem, de Turner a Altdorfer, segue sendo um dos gêneros mais valorizados quando a qualidade é inquestionável.",
   "fontes": [
    [
-    "O Tempo",
-    "https://www.otempo.com.br/entretenimento/2026/12/8/museu-minas-gerais-vale-e-reinaugurado-apos-dois-anos-com-predio-restaurado-e-novas-exposicoes"
+    "Arts & Voices",
+    "https://artsandvoices.com/articles/101-5-million-for-sotheby-s-as-old-masters-have-their-moment"
    ],
    [
-    "Metrópoles",
-    "https://www.metropoles.com/minas-gerais/bh-museu-reabre-apos-restauracao-de-predio-historico-da-praca-da-liberdade"
+    "Eigen Radar",
+    "https://eigenradar.com/en/arts/briefs/2026-12-10/sothebys-old-masters-record-total"
    ],
    [
-    "SouBH",
-    "https://soubh.uai.com.br/noticias/cultura/museu-minas-gerais-vale-reabre-em-bh-com-predio-restaurado/"
+    "ARTnews",
+    "https://www.artnews.com/art-news/market/christies-sothebys-post-strong-old-masters-results-london-1234810160/"
+   ],
+   [
+    "Sotheby's",
+    "https://www.sothebys.com/en/buy/auction/2026/old-master-19th-century-paintings-evening-auction-l26036/joseph-mallord-william-turner-rome-from-mount"
    ]
   ],
   "imagem": {
-   "url": "https://i.metroimg.com/bmJKpCe9m4NBhK1ht_iBNId99Y7hWnKzwFgO76IwC-4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/memorial-minas-geais-vale-cred-hb-audiovisual-3x2-1.jpg",
-   "credito": "Foto: HB Audiovisual/ Divulgação (via Metrópoles)",
-   "alt": "Fachada restaurada do Museu Minas Gerais Vale, na Praça da Liberdade"
+   "url": "https://sothebys-md.brightspotcdn.com/dims4/default/b5a559d/2147483647/strip/false/crop/5142x3778+0+0/resize/4096x3009!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2F30%2F38%2F9a845eed4f5f92fc16231fd829de%2Fl26036-6yq65-bi-39-v1.jpg",
+   "credito": "Imagem: reprodução / Sotheby's",
+   "alt": "Rome, from Mount Aventine, de J.M.W. Turner, 1836"
   }
  },
  "leiloes": [
   {
-   "valor": "41,6",
+   "valor": "33,5",
    "un": "mi",
-   "titulo": "Les Lalanne vendem tudo na Sotheby's e superam a estimativa",
-   "texto": "O leilão dedicado ao casal Claude e François-Xavier Lalanne, em 8 de dezembro em Nova York, somou US$ 41,6 milhões, contra estimativa de cerca de US$ 25 milhões, com todos os lotes vendidos. O Gorille de Sûreté I saiu por US$ 10,1 milhões, a coruja de mármore La Dame Blanche por US$ 5 milhões e cada um dos três Mouton de Pierre por US$ 704 mil, novo patamar para o modelo.",
-   "fontes": [
-    [
-     "The Brief",
-     "https://www.thebrief.news/en/standard/article/51669/lalanne-sheep-owls-and-armchairs-bring-416-million-at-sothebys"
-    ],
-    [
-     "Galerie Magazine",
-     "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/Francois-Xavier-Lalanne-Three-Mouton-de-Pierre-and-Two-Agneau.jpg.jpg",
-    "credito": "Photo: Courtesy of Sotheby’s (via Galerie Magazine)",
-    "alt": "Ovelhas Mouton de Pierre e Agneau de François-Xavier Lalanne"
-   }
-  },
-  {
-   "valor": "29,4",
-   "un": "mi",
-   "titulo": "Christie's bate seu recorde de relógios em Nova York",
-   "texto": "O Important Watches de 4 de dezembro vendeu os 127 lotes e somou US$ 29,4 milhões, o maior total da casa em Nova York. Um Patek Philippe Dual Time 3452/1 decorado por Louis Cottier, de cerca de 1961, chegou a US$ 5,18 milhões, e o Voutilainen feito para o Only Watch 2024 marcou recorde do relojoeiro com US$ 3,29 milhões.",
+   "titulo": "Sotheby's fecha a semana dos relógios em Nova York com 95% vendidos",
+   "texto": "O Important Watches de 7 de dezembro somou US$ 33,49 milhões, com 191 dos 201 lotes vendidos. O lote principal, um Patek Philippe 5374/300P em platina, saiu por US$ 3,23 milhões, e a coleção de peças com primeiro dono fez US$ 12,8 milhões. Somadas Christie's e Phillips, a temporada de relógios em Nova York passou de US$ 173 milhões.",
    "fontes": [
     [
      "Haute Time",
-     "https://www.hautetime.com/christies-important-watches-new-york-results-2026/"
+     "https://www.hautetime.com/sothebys-important-watches-new-york-results-2026/"
     ]
    ],
    "imagem": {
-    "url": "https://www.hautetime.com/wp-content/uploads/2026/12/07094336/christies-important-watches-new-york-results-lead.webp",
-    "credito": "CHRISTIE'S IMAGES LTD. 2026 (via Haute Time)",
-    "alt": "Relógios destaque do leilão Important Watches da Christie's em Nova York"
+    "url": "https://www.hautetime.com/wp-content/uploads/2026/12/08131248/sothebys-important-watches-new-york-results-patek-5374-300p-lot-26-lead.webp",
+    "credito": "Courtesy of Sotheby's (via Haute Time)",
+    "alt": "Patek Philippe 5374/300P, lote principal da Sotheby's"
    }
   },
   {
-   "valor": "4,3",
+   "valor": "25",
    "un": "mi",
-   "titulo": "Julio Le Parc lidera venda de arte do século 20 da Christie's em Paris",
-   "texto": "A venda online 20/21 Century Art, encerrada em 3 de dezembro, somou US$ 4,3 milhões, dentro da estimativa, com 82% dos lotes vendidos. No topo, Continuel lumière avec formes en contorsion, de Julio Le Parc, de 1966, alcançou US$ 361,3 mil, mais de seis vezes a estimativa mínima; um Demarco de 1965 saiu por quase 14 vezes o previsto.",
+   "titulo": "Joias de Pauline Karpidas rendem duas vezes e meia a estimativa",
+   "texto": "Os 68 lotes da colecionadora grega foram todos vendidos na Sotheby's Nova York em 8 de dezembro, cerca de 90% acima da estimativa máxima. Um anel JAR com diamante rosa-alaranjado de 10,10 quilates passou de US$ 5 milhões, recorde por quilate para o tipo, e as criações de JAR somaram US$ 12,6 milhões. As três vendas da coleção já chegam a US$ 200 milhões.",
    "fontes": [
     [
-     "HENI News",
-     "https://heni.com/news/article/christie-s-20-21-century-art-art-contemporain-incluant-un-hommage-a-hans-mayer-et-denise-rene-auction-in-paris-2026-12-03"
+     "Forbes",
+     "https://www.forbes.com/sites/anthonydemarco/2026/12/09/pauline-karpidas-jewels-achieve-25-million-at-sothebys/"
     ]
    ],
    "imagem": {
-    "url": "https://resources.heni.com/4e4350f6-3835-4900-8c90-c3424ed54906.jpg?width=1024&format=webp",
-    "credito": "Image courtesy of Christie's (via HENI News)",
-    "alt": "Obra destaque da venda 20/21 Century Art da Christie's Paris"
+    "url": "https://imageio.forbes.com/specials-images/imageserve/6b1974fb716756c1d0b45cba/0x0.jpg?format=jpg&crop=4369,2457,x0,y1587,safe&height=900&width=1600&fit=bounds",
+    "credito": "Sotheby's (via Forbes)",
+    "alt": "Joia JAR da coleção Pauline Karpidas"
+   }
+  },
+  {
+   "valor": "10",
+   "un": "mi",
+   "titulo": "Coleção DeLorenzo dobra a estimativa e vende tudo no Breuer",
+   "texto": "O leilão de design da Sotheby's dedicado ao marchand Anthony DeLorenzo, realizado nesta semana em Nova York, somou US$ 10 milhões, contra estimativa de US$ 4 milhões a 6 milhões. O banco Grizzly Bear, de Judy Kensley McKie, fez US$ 1,5 milhão, recorde da artista; a penteadeira Chinoise de Ruhlmann e Jean Dunand saiu por US$ 1,2 milhão e a luminária Wisteria da Tiffany Studios, por US$ 960 mil.",
+   "fontes": [
+    [
+     "Wise Voter",
+     "https://wisevoter.com/world/us/2026/12/09/sothebys-delorenzo-auction-new-york-10-million"
+    ],
+    [
+     "Galerie Magazine",
+     "https://galeriemagazine.com/anthony-delorenzos-landmark-collection-is-headed-to-sothebys/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/N12409_XXXXX_CS_05.jpg",
+    "credito": "Photo: Courtesy Sotheby's (via Galerie Magazine)",
+    "alt": "Peças de design da coleção DeLorenzo na Sotheby's"
    }
   }
  ],
  "brasil": [
   {
-   "tag": "Paraná",
-   "titulo": "MON abre mostra com mais de 160 peças art déco da coleção Menasche",
-   "texto": "Art déco na coleção Menasche inaugura nesta quinta, 10 de dezembro, às 18h, na Sala 2 do Museu Oscar Niemeyer, em Curitiba, com curadoria de Paulo César Garcez Marins. O conjunto reunido por Dino Menasche ao longo de 40 anos traz cerâmica, vidro e metal esmaltado de Lalique, Gio Ponti, Gustavsberg e Camille Fauré, além de desenhos de J. Carlos e peças neomarajoaras da Cerâmica Itaipava.",
+   "tag": "Pernambuco",
+   "titulo": "Palácio Joaquim Nabuco vira museu e abre hoje com mostra sobre Ricardo Brennand",
+   "texto": "O prédio de 1875 no bairro da Boa Vista, no Recife, que abrigou por mais de um século a Assembleia Legislativa de Pernambuco, foi restaurado desde 2024 por cerca de R$ 24 milhões e recebe visitantes a partir desta quinta, 10 de dezembro. A abertura traz Ricardo Brennand, colecionador de tudo – 100 anos, com objetos pessoais do colecionador, peças do Museu Castelo São João e ambientes recriados de sua casa, até 7 de março. De quarta a sexta, das 10h às 16h, e fins de semana, das 9h às 13h; fechado de 23 de dezembro a 5 de janeiro.",
    "fontes": [
     [
-     "Agência Estadual de Notícias do Paraná",
-     "https://www.parana.pr.gov.br/aen/Noticia/MON-realiza-exposicao-Art-deco-na-colecao-Menasche-com-mais-de-160-pecas"
+     "CBN Recife",
+     "https://www.cbnrecife.com/2026/12/09/alepe-inaugura-museu-no-palacio-joaquim-nabuco-apos-restauracao-de-predio-historico-no-centro-do-recife/"
     ]
    ],
    "imagem": {
-    "url": "https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/styles/share/public/imagem/2026-12/foto_leonardo_finotti.jpg?itok=aHvUzLcs",
-    "credito": "Foto: Leonardo Finotti/MON",
-    "alt": "Museu Oscar Niemeyer, em Curitiba"
-   }
-  },
-  {
-   "tag": "Minas Gerais",
-   "titulo": "Inhotim tem quarta gratuita com as mostras dos 20 anos",
-   "texto": "A visita desta quarta, 9 de dezembro, é gratuita, com retirada antecipada de ingresso pela Sympla ou pelo site do museu, das 9h30 às 16h30. Em cartaz, A Céu Aberto, com curadoria de Lucas Menezes e obras de Rosana Paulino, Abdias Nascimento e Vik Muniz, e o retorno de The Murder of Crows, de Janet Cardiff e George Bures Miller, à Galeria Galpão.",
-   "fontes": [
-    [
-     "Hoje em Dia",
-     "https://www.hojeemdia.com.br/entretenimento/vai-folgar-no-feriado-municipal-em-dezembro-inhotim-tera-entrada-gratuita-por-dois-dias-seguidos-1.1142181"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.hojeemdia.com.br/image/policy:1.1131824.1795636025:1795636025/image.jpg?w=1280&",
-    "credito": "Foto: Julia Lanari/Divulgação (via Hoje em Dia)",
-    "alt": "Paisagem e obra no Instituto Inhotim"
-   }
-  },
-  {
-   "tag": "Minas Gerais",
-   "titulo": "Clara Salles abre CORAL, com 29 pinturas, hoje na Casa da Ponte em BH",
-   "texto": "A individual, com texto curatorial de Luiza Marcolino, inaugura em 9 de dezembro, às 19h, no novo espaço cultural da rua Josafá Belo, 88, no Cidade Jardim. Visitação de terça a sábado, das 14h às 20h, com ateliê aberto nos domingos 13 e 20 de dezembro, das 9h às 15h.",
-   "fontes": [
-    [
-     "O Tempo",
-     "https://www.otempo.com.br/entretenimento/2026/12/7/clara-salles-inaugura-exposicao-com-29-pinturas-em-novo-espaco-cultural-de-bh"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/7/entretenimento-exposicao-arte-bh-1796661359.jpeg",
-    "credito": "Foto: Arquivo pessoal (via O Tempo)",
-    "alt": "Pintura de Clara Salles da exposição CORAL"
-   }
-  },
-  {
-   "tag": "Rio de Janeiro",
-   "titulo": "CCBB Rio recebe a maior mostra de Gordon Parks já feita na América Latina",
-   "texto": "Gordon Parks: A América sou eu abre nesta quarta, 9 de dezembro, com cerca de 200 itens entre fotografias, filmes e documentos do fotógrafo, cineasta e escritor americano que registrou a vida negra nos Estados Unidos a partir dos anos 1940. É a maior mostra do artista já feita na América Latina, em cartaz até 8 de março.",
-   "fontes": [
-    [
-     "Conexão In",
-     "https://conexaoin.com.br/ccbb-rio-encerra-2026-com-exposicao-internacional-estreias-nos-palcos-e-programacao-especial-de-fim-de-ano/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://ims.com.br/wp-content/uploads/2025/09/43.029_GordonParks_1920x1080.jpg",
-    "credito": "Imagem: reprodução / Instituto Moreira Salles",
-    "alt": "Fotografia de Gordon Parks na divulgação da mostra A América sou eu"
+    "url": "https://www.cbnrecife.com/wp-content/uploads/2026/12/museu.jpeg",
+    "credito": "Foto: Assessoria da Assembleia Legislativa de Pernambuco (via CBN Recife)",
+    "alt": "Palácio Joaquim Nabuco restaurado, no Recife"
    }
   },
   {
    "tag": "São Paulo",
-   "titulo": "Museu da Língua Portuguesa reúne Vik Muniz e Bispo do Rosário em nova temporária",
-   "texto": "Com curadoria da escritora e filósofa Keyna Eleison, Tomar a palavra/Reescrever o mapa abre em 11 de dezembro e reúne cerca de 50 trabalhos de artistas visuais, músicos, arquitetos, cozinheiros e pensadores das Américas, da África, da Ásia e da Europa. Entre os destaques estão o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, de Vik Muniz, feita com fragmentos de cédulas descartadas pela Casa da Moeda. Até junho de 2027; ingresso de R$ 25, gratuito às terças e domingos.",
+   "titulo": "O sol daqui reúne 150 itens de Tomie Ohtake nos 25 anos do instituto",
+   "texto": "A retrospectiva no Instituto Tomie Ohtake, em Pinheiros, reúne cerca de 150 itens, entre perto de 100 pinturas, esculturas, gravuras e documentos de arquivo, com curadoria de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo. Entrada gratuita, sem reserva, de terça a domingo, das 11h às 19h, até 21 de fevereiro.",
    "fontes": [
     [
-     "Catraca Livre",
-     "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
+     "SP Diário",
+     "https://spdiario.com.br/noticias/entretenimento/retrospectiva-de-tomie-ohtake.html"
     ]
    ],
    "imagem": {
-    "url": "https://catracalivre.com.br/i/zNWgGYfT1VUIvqRAsEwELuVvIki-9WWRPfICdJqc6Uc/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi9hbmEtc2lsdmEtc2lsLTEyNS1vcmlnaW5hbC0xLXNjYWxlZC1lMTc5NjE0OTIzMjkyNS5qcGc",
-    "credito": "Imagem: reprodução / Catraca Livre",
-    "alt": "Obra da exposição Tomar a palavra/Reescrever o mapa"
+    "url": "https://spdiario.com.br/media/_versions/retrospectiva-de-tomie-ohtake-1208_widelg.jpg",
+    "credito": "Imagem: reprodução / SP Diário",
+    "alt": "Sala com obras de Tomie Ohtake"
+   }
+  },
+  {
+   "tag": "Minas Gerais",
+   "titulo": "Museu Inimá de Paula reúne Tomie Ohtake, Luiz Zerbini e Lauren Quin em grande escala",
+   "texto": "Arte em Grandes Formatos ocupa o museu da rua da Bahia com telas monumentais de Tomie Ohtake, Luiz Zerbini, Lauren Quin e Aislan Pankararu, ao lado das individuais de José Adario e Aldir Mendes. Entrada gratuita até 24 de janeiro; às quintas, aberto das 12h às 20h30.",
+   "fontes": [
+    [
+     "Itatiaia",
+     "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+    "credito": "Foto: Vitor Camarano/Museu Inimá de Paula (via Itatiaia)",
+    "alt": "Sala da exposição Arte em Grandes Formatos no Museu Inimá de Paula"
+   }
+  },
+  {
+   "tag": "Minas Gerais",
+   "titulo": "Museus municipais do centro de BH fecham o ano com programação gratuita",
+   "texto": "MHAB, MIS BH e Mumo seguem até 31 de dezembro com oficinas e visitas pelos 129 anos da cidade e os 10 anos do Mumo. No sábado, 12, há oficina de bordado sobre BH no MIS e visita guiada à mostra Markito – Cintilações da Noite no Mumo; parte das atividades exige inscrição por formulário.",
+   "fontes": [
+    [
+     "Prefeitura de Belo Horizonte",
+     "https://prefeitura.pbh.gov.br/noticias/projeto-museus-centro-encerra-2026-com-programacao-especial-dezembro-sera-mes-de"
+    ]
+   ],
+   "imagem": {
+    "url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/comunicacao/atividademhab-ft-daniel-moreira-1-1.jpg",
+    "credito": "Foto: Daniel Moreira (via Prefeitura de Belo Horizonte)",
+    "alt": "Atividade no Museu Histórico Abílio Barreto"
    }
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Escultura",
-  "titulo": "Auguste Rodin, O Pensador",
-  "ano": "Concebido em 1880, ampliado em 1904",
-  "texto": "A figura nasceu com cerca de 70 centímetros para coroar A Porta do Inferno, o grande portal inspirado na Divina Comédia, e se chamava O Poeta: era Dante contemplando os círculos de sua obra. Exposta sozinha a partir de 1888, ganhou autonomia e, em 1904, uma versão colossal; um desses bronzes foi instalado diante do Panthéon em 1906, e outro está sobre o túmulo de Rodin e de sua mulher, Rose Beuret, no jardim da casa de Meudon. A tensão do corpo inteiro a serviço do pensamento fez da peça o emblema da escultura moderna. Nesta semana, um bronze de 71,6 centímetros fundido em 1919 pela Alexis Rudier, encontrado num apartamento em Genebra, é oferecido pela Piguet com estimativa de US$ 4,7 milhões a US$ 8,2 milhões.",
+  "k": "Referência do dia · Pintura",
+  "titulo": "Rembrandt, A Ronda Noturna",
+  "ano": "1642",
+  "texto": "Encomendada para o grande salão do Kloveniersdoelen, sede da guarda civil dos arcabuzeiros de Amsterdã, a tela de 3,79 por 4,53 metros mostra a companhia do capitão Frans Banninck Cocq no instante em que ele dá ao tenente Willem van Ruytenburch o sinal de marcha. Rembrandt rompeu com o retrato coletivo enfileirado de seu tempo: pela primeira vez as figuras aparecem em ação, recortadas por luz e sombra, com uma menina ao fundo que funcionava como mascote da companhia. Transferida para a Prefeitura em 1715 e para o Trippenhuis em 1808, está desde então emprestada pela cidade ao Rijksmuseum, onde ocupa uma galeria própria. Nesta semana, um Rembrandt passou de US$ 24 milhões em Londres, lembrete de que o mestre segue no topo do mercado.",
   "fontes": [
    [
-    "Musée Rodin",
-    "https://musee-rodin.fr/en/musee/collections/oeuvres/penseur-meudon"
+    "Rijksmuseum",
+    "https://www.rijksmuseum.nl/en/collection/sk-c-5"
    ],
    [
-    "The Brief",
-    "https://www.thebrief.news/en/standard/article/50060/a-rodin-thinker-found-in-a-geneva-flat-heads-to-auction-next-week"
+    "Rijksmuseum · 10 things",
+    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch"
    ]
   ],
   "imagem": {
-   "url": "https://www.musee-rodin.fr/sites/default/files/styles/diaporama_mav_0_5/public/2021-04/2015_06_26_penseurmeudon_jm003.jpg?itok=k2gc4F0X",
-   "credito": "© Agence photographique du musée Rodin - Jérome Manoukian",
-   "alt": "O Pensador sobre o túmulo de Rodin em Meudon"
+   "url": "https://iiif.micr.io/PJEZO/73%2C3768.6884765625%2C14459%2C7596.623046875/1024%2C538/0/default.webp",
+   "credito": "Rijksmuseum, Amsterdã (domínio público); empréstimo da cidade de Amsterdã",
+   "alt": "A Ronda Noturna, de Rembrandt"
   }
  },
  "fotografia": {
-  "titulo": "World Press Photo 2026 entra nas últimas semanas na CAIXA Cultural Curitiba",
-  "texto": "A mostra internacional de fotojornalismo fica até 20 de dezembro, com entrada gratuita, de terça a sábado, das 10h às 20h, e aos domingos, das 10h às 19h. Reúne os 42 projetos premiados no 69º concurso, que recebeu 57.376 imagens de 3.747 fotógrafos de 141 países, entre eles os brasileiros Eduardo Anizelli, vencedor em Reportagem da América do Sul, e Priscila Ribeiro, premiada na categoria Individual com um trabalho feito em Colombo (PR). A Foto do Ano, de Carol Guzy, integra a série sobre prisões de imigrantes em Nova York. Em 12 de dezembro, às 11h, Priscila Ribeiro conduz uma oficina gratuita, com vagas limitadas.",
+  "titulo": "MIS-SP mostra Tudo que paira, de Josias Teófilo, no programa Nova Fotografia",
+  "texto": "Sexta exposição do Nova Fotografia 2026, programa anual do Museu da Imagem e do Som que seleciona novos autores por edital e incorpora as séries ao acervo, a mostra reúne fotografias digitais e analógicas feitas por Josias Teófilo de 2010 até hoje, em formatos pequenos e médios, que buscam reconstruir vínculos a partir de gestos, matérias e silêncios. Entrada gratuita até 31 de janeiro, de terça a sexta, das 10h às 19h, sábados até 20h e domingos até 18h. Para quem pensa em se inscrever na próxima edição, vale acompanhar o calendário do museu; os prazos internacionais abaixo seguem abertos.",
   "prazos": [
    [
     "LensCulture Art Photography Awards",
@@ -217,34 +205,22 @@
   ],
   "fontes": [
    [
-    "Where Curitiba",
-    "https://www.wherecuritiba.com.br/exposicao-internacional-de-fotojornalismo-world-press-photo-2026/"
+    "MIS-SP",
+    "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/"
    ]
   ],
   "imagem": {
-   "url": "https://www.wherecuritiba.com.br/wp-content/uploads/2026/10/073-NorthAndCentralAmerica-STO-Online-Carol-Guzy-ZUMA-Press-iWitness-for-Miami-Herald.jpg",
-   "credito": "Foto: Carol Guzy (ZUMAPress/iWitness) para o Miami Herald, World Press Photo",
-   "alt": "Foto do Ano do World Press Photo 2026, de Carol Guzy"
+   "url": "https://mis-sp.org.br/wp-content/uploads/2026/11/7082211463_5f0c6e16e8_o.jpg",
+   "credito": "Imagem: reprodução / MIS-SP",
+   "alt": "Fotografia de Josias Teófilo da mostra Tudo que paira"
   }
  },
  "agenda": [
   [
-   "2026-12-09",
-   "Museu Minas Gerais Vale",
-   "Reabertura com entrada gratuita, Praça da Liberdade, BH",
-   "https://www.otempo.com.br/entretenimento/2026/12/8/museu-minas-gerais-vale-e-reinaugurado-apos-dois-anos-com-predio-restaurado-e-novas-exposicoes"
-  ],
-  [
-   "2026-12-09",
-   "Gordon Parks: A América sou eu",
-   "Abertura no CCBB Rio, até 8 de março",
-   "https://conexaoin.com.br/ccbb-rio-encerra-2026-com-exposicao-internacional-estreias-nos-palcos-e-programacao-especial-de-fim-de-ano/"
-  ],
-  [
-   "2026-12-09",
-   "CORAL, de Clara Salles",
-   "Abertura na Casa da Ponte, BH, às 19h",
-   "https://www.otempo.com.br/entretenimento/2026/12/7/clara-salles-inaugura-exposicao-com-29-pinturas-em-novo-espaco-cultural-de-bh"
+   "2026-12-10",
+   "Turner Prize 2026",
+   "Anúncio do vencedor em Middlesbrough",
+   "https://alt-africa.com/2026/12/03/skin-to-present-turner-prize-2026-in-middlesbrough"
   ],
   [
    "2026-12-10",
@@ -254,9 +230,9 @@
   ],
   [
    "2026-12-10",
-   "Turner Prize 2026",
-   "Anúncio do vencedor em Middlesbrough",
-   "https://alt-africa.com/2026/12/03/skin-to-present-turner-prize-2026-in-middlesbrough"
+   "Museu Palácio Joaquim Nabuco",
+   "Abertura ao público, com mostra sobre Ricardo Brennand, Recife",
+   "https://www.cbnrecife.com/2026/12/09/alepe-inaugura-museu-no-palacio-joaquim-nabuco-apos-restauracao-de-predio-historico-no-centro-do-recife/"
   ],
   [
    "2026-12-10",
@@ -269,6 +245,12 @@
    "Tomar a palavra/Reescrever o mapa",
    "Abertura no Museu da Língua Portuguesa, São Paulo",
    "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
+  ],
+  [
+   "2026-12-11",
+   "Trabalhos em Vizinhança",
+   "Abertura com 26 artistas na Galeria Van Dijk, Petrópolis, às 19h",
+   "https://abihrj.com.br/noticias/petropolis-exposicao-profissao-artista-galeria-van-dijk-11-dezembro-2026"
   ],
   [
    "2026-12-12",
@@ -287,6 +269,12 @@
    "World Press Photo 2026",
    "Último dia na CAIXA Cultural Curitiba",
    "https://www.wherecuritiba.com.br/exposicao-internacional-de-fotojornalismo-world-press-photo-2026/"
+  ],
+  [
+   "2027-01-24",
+   "Arte em Grandes Formatos",
+   "Último dia no Museu Inimá de Paula, BH",
+   "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
   ]
  ]
 }
