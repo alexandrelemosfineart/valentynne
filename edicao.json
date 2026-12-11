@@ -1,123 +1,155 @@
 {
- "data": "2026-12-10",
- "numero": 11,
+ "data": "2026-12-11",
+ "numero": 12,
  "destaque": {
-  "kicker": "Leilões · Londres",
-  "titulo": "Turner e Rembrandt levam a Sotheby's ao maior total de sua história em Old Masters",
-  "texto": "A venda noturna de Old Masters e pintura do século 19 da Sotheby's em Londres, na noite de 9 de dezembro, somou US$ 101,5 milhões (£ 78 milhões), o maior resultado já obtido pela casa nessa categoria, ainda que ligeiramente abaixo da estimativa máxima de £ 81,6 milhões. No topo ficou Rome, from Mount Aventine, de J.M.W. Turner, de 1836, arrematada por US$ 45,49 milhões (£ 35 milhões com taxas), abaixo da estimativa publicada de £ 45 milhões; a mesma tela havia sido vendida pela própria Sotheby's em 2014 por £ 30,3 milhões, então recorde do artista. Um Rembrandt alcançou US$ 24,57 milhões, mais que o dobro da estimativa máxima de £ 8 milhões, e uma paisagem de Albrecht Altdorfer de 1520 saiu por US$ 6,77 milhões. Na véspera, a Christie's fizera US$ 57,48 milhões (£ 44,38 milhões), acima da estimativa, com cinco recordes de artista, liderados por Velho, de Quentin Metsys, a £ 11,32 milhões.",
-  "leitura": "A semana londrina confirma a migração de colecionadores para nomes consagrados num ano de cautela com o contemporâneo: obras com procedência longa e lugar garantido na história da arte voltaram a sustentar os maiores lances. Para quem coleciona ou assessora acervos, o recado é de liquidez para o topo do mercado; para galeristas e fotógrafos, vale notar que a paisagem, de Turner a Altdorfer, segue sendo um dos gêneros mais valorizados quando a qualidade é inquestionável.",
+  "kicker": "Prêmios · Reino Unido",
+  "titulo": "Simeon Barclay vence o Turner Prize 2026 com The Ruin, monólogo sobre a construção da M62",
+  "texto": "O artista de Yorkshire Simeon Barclay foi anunciado na noite de 10 de dezembro, em Middlesbrough, como vencedor do Turner Prize 2026, o mais conhecido prêmio de arte contemporânea do Reino Unido. A obra premiada, The Ruin, combina vídeo, palavra falada, som e percussão ao vivo: no centro está um monólogo de cerca de uma hora em que o personagem Johnny relembra a construção da rodovia M62, que corta o norte da Inglaterra. O trabalho foi encomendado pelo Roberts Institute of Art e já passou pelo ICA, em Londres, pela Hepworth Wakefield e pela New Art Exchange, em Nottingham. Barclay recebe £ 25 mil; Kira Freije, Marguerite Humeau e Tanoa Sasraku, os demais finalistas, ficam com £ 10 mil cada. O anúncio foi feito pela cantora Skin, do Skunk Anansie, e transmitido ao vivo pela BBC. A exposição dos quatro finalistas segue no MIMA, Middlesbrough Institute of Modern Art, até 29 de março de 2027; em 2027 o prêmio vai para a Tate St Ives.",
+  "leitura": "A escolha confirma a força de obras baseadas em tempo, voz e memória coletiva, que dialogam com a paisagem construída: uma estrada vira arquivo de identidade e de trabalho. Para arquitetos e designers, é um lembrete de como infraestrutura e território entram no repertório da arte contemporânea; para galeristas e colecionadores, o sinal é de valorização de instalações e performances que circulam entre instituições antes de chegar ao mercado.",
   "fontes": [
    [
-    "Arts & Voices",
-    "https://artsandvoices.com/articles/101-5-million-for-sotheby-s-as-old-masters-have-their-moment"
+    "FAD Magazine",
+    "https://fadmagazine.com/2026/12/10/simeon-barclay-turner-prize-2026-winner/"
    ],
    [
-    "Eigen Radar",
-    "https://eigenradar.com/en/arts/briefs/2026-12-10/sothebys-old-masters-record-total"
+    "Artlyst",
+    "https://artlyst.com/turner-prize-2026-awarded-to-simeon-barclay-in-middlesbrough/"
    ],
    [
-    "ARTnews",
-    "https://www.artnews.com/art-news/market/christies-sothebys-post-strong-old-masters-results-london-1234810160/"
+    "Gazette Live",
+    "https://www.gazettelive.co.uk/whats-on/arts-culture-news/2026-turner-prize-winner-simeon-35040205"
    ],
    [
-    "Sotheby's",
-    "https://www.sothebys.com/en/buy/auction/2026/old-master-19th-century-paintings-evening-auction-l26036/joseph-mallord-william-turner-rome-from-mount"
+    "frieze",
+    "https://www.frieze.com/article/turner-prize-mima-2026-review"
    ]
   ],
   "imagem": {
-   "url": "https://sothebys-md.brightspotcdn.com/dims4/default/b5a559d/2147483647/strip/false/crop/5142x3778+0+0/resize/4096x3009!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2F30%2F38%2F9a845eed4f5f92fc16231fd829de%2Fl26036-6yq65-bi-39-v1.jpg",
-   "credito": "Imagem: reprodução / Sotheby's",
-   "alt": "Rome, from Mount Aventine, de J.M.W. Turner, 1836"
+   "url": "https://static.frieze.com/frieze/files/article/inline/2.%20Simeon%20Barclay%2C%20The%20Ruin%2C%20Turner%20Prize%202026.%20Installation%20view%20at%20MIMA%2C%20Middlesbrough%20Institute%20of%20Art.%20Photo%20David%20Levene_0_0.jpg?VersionId=K9J97S29zym4GWS4W53sQepcZECc7p36",
+   "credito": "Simeon Barclay, The Ruin, 2026, vista da instalação no MIMA. Cortesia MIMA, Middlesbrough Institute of Art; foto: David Levene (via frieze)",
+   "alt": "Instalação The Ruin, de Simeon Barclay, no MIMA"
   }
  },
  "leiloes": [
   {
-   "valor": "33,5",
+   "valor": "58",
    "un": "mi",
-   "titulo": "Sotheby's fecha a semana dos relógios em Nova York com 95% vendidos",
-   "texto": "O Important Watches de 7 de dezembro somou US$ 33,49 milhões, com 191 dos 201 lotes vendidos. O lote principal, um Patek Philippe 5374/300P em platina, saiu por US$ 3,23 milhões, e a coleção de peças com primeiro dono fez US$ 12,8 milhões. Somadas Christie's e Phillips, a temporada de relógios em Nova York passou de US$ 173 milhões.",
+   "titulo": "Sotheby's estreia em Abu Dhabi com Picasso no topo",
+   "texto": "As sete vendas da Collectors' Week da Sotheby's na ilha de Saadiyat, primeira série de leilões internacionais de arte em Abu Dhabi, somaram mais de US$ 58 milhões. Femme au chat assise, de Picasso, estimada em US$ 4 milhões a 6 milhões, saiu por US$ 4,6 milhões para um colecionador asiático, e o emiradense Mohamed Ahmed Ibrahim teve recorde com uma tela de 1991, a US$ 108,8 mil. Com a Arábia Saudita, a casa fecha 2026 com quase US$ 85 milhões no Oriente Médio.",
+   "fontes": [
+    [
+     "Arab News",
+     "https://www.arabnews.com/art-culture/emirati-artist-mohamed-ahmed-ibrahim-sets-auction-record-at-sothebys-abu-dhabi-sale-3016085"
+    ],
+    [
+     "Hypebeast",
+     "https://hypebeast.com/2026/12/sothebys-stages-abu-dhabis-first-international-art-auction"
+    ]
+   ],
+   "imagem": {
+    "url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796972108211-36e2077080a11378.jpg",
+    "credito": "Imagem: divulgação (via Arab News)",
+    "alt": "Leilão da Sotheby's em Abu Dhabi"
+   }
+  },
+  {
+   "valor": "43,5",
+   "un": "mi",
+   "titulo": "Christie's vende 90% dos lotes de joias em Nova York, com turmalina Paraíba em destaque",
+   "texto": "O leilão Magnificent Jewels da Christie's, na Luxury Week do Rockefeller Center, somou US$ 43,48 milhões, com 90% dos lotes vendidos e nove peças acima de US$ 1 milhão. Um anel com rubi birmanês sangue de pombo de 4,26 quilates fez US$ 1,86 milhão, acima da estimativa máxima de US$ 1,2 milhão, e um colar da Tiffany com turmalina Paraíba de 6,49 quilates, pedra de origem brasileira, saiu por US$ 1,79 milhão.",
+   "fontes": [
+    [
+     "Artdaily",
+     "https://artdaily.com/news/203968/Christie-s-New-York-Magnificent-Jewels-auction-achieves--43-5-million"
+    ]
+   ],
+   "imagem": {
+    "url": "https://artdaily.cc/imagenes/2026/12/10/chriny-2.jpg",
+    "credito": "Imagem: reprodução / Artdaily",
+    "alt": "Joia do leilão Magnificent Jewels da Christie's"
+   }
+  },
+  {
+   "valor": "110,1",
+   "un": "mi",
+   "titulo": "Phillips faz o maior leilão de relógios da história, com 100% vendido",
+   "texto": "A venda de dois dias da Phillips em Nova York, em 5 e 6 de dezembro, com Bacs & Russo, somou US$ 110,1 milhões, com os 196 lotes vendidos e estimativa máxima de US$ 50,5 milhões superada com folga. O F.P. Journe Tourbillon Souverain Souscription nº 13 fez US$ 8,83 milhões, um Akrivia AK-02 chegou a US$ 7 milhões e um Simon Brette, a US$ 2,6 milhões, recordes das marcas.",
    "fontes": [
     [
      "Haute Time",
-     "https://www.hautetime.com/sothebys-important-watches-new-york-results-2026/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.hautetime.com/wp-content/uploads/2026/12/08131248/sothebys-important-watches-new-york-results-patek-5374-300p-lot-26-lead.webp",
-    "credito": "Courtesy of Sotheby's (via Haute Time)",
-    "alt": "Patek Philippe 5374/300P, lote principal da Sotheby's"
-   }
-  },
-  {
-   "valor": "25",
-   "un": "mi",
-   "titulo": "Joias de Pauline Karpidas rendem duas vezes e meia a estimativa",
-   "texto": "Os 68 lotes da colecionadora grega foram todos vendidos na Sotheby's Nova York em 8 de dezembro, cerca de 90% acima da estimativa máxima. Um anel JAR com diamante rosa-alaranjado de 10,10 quilates passou de US$ 5 milhões, recorde por quilate para o tipo, e as criações de JAR somaram US$ 12,6 milhões. As três vendas da coleção já chegam a US$ 200 milhões.",
-   "fontes": [
-    [
-     "Forbes",
-     "https://www.forbes.com/sites/anthonydemarco/2026/12/09/pauline-karpidas-jewels-achieve-25-million-at-sothebys/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://imageio.forbes.com/specials-images/imageserve/6b1974fb716756c1d0b45cba/0x0.jpg?format=jpg&crop=4369,2457,x0,y1587,safe&height=900&width=1600&fit=bounds",
-    "credito": "Sotheby's (via Forbes)",
-    "alt": "Joia JAR da coleção Pauline Karpidas"
-   }
-  },
-  {
-   "valor": "10",
-   "un": "mi",
-   "titulo": "Coleção DeLorenzo dobra a estimativa e vende tudo no Breuer",
-   "texto": "O leilão de design da Sotheby's dedicado ao marchand Anthony DeLorenzo, realizado nesta semana em Nova York, somou US$ 10 milhões, contra estimativa de US$ 4 milhões a 6 milhões. O banco Grizzly Bear, de Judy Kensley McKie, fez US$ 1,5 milhão, recorde da artista; a penteadeira Chinoise de Ruhlmann e Jean Dunand saiu por US$ 1,2 milhão e a luminária Wisteria da Tiffany Studios, por US$ 960 mil.",
-   "fontes": [
-    [
-     "Wise Voter",
-     "https://wisevoter.com/world/us/2026/12/09/sothebys-delorenzo-auction-new-york-10-million"
+     "https://www.hautetime.com/phillips-new-york-watch-auction-xv-results/"
     ],
     [
-     "Galerie Magazine",
-     "https://galeriemagazine.com/anthony-delorenzos-landmark-collection-is-headed-to-sothebys/"
+     "The Brief",
+     "https://www.thebrief.news/en/standard/article/51205/phillips-watch-auction-brings-in-1101-million-the-most-ever-for-a-timepiece-sale"
     ]
    ],
    "imagem": {
-    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/N12409_XXXXX_CS_05.jpg",
-    "credito": "Photo: Courtesy Sotheby's (via Galerie Magazine)",
-    "alt": "Peças de design da coleção DeLorenzo na Sotheby's"
+    "url": "https://www.hautetime.com/wp-content/uploads/2026/12/07091957/phillips-new-york-watch-auction-xv-results-lead.webp",
+    "credito": "Courtesy of Phillips (via Haute Time)",
+    "alt": "Sala de leilão da Phillips em Nova York durante o lote 10"
    }
   }
  ],
  "brasil": [
   {
-   "tag": "Pernambuco",
-   "titulo": "Palácio Joaquim Nabuco vira museu e abre hoje com mostra sobre Ricardo Brennand",
-   "texto": "O prédio de 1875 no bairro da Boa Vista, no Recife, que abrigou por mais de um século a Assembleia Legislativa de Pernambuco, foi restaurado desde 2024 por cerca de R$ 24 milhões e recebe visitantes a partir desta quinta, 10 de dezembro. A abertura traz Ricardo Brennand, colecionador de tudo – 100 anos, com objetos pessoais do colecionador, peças do Museu Castelo São João e ambientes recriados de sua casa, até 7 de março. De quarta a sexta, das 10h às 16h, e fins de semana, das 9h às 13h; fechado de 23 de dezembro a 5 de janeiro.",
+   "tag": "Minas Gerais",
+   "titulo": "Museu Minas Gerais Vale reabre na Praça da Liberdade após dois anos de restauro",
+   "texto": "O antigo Memorial Minas Gerais Vale voltou ao público em 9 de dezembro com novo nome e o prédio de 1897, tombado pelo Iepha-MG, restaurado. A mostra de longa duração ocupa 18 espaços com mais de 50 artistas, escritores, fotógrafos e coletivos, de Amílcar de Castro e Walter Firmo a Djonga e Grupo Corpo; no terceiro andar, Brasil: Terra Indígena reúne mais de 2 mil peças e fotografias de 45 artistas indígenas. Entrada gratuita, de terça a sábado, das 10h às 17h30, e às quintas até 20h30.",
    "fontes": [
     [
-     "CBN Recife",
-     "https://www.cbnrecife.com/2026/12/09/alepe-inaugura-museu-no-palacio-joaquim-nabuco-apos-restauracao-de-predio-historico-no-centro-do-recife/"
+     "O Tempo",
+     "https://www.otempo.com.br/entretenimento/2026/12/8/museu-minas-gerais-vale-e-reinaugurado-apos-dois-anos-com-predio-restaurado-e-novas-exposicoes"
+    ],
+    [
+     "SouBH",
+     "https://soubh.uai.com.br/noticias/cultura/museu-minas-gerais-vale-reabre-em-bh-com-predio-restaurado/"
     ]
    ],
    "imagem": {
-    "url": "https://www.cbnrecife.com/wp-content/uploads/2026/12/museu.jpeg",
-    "credito": "Foto: Assessoria da Assembleia Legislativa de Pernambuco (via CBN Recife)",
-    "alt": "Palácio Joaquim Nabuco restaurado, no Recife"
+    "url": "https://soubh.uai.com.br/wp-content/uploads/2026/12/museu.jpeg",
+    "credito": "Créditos da imagem: Divulgação (via SouBH)",
+    "alt": "Museu Minas Gerais Vale, na Praça da Liberdade"
    }
   },
   {
    "tag": "São Paulo",
-   "titulo": "O sol daqui reúne 150 itens de Tomie Ohtake nos 25 anos do instituto",
-   "texto": "A retrospectiva no Instituto Tomie Ohtake, em Pinheiros, reúne cerca de 150 itens, entre perto de 100 pinturas, esculturas, gravuras e documentos de arquivo, com curadoria de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo. Entrada gratuita, sem reserva, de terça a domingo, das 11h às 19h, até 21 de fevereiro.",
+   "titulo": "Museu da Língua Portuguesa abre mostra com Vik Muniz e Bispo do Rosário",
+   "texto": "Tomar a palavra/Reescrever o mapa, com curadoria de Keyna Eleison, reúne cerca de 50 obras sobre o português como língua comum de artistas, arquitetos e pensadores de vários continentes, entre elas o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata reduzida a carvão, de Vik Muniz, feita com cédulas defeituosas cedidas pela Casa da Moeda. Abre nesta sexta, 11, e fica até junho de 2027; ingressos a R$ 25, grátis às terças e domingos.",
    "fontes": [
     [
-     "SP Diário",
-     "https://spdiario.com.br/noticias/entretenimento/retrospectiva-de-tomie-ohtake.html"
+     "São Paulo Secreto",
+     "https://saopaulosecreto.com/tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
+    ],
+    [
+     "Catraca Livre",
+     "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
     ]
    ],
    "imagem": {
-    "url": "https://spdiario.com.br/media/_versions/retrospectiva-de-tomie-ohtake-1208_widelg.jpg",
-    "credito": "Imagem: reprodução / SP Diário",
-    "alt": "Sala com obras de Tomie Ohtake"
+    "url": "https://offloadmedia.feverup.com/saopaulosecreto.com/wp-content/uploads/2026/12/09153847/NBE-Crop-2880x1920-Horizontal-80.jpg",
+    "credito": "Foto: wikimedia commons/Governo do Estado de São Paulo | Divulgação/Ciete Silverio (via São Paulo Secreto)",
+    "alt": "Museu da Língua Portuguesa, na Estação da Luz"
+   }
+  },
+  {
+   "tag": "Minas Gerais",
+   "titulo": "JUNTA encerra a edição de 10 anos neste fim de semana em Santa Tereza",
+   "texto": "A 15ª edição da feira de arte contemporânea, com 50 artistas e curadoria do Comum e de Thiago Alvim, com a artista convidada Shima, tem seu segundo e último fim de semana no sábado e no domingo, 12 e 13, na Galeria Mama Cadela, rua Pouso Alegre, 2.048, das 10h às 20h. Obras e gravuras em várias faixas de preço, entrada gratuita e festa de encerramento no domingo.",
+   "fontes": [
+    [
+     "O Tempo",
+     "https://www.otempo.com.br/entretenimento/2026/12/1/feira-junta-de-arte-contemporanea-celebra-10-anos-com-edicao-em-dois-fins-de-semana-em-bh"
+    ],
+    [
+     "Metrópoles",
+     "https://www.metropoles.com/minas-gerais/belo-mc-livinho-e-passeios-gratis-veja-o-que-fazer-no-fim-de-semana-em-bh"
+    ]
+   ],
+   "imagem": {
+    "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/1/entretenimento-arte_contemporanea-feira-junta-1796134173.jpg",
+    "credito": "Foto: Cadu Passos/Divulgação (via O Tempo)",
+    "alt": "Feira JUNTA na Galeria Mama Cadela"
    }
   },
   {
@@ -135,48 +167,32 @@
     "credito": "Foto: Vitor Camarano/Museu Inimá de Paula (via Itatiaia)",
     "alt": "Sala da exposição Arte em Grandes Formatos no Museu Inimá de Paula"
    }
-  },
-  {
-   "tag": "Minas Gerais",
-   "titulo": "Museus municipais do centro de BH fecham o ano com programação gratuita",
-   "texto": "MHAB, MIS BH e Mumo seguem até 31 de dezembro com oficinas e visitas pelos 129 anos da cidade e os 10 anos do Mumo. No sábado, 12, há oficina de bordado sobre BH no MIS e visita guiada à mostra Markito – Cintilações da Noite no Mumo; parte das atividades exige inscrição por formulário.",
-   "fontes": [
-    [
-     "Prefeitura de Belo Horizonte",
-     "https://prefeitura.pbh.gov.br/noticias/projeto-museus-centro-encerra-2026-com-programacao-especial-dezembro-sera-mes-de"
-    ]
-   ],
-   "imagem": {
-    "url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/comunicacao/atividademhab-ft-daniel-moreira-1-1.jpg",
-    "credito": "Foto: Daniel Moreira (via Prefeitura de Belo Horizonte)",
-    "alt": "Atividade no Museu Histórico Abílio Barreto"
-   }
   }
  ],
  "referencia": {
   "k": "Referência do dia · Pintura",
-  "titulo": "Rembrandt, A Ronda Noturna",
-  "ano": "1642",
-  "texto": "Encomendada para o grande salão do Kloveniersdoelen, sede da guarda civil dos arcabuzeiros de Amsterdã, a tela de 3,79 por 4,53 metros mostra a companhia do capitão Frans Banninck Cocq no instante em que ele dá ao tenente Willem van Ruytenburch o sinal de marcha. Rembrandt rompeu com o retrato coletivo enfileirado de seu tempo: pela primeira vez as figuras aparecem em ação, recortadas por luz e sombra, com uma menina ao fundo que funcionava como mascote da companhia. Transferida para a Prefeitura em 1715 e para o Trippenhuis em 1808, está desde então emprestada pela cidade ao Rijksmuseum, onde ocupa uma galeria própria. Nesta semana, um Rembrandt passou de US$ 24 milhões em Londres, lembrete de que o mestre segue no topo do mercado.",
+  "titulo": "J.M.W. Turner, O Temerário sendo rebocado para seu último ancoradouro",
+  "ano": "1839",
+  "texto": "No dia seguinte ao Turner Prize, vale voltar ao pintor que dá nome ao prêmio. Em óleo sobre tela de 90,7 por 121,6 centímetros, Turner registra a última viagem do HMS Temeraire, veterano de Trafalgar, rebocado em 1838 por um vapor de Sheerness a Rotherhithe, no Tâmisa, para ser desmontado. O pintor tomou liberdades com os fatos para dar dignidade e simbolismo à cena: o navio fantasmagórico contra o pôr do sol e o rebocador escuro resumem a passagem da vela ao vapor, num olhar ambíguo sobre a modernidade que ele próprio abraçava viajando de trem e barco a vapor. Turner chamava a tela de sua querida e a manteve consigo; ela entrou para a National Gallery, em Londres, com o legado do artista em 1856 e hoje está na sala 40.",
   "fontes": [
    [
-    "Rijksmuseum",
-    "https://www.rijksmuseum.nl/en/collection/sk-c-5"
+    "The National Gallery",
+    "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire"
    ],
    [
-    "Rijksmuseum · 10 things",
-    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch"
+    "The National Gallery · Heroine of Trafalgar",
+    "https://www.nationalgallery.org.uk/paintings/learn-about-art/paintings-in-depth/heroine-of-trafalgar-the-fighting-temeraire"
    ]
   ],
   "imagem": {
-   "url": "https://iiif.micr.io/PJEZO/73%2C3768.6884765625%2C14459%2C7596.623046875/1024%2C538/0/default.webp",
-   "credito": "Rijksmuseum, Amsterdã (domínio público); empréstimo da cidade de Amsterdã",
-   "alt": "A Ronda Noturna, de Rembrandt"
+   "url": "https://www.nationalgallery.org.uk/media/i4wfa4u2/n-0524-00-000102-xl-hd.jpg",
+   "credito": "© The National Gallery, Londres (Turner Bequest, 1856)",
+   "alt": "The Fighting Temeraire, de J.M.W. Turner"
   }
  },
  "fotografia": {
-  "titulo": "MIS-SP mostra Tudo que paira, de Josias Teófilo, no programa Nova Fotografia",
-  "texto": "Sexta exposição do Nova Fotografia 2026, programa anual do Museu da Imagem e do Som que seleciona novos autores por edital e incorpora as séries ao acervo, a mostra reúne fotografias digitais e analógicas feitas por Josias Teófilo de 2010 até hoje, em formatos pequenos e médios, que buscam reconstruir vínculos a partir de gestos, matérias e silêncios. Entrada gratuita até 31 de janeiro, de terça a sexta, das 10h às 19h, sábados até 20h e domingos até 18h. Para quem pensa em se inscrever na próxima edição, vale acompanhar o calendário do museu; os prazos internacionais abaixo seguem abertos.",
+  "titulo": "Galeria Mario Cohen mostra os bastidores de Carandiru pelos 80 anos de Babenco",
+  "texto": "Carandiru: Uma Exposição reúne fotografias de Walter Carvalho, Bob Wolfenson, Claudia Jaguaribe e Marlene Bergamo feitas nos bastidores do filme de Hector Babenco, de 2003, e encerra as homenagens pelos 80 anos que o cineasta completaria. A ideia partiu do próprio galerista Mario Cohen, um dos principais nomes da fotografia em São Paulo. Entrada gratuita até 12 de fevereiro, na rua Capitão Francisco Padilha, 69, Jardim Europa: de terça a quinta, das 14h às 18h; sextas, das 11h às 18h; e sábados, das 11h às 16h. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
   "prazos": [
    [
     "LensCulture Art Photography Awards",
@@ -205,46 +221,26 @@
   ],
   "fontes": [
    [
-    "MIS-SP",
-    "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/"
+    "Rolling Stone Brasil",
+    "https://rollingstone.com.br/entretenimento/galeria-mario-cohen-abre-exposicao-gratuita-sobre-os-bastidores-de-carandiru-de-hector-babenco-em-sao-paulo/"
+   ],
+   [
+    "TV Sim Brasil",
+    "https://tvsimbrasil.com.br/sp/sao-paulo/pop/noticia/2026/12/10/exposicao-carandiru-fotos-ineditas-bastidores-filme-babenco"
    ]
   ],
   "imagem": {
-   "url": "https://mis-sp.org.br/wp-content/uploads/2026/11/7082211463_5f0c6e16e8_o.jpg",
-   "credito": "Imagem: reprodução / MIS-SP",
-   "alt": "Fotografia de Josias Teófilo da mostra Tudo que paira"
+   "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/carandiru-divulgacao-rolling-stone.jpg",
+   "credito": "Foto: Divulgação (via Rolling Stone Brasil)",
+   "alt": "Fotografia dos bastidores do filme Carandiru"
   }
  },
  "agenda": [
   [
-   "2026-12-10",
-   "Turner Prize 2026",
-   "Anúncio do vencedor em Middlesbrough",
-   "https://alt-africa.com/2026/12/03/skin-to-present-turner-prize-2026-in-middlesbrough"
-  ],
-  [
-   "2026-12-10",
-   "O Pensador, de Rodin",
-   "Fim do período de vendas na Piguet, Genebra",
-   "https://www.thebrief.news/en/standard/article/50060/a-rodin-thinker-found-in-a-geneva-flat-heads-to-auction-next-week"
-  ],
-  [
-   "2026-12-10",
-   "Museu Palácio Joaquim Nabuco",
-   "Abertura ao público, com mostra sobre Ricardo Brennand, Recife",
-   "https://www.cbnrecife.com/2026/12/09/alepe-inaugura-museu-no-palacio-joaquim-nabuco-apos-restauracao-de-predio-historico-no-centro-do-recife/"
-  ],
-  [
-   "2026-12-10",
-   "Art déco na coleção Menasche",
-   "Abertura no MON, Curitiba, às 18h",
-   "https://www.parana.pr.gov.br/aen/Noticia/MON-realiza-exposicao-Art-deco-na-colecao-Menasche-com-mais-de-160-pecas"
-  ],
-  [
    "2026-12-11",
    "Tomar a palavra/Reescrever o mapa",
    "Abertura no Museu da Língua Portuguesa, São Paulo",
-   "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
+   "https://saopaulosecreto.com/tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
   ],
   [
    "2026-12-11",
@@ -255,8 +251,8 @@
   [
    "2026-12-12",
    "JUNTA · Feira de Arte Contemporânea",
-   "Galeria Mama Cadela, BH; também 13 de dezembro",
-   "https://agendabh.com.br/evento/junta-celebra-dez-anos-em-edicao-comemorativa-05-a-13-12/"
+   "Último fim de semana, Galeria Mama Cadela, BH; também 13 de dezembro",
+   "https://www.otempo.com.br/entretenimento/2026/12/1/feira-junta-de-arte-contemporanea-celebra-10-anos-com-edicao-em-dois-fins-de-semana-em-bh"
   ],
   [
    "2026-12-13",
@@ -275,6 +271,30 @@
    "Arte em Grandes Formatos",
    "Último dia no Museu Inimá de Paula, BH",
    "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+  ],
+  [
+   "2027-02-12",
+   "Carandiru: Uma Exposição",
+   "Último dia na Galeria Mario Cohen, São Paulo",
+   "https://rollingstone.com.br/entretenimento/galeria-mario-cohen-abre-exposicao-gratuita-sobre-os-bastidores-de-carandiru-de-hector-babenco-em-sao-paulo/"
+  ],
+  [
+   "2027-02-21",
+   "O sol daqui · Tomie Ohtake",
+   "Último dia no Instituto Tomie Ohtake, São Paulo",
+   "https://spdiario.com.br/noticias/entretenimento/retrospectiva-de-tomie-ohtake.html"
+  ],
+  [
+   "2027-03-07",
+   "Ricardo Brennand, colecionador de tudo",
+   "Último dia no Museu Palácio Joaquim Nabuco, Recife",
+   "https://www.cbnrecife.com/2026/12/09/alepe-inaugura-museu-no-palacio-joaquim-nabuco-apos-restauracao-de-predio-historico-no-centro-do-recife/"
+  ],
+  [
+   "2027-03-29",
+   "Turner Prize 2026",
+   "Último dia da mostra dos finalistas no MIMA, Middlesbrough",
+   "https://fadmagazine.com/2026/12/10/simeon-barclay-turner-prize-2026-winner/"
   ]
  ]
 }
