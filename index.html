@@ -12,9 +12,17 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="description" content="Arte no mundo: curadoria diária de arte, arquitetura, design e fotografia. Leilões, exposições, feiras, concursos e agenda.">
-<meta property="og:title" content="valentynne — arte no mundo">
-<meta property="og:description" content="Curadoria diária de arte, arquitetura, design e fotografia.">
-<meta property="og:image" content="https://valentynne.com.br/icons/icon-512.png">
+<meta property="og:title" content="Valentynne — arte no mundo">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://valentynne.com.br/">
+<meta property="og:site_name" content="Valentynne">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:description" content="Arte, galerias, leilões, arquitetura e fotografia: a edição do dia no seu e-mail às 07:00. Cadastre-se grátis.">
+<meta property="og:image" content="https://valentynne.com.br/img/og-valentynne.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Valentynne — cadastre-se grátis para receber a edição diária de arte">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff4b1f">
 <meta name="apple-mobile-web-app-title" content="Valentynne">
 <meta name="application-name" content="Valentynne">
@@ -259,6 +267,18 @@ form .btn{margin-top:0}
  .rail>.card{flex-basis:84%}
  .ch{align-items:flex-start}
 }
+
+.shr-nav{color:var(--acc)!important;display:inline-flex;align-items:center;gap:6px}
+.shr-box{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;padding-top:18px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.shr-btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:650;color:inherit;background:transparent;border:1.5px solid currentColor;border-radius:999px;padding:9px 16px;cursor:pointer}
+.shr-btn:hover{background:#0e0e0e;color:#fff;border-color:#0e0e0e}
+.shr-pn{position:fixed;inset:0;z-index:80;display:grid;place-items:end center;background:rgba(0,0,0,.45);padding:16px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+.shr-pn[hidden]{display:none}
+.shr-in{position:relative;width:min(420px,100%);background:var(--bg);color:var(--ink);border-radius:20px;padding:26px 22px 20px;display:grid;gap:10px}
+.shr-in p{margin:0 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute,#696965)}
+.shr-o{display:block;width:100%;text-align:left;font:inherit;font-weight:650;font-size:17px;color:inherit;text-decoration:none;background:transparent;border:1px solid var(--rule);border-radius:14px;padding:14px 16px;cursor:pointer}
+.shr-o:hover{border-color:var(--acc)}
+.shr-x{position:absolute;top:10px;right:12px;background:none;border:0;font-size:28px;line-height:1;color:inherit;cursor:pointer}
 </style>
 </head>
 <body>
@@ -276,7 +296,7 @@ form .btn{margin-top:0}
    </div>
   </div>
   <nav class="cats mono" aria-label="Seções">
-   <a href="#topo">hoje</a><a href="#mercado">mercado</a><a href="#brasil">brasil e design</a><a href="#referencia">referência</a><a href="#fotografia">fotografia</a><a href="#agenda">agenda</a><a href="#app" data-app>app no celular</a>
+   <a href="#topo">hoje</a><a href="#compartilhar" data-share class="shr-nav"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>compartilhar</a><a href="#mercado">mercado</a><a href="#brasil">brasil e design</a><a href="#referencia">referência</a><a href="#fotografia">fotografia</a><a href="#agenda">agenda</a><a href="#app" data-app>app no celular</a>
   </nav>
  </div>
 </header>
@@ -334,6 +354,7 @@ form .btn{margin-top:0}
      <label class="ck full"><input id="c2" type="checkbox"> Aceito receber também novidades e lançamentos da Alexandre Lemos Fine Art.</label>
      <div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit" style="margin-top:4px">cadastrar grátis <span aria-hidden="true">→</span></button><span class="fine">Cancele quando quiser. Seus dados não são compartilhados.</span></div>
      <p class="msg full" id="msg" aria-live="polite"></p>
+     <div class="full shr-box"><span>Conhece alguém que vai gostar?</span><button type="button" class="shr-btn" data-share><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>compartilhar a valentynne</button></div>
     </div>
    </form>
   </div>
@@ -341,7 +362,7 @@ form .btn{margin-top:0}
 </main>
 
 <footer class="ft w">
- <div class="row"><span>arte no mundo — curadoria diária de arte, arquitetura, design e fotografia, com links para as fontes originais. <a href="#app" data-app>Instale o app no celular</a>. Contato: <a href="mailto:valentynneoficial@gmail.com">valentynneoficial@gmail.com</a></span><span class="al">apresentado por <a class="al-mark" href="https://alexandrelemosfineart.com.br" target="_blank" rel="noopener" aria-label="Alexandre Lemos Fine Art"><img src="/img/al-fine-art.png" alt="" width="26" height="26"><b>Alexandre Lemos Fine Art</b></a><span class="al-links"><a href="https://alexandrelemosfineart.com.br" target="_blank" rel="noopener">site</a> · <a href="https://www.instagram.com/alexandrelemosfineart/" target="_blank" rel="noopener">instagram</a></span></span></div>
+ <div class="row"><span>arte no mundo — curadoria diária de arte, arquitetura, design e fotografia, com links para as fontes originais. <a href="#app" data-app>Instale o app no celular</a>. Contato: <a href="mailto:valentynneoficial@gmail.com">valentynneoficial@gmail.com</a>. <a href="#compartilhar" data-share>Compartilhar a valentynne</a>.</span><span class="al">apresentado por <a class="al-mark" href="https://alexandrelemosfineart.com.br" target="_blank" rel="noopener" aria-label="Alexandre Lemos Fine Art"><img src="/img/al-fine-art.png" alt="" width="26" height="26"><b>Alexandre Lemos Fine Art</b></a><span class="al-links"><a href="https://alexandrelemosfineart.com.br" target="_blank" rel="noopener">site</a> · <a href="https://www.instagram.com/alexandrelemosfineart/" target="_blank" rel="noopener">instagram</a></span></span></div>
  <div class="big" id="big" aria-hidden="true">valentynne<i></i></div>
  <div class="end mono"><span id="ed2"></span><span>belo horizonte → mundo</span></div>
 </footer>
@@ -601,6 +622,18 @@ function openGuide(){lastFocus=document.activeElement;$('#rd-k').textContent='ap
  rd.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>rd.classList.add('open')));$('.rd-x').focus();document.body.style.overflow='hidden';hideBn()}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-app]');if(a){e.preventDefault();openApp()}});
 if(location.hash==='#app'||location.hash==='#instalar')setTimeout(openApp,600);
+// compartilhar: usa o menu nativo do celular; sem ele, abre WhatsApp / e-mail / copiar link
+const SHU='https://valentynne.com.br/?utm_source=compartilhar#receber',SHT='Valentynne — arte no mundo',SHX='Notícias diárias de arte, galerias, leilões, arquitetura e fotografia. Cadastre-se grátis para receber a edição às 07:00:';
+const shp=$('#shrpn');
+function shrOpen(){$('#shrwa').href='https://wa.me/?text='+encodeURIComponent(SHX+' '+SHU);$('#shrem').href='mailto:?subject='+encodeURIComponent(SHT)+'&body='+encodeURIComponent(SHX+'\n'+SHU);$('#shrcp').textContent='Copiar link';shp.hidden=false;$('#shrx').focus()}
+function shrClose(){shp.hidden=true}
+async function share(){if(navigator.share){try{await navigator.share({title:SHT,text:SHX,url:SHU});return}catch(e){if(e&&e.name==='AbortError')return}}shrOpen()}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-share]');if(a){e.preventDefault();share()}});
+$('#shrx').addEventListener('click',shrClose);shp.addEventListener('click',e=>{if(e.target===shp)shrClose()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!shp.hidden)shrClose()});
+$('#shrcp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(SHU)}catch(e){const t=document.createElement('textarea');t.value=SHU;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}$('#shrcp').textContent='Link copiado'});
+if(location.hash==='#compartilhar')setTimeout(share,600);
+
 const bnEl=$('#appbn');let bnOff=false;try{bnOff=localStorage.getItem('vt-appbn')==='1'}catch(e){}
 const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 function hideBn(){bnEl.classList.remove('on');bnOff=true;try{localStorage.setItem('vt-appbn','1')}catch(e){}}
@@ -620,5 +653,14 @@ $('#f').addEventListener('submit',ev=>{ev.preventDefault();const m=$('#msg'),n=$
 }
 </script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))</script>
+<div class="shr-pn" id="shrpn" role="dialog" aria-modal="true" aria-labelledby="shrt" hidden>
+ <div class="shr-in">
+  <button type="button" class="shr-x" id="shrx" aria-label="Fechar">&times;</button>
+  <p class="mono" id="shrt">compartilhar a valentynne</p>
+  <a class="shr-o" id="shrwa" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="shr-o" id="shrem">E-mail</a>
+  <button type="button" class="shr-o" id="shrcp">Copiar link</button>
+ </div>
+</div>
 </body>
 </html>
