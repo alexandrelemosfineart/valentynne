@@ -1,135 +1,115 @@
 {
- "data": "2026-12-11",
- "numero": 12,
+ "data": "2026-12-12",
+ "numero": 13,
  "destaque": {
-  "kicker": "Prêmios · Reino Unido",
-  "titulo": "Simeon Barclay vence o Turner Prize 2026 com The Ruin, monólogo sobre a construção da M62",
-  "texto": "O artista de Yorkshire Simeon Barclay foi anunciado na noite de 10 de dezembro, em Middlesbrough, como vencedor do Turner Prize 2026, o mais conhecido prêmio de arte contemporânea do Reino Unido. A obra premiada, The Ruin, combina vídeo, palavra falada, som e percussão ao vivo: no centro está um monólogo de cerca de uma hora em que o personagem Johnny relembra a construção da rodovia M62, que corta o norte da Inglaterra. O trabalho foi encomendado pelo Roberts Institute of Art e já passou pelo ICA, em Londres, pela Hepworth Wakefield e pela New Art Exchange, em Nottingham. Barclay recebe £ 25 mil; Kira Freije, Marguerite Humeau e Tanoa Sasraku, os demais finalistas, ficam com £ 10 mil cada. O anúncio foi feito pela cantora Skin, do Skunk Anansie, e transmitido ao vivo pela BBC. A exposição dos quatro finalistas segue no MIMA, Middlesbrough Institute of Modern Art, até 29 de março de 2027; em 2027 o prêmio vai para a Tate St Ives.",
-  "leitura": "A escolha confirma a força de obras baseadas em tempo, voz e memória coletiva, que dialogam com a paisagem construída: uma estrada vira arquivo de identidade e de trabalho. Para arquitetos e designers, é um lembrete de como infraestrutura e território entram no repertório da arte contemporânea; para galeristas e colecionadores, o sinal é de valorização de instalações e performances que circulam entre instituições antes de chegar ao mercado.",
+  "kicker": "Mercado · Leilões",
+  "titulo": "Christie's fecha 2026 com US$ 8,5 bilhões, o maior total anual em seus 260 anos",
+  "texto": "A Christie's projeta encerrar 2026 com US$ 8,5 bilhões em vendas, alta de 38% sobre 2025 e o maior resultado anual da história da casa. Os leilões avançaram 40%, para US$ 6,5 bilhões, e as vendas privadas cresceram 32%, para o recorde de US$ 1,9 bilhão, quase um quarto do negócio; 23 obras foram negociadas reservadamente acima de US$ 15 milhões, contra 18 no ano anterior. A taxa de lotes vendidos subiu de 87% para 90%, com média de 3,9 lances por lote. Os destaques vieram da coleção de S.I. Newhouse, vendida em maio em Nova York por US$ 631 milhões: Number 7A, 1948, de Jackson Pollock, a US$ 181,2 milhões, e Danaïde, de Constantin Brancusi, a US$ 107,6 milhões, recordes de ambos os artistas. Em novembro, um Rothko da coleção de Agnes Gund chegou a US$ 98,4 milhões. Por departamento, arte dos séculos 20 e 21 somou US$ 4,1 bilhões, os Old Masters mais que dobraram, para US$ 314 milhões, e o segmento de luxo chegou a cerca de US$ 1,3 bilhão. As Américas responderam por US$ 3,7 bilhões em leilões, Europa, Oriente Médio e África por US$ 2 bilhões e Ásia-Pacífico por US$ 833 milhões. Para a CEO Bonnie Brennan, os colecionadores seguem criteriosos com o que compram.",
+  "leitura": "Depois de dois anos de retração, o número confirma a virada do mercado de primeira linha, puxada por coleções históricas, obras-troféu e pelo crescimento das vendas privadas, que oferecem discrição a quem compra e vende. Para galeristas e colecionadores brasileiros, o sinal é de liquidez de volta ao topo da pirâmide e de compradores mais seletivos: qualidade, procedência e estado de conservação pesam mais do que nunca na formação de preço.",
   "fontes": [
    [
-    "FAD Magazine",
-    "https://fadmagazine.com/2026/12/10/simeon-barclay-turner-prize-2026-winner/"
+    "ARTnews",
+    "https://www.artnews.com/art-news/market/christies-2026-year-end-sales-results-art-market-recovery-1234810296/"
    ],
    [
-    "Artlyst",
-    "https://artlyst.com/turner-prize-2026-awarded-to-simeon-barclay-in-middlesbrough/"
+    "Robb Report via Yahoo Finance",
+    "https://finance.yahoo.com/media-advertising/articles/christie-finish-record-8-5-160000274.html"
    ],
    [
-    "Gazette Live",
-    "https://www.gazettelive.co.uk/whats-on/arts-culture-news/2026-turner-prize-winner-simeon-35040205"
-   ],
-   [
-    "frieze",
-    "https://www.frieze.com/article/turner-prize-mima-2026-review"
+    "Artforum",
+    "https://www.artforum.com/news/christies-nets-a-record-8-billion-in-sales-in-2026-1234765671/"
    ]
   ],
   "imagem": {
-   "url": "https://static.frieze.com/frieze/files/article/inline/2.%20Simeon%20Barclay%2C%20The%20Ruin%2C%20Turner%20Prize%202026.%20Installation%20view%20at%20MIMA%2C%20Middlesbrough%20Institute%20of%20Art.%20Photo%20David%20Levene_0_0.jpg?VersionId=K9J97S29zym4GWS4W53sQepcZECc7p36",
-   "credito": "Simeon Barclay, The Ruin, 2026, vista da instalação no MIMA. Cortesia MIMA, Middlesbrough Institute of Art; foto: David Levene (via frieze)",
-   "alt": "Instalação The Ruin, de Simeon Barclay, no MIMA"
+   "url": "https://s.yimg.com/lo/mysterio/api/172da6ccb3a53ad1712744280052fb92298f1d83c1cc9297b5cb58f701895fab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frobb_report_967%2Fe17e510555856ff51e35e0533c94d63a.jpg_up.jpg",
+   "credito": "Courtesy of Christie's (via Robb Report / ARTnews)",
+   "alt": "Leilão da Christie's"
   }
  },
  "leiloes": [
   {
-   "valor": "58",
+   "valor": "77,9",
    "un": "mi",
-   "titulo": "Sotheby's estreia em Abu Dhabi com Picasso no topo",
-   "texto": "As sete vendas da Collectors' Week da Sotheby's na ilha de Saadiyat, primeira série de leilões internacionais de arte em Abu Dhabi, somaram mais de US$ 58 milhões. Femme au chat assise, de Picasso, estimada em US$ 4 milhões a 6 milhões, saiu por US$ 4,6 milhões para um colecionador asiático, e o emiradense Mohamed Ahmed Ibrahim teve recorde com uma tela de 1991, a US$ 108,8 mil. Com a Arábia Saudita, a casa fecha 2026 com quase US$ 85 milhões no Oriente Médio.",
+   "titulo": "Turner e Rembrandt levam Old Masters da Sotheby's a £ 77,9 milhões em Londres",
+   "texto": "O leilão noturno de Old Masters da Sotheby's, em 9 de dezembro, somou £ 77,9 milhões com taxas, alta de 153% sobre os £ 30,7 milhões de 2025. Rome, from Mount Aventine, de J.M.W. Turner, saiu por £ 35 milhões com taxas, abaixo das expectativas de até £ 60 milhões, e um estudo de cabeça de Rembrandt de 1635 chegou a £ 18,9 milhões, mais que o dobro da estimativa de £ 6 milhões a 8 milhões. Dos 33 lotes, oito não foram vendidos.",
    "fontes": [
     [
-     "Arab News",
-     "https://www.arabnews.com/art-culture/emirati-artist-mohamed-ahmed-ibrahim-sets-auction-record-at-sothebys-abu-dhabi-sale-3016085"
-    ],
-    [
-     "Hypebeast",
-     "https://hypebeast.com/2026/12/sothebys-stages-abu-dhabis-first-international-art-auction"
+     "The Art Newspaper",
+     "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
     ]
    ],
    "imagem": {
-    "url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796972108211-36e2077080a11378.jpg",
-    "credito": "Imagem: divulgação (via Arab News)",
-    "alt": "Leilão da Sotheby's em Abu Dhabi"
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/d88c571aca36f2c4a69e0b3acf55a637cb77bdcc-3000x2000.jpg?rect=0,100,3000,1800&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credito": "Courtesy of Sotheby's (via The Art Newspaper)",
+    "alt": "Rome, from Mount Aventine, de J.M.W. Turner"
    }
   },
   {
-   "valor": "43,5",
+   "valor": "44,4",
    "un": "mi",
-   "titulo": "Christie's vende 90% dos lotes de joias em Nova York, com turmalina Paraíba em destaque",
-   "texto": "O leilão Magnificent Jewels da Christie's, na Luxury Week do Rockefeller Center, somou US$ 43,48 milhões, com 90% dos lotes vendidos e nove peças acima de US$ 1 milhão. Um anel com rubi birmanês sangue de pombo de 4,26 quilates fez US$ 1,86 milhão, acima da estimativa máxima de US$ 1,2 milhão, e um colar da Tiffany com turmalina Paraíba de 6,49 quilates, pedra de origem brasileira, saiu por US$ 1,79 milhão.",
+   "titulo": "Christie's tem recorde para Quentin Massys em noite de Old Masters",
+   "texto": "Na véspera, em 8 de dezembro, a Christie's de Londres somou quase £ 44,4 milhões com taxas, ante £ 12 milhões no ano passado, com apenas um de 32 lotes sem comprador. Retrato de um velho, de Quentin Massys, mestre flamengo do início do século 16, fez £ 11,32 milhões, recorde do artista, e Maçãs num cesto de vime, de Juan de Zurbarán, chegou a £ 5,96 milhões, acima da estimativa de £ 2,5 milhões a 3,5 milhões.",
    "fontes": [
     [
-     "Artdaily",
-     "https://artdaily.com/news/203968/Christie-s-New-York-Magnificent-Jewels-auction-achieves--43-5-million"
+     "The Art Newspaper",
+     "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
+    ],
+    [
+     "Snob",
+     "https://snob.ru/news/kartina-masseisa-pozhiloi-muzhchina-ustanovila-rekord-stoimosti-na-auktsione/"
     ]
    ],
    "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/10/chriny-2.jpg",
-    "credito": "Imagem: reprodução / Artdaily",
-    "alt": "Joia do leilão Magnificent Jewels da Christie's"
+    "url": "https://80260a38-cd53-43e6-9a46-b87501bf37bc.selstorage.ru/efa16ecf-fcec-4b22-9e44-0ac0ada31e9d.webp",
+    "credito": "Foto: Christie's (via Snob)",
+    "alt": "Retrato de um velho, de Quentin Massys"
    }
   },
   {
-   "valor": "110,1",
+   "valor": "7,8",
    "un": "mi",
-   "titulo": "Phillips faz o maior leilão de relógios da história, com 100% vendido",
-   "texto": "A venda de dois dias da Phillips em Nova York, em 5 e 6 de dezembro, com Bacs & Russo, somou US$ 110,1 milhões, com os 196 lotes vendidos e estimativa máxima de US$ 50,5 milhões superada com folga. O F.P. Journe Tourbillon Souverain Souscription nº 13 fez US$ 8,83 milhões, um Akrivia AK-02 chegou a US$ 7 milhões e um Simon Brette, a US$ 2,6 milhões, recordes das marcas.",
+   "titulo": "Pensador de Rodin guardado num apartamento em Genebra sai por US$ 7,8 milhões",
+   "texto": "Um bronze de O Pensador fundido em 1919 pela Alexis Rudier, dois anos após a morte de Rodin, com 71,6 centímetros, foi vendido pela casa Piguet, em Genebra, por CHF 6,7 milhões, cerca de US$ 7,8 milhões, a um colecionador da costa oeste dos Estados Unidos. A peça passou quase um século com descendentes das famílias de Paul Julius Reuter, fundador da Reuters, e James Gordon Bennett Jr., do New York Herald, e nunca tinha ido a leilão. É a venda mais cara da história da Piguet.",
    "fontes": [
     [
-     "Haute Time",
-     "https://www.hautetime.com/phillips-new-york-watch-auction-xv-results/"
+     "Swissinfo",
+     "https://swissinfo.ch/eng/history/a-previously-unseen-thinker-by-rodin-sold-for-7-2-million-euros-in-geneva/92517254"
     ],
     [
-     "The Brief",
-     "https://www.thebrief.news/en/standard/article/51205/phillips-watch-auction-brings-in-1101-million-the-most-ever-for-a-timepiece-sale"
+     "Kuwait Times / AFP",
+     "https://kuwaittimes.com/article/55364/lifestyle/art-fashion/thinker-bronze-cast-sells-for-78m/"
+    ],
+    [
+     "O Povo",
+     "https://www.opovo.com.br/noticias/mundo/2026/12/09/pensador-inedito-e-leiloado-por-uss-78-milhoes.html"
     ]
    ],
    "imagem": {
-    "url": "https://www.hautetime.com/wp-content/uploads/2026/12/07091957/phillips-new-york-watch-auction-xv-results-lead.webp",
-    "credito": "Courtesy of Phillips (via Haute Time)",
-    "alt": "Sala de leilão da Phillips em Nova York durante o lote 10"
+    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/12/10/485286.jpg",
+    "credito": "Imagem: reprodução / Kuwait Times (AFP)",
+    "alt": "Bronze de O Pensador, de Rodin, vendido em Genebra"
    }
   }
  ],
  "brasil": [
   {
    "tag": "Minas Gerais",
-   "titulo": "Museu Minas Gerais Vale reabre na Praça da Liberdade após dois anos de restauro",
-   "texto": "O antigo Memorial Minas Gerais Vale voltou ao público em 9 de dezembro com novo nome e o prédio de 1897, tombado pelo Iepha-MG, restaurado. A mostra de longa duração ocupa 18 espaços com mais de 50 artistas, escritores, fotógrafos e coletivos, de Amílcar de Castro e Walter Firmo a Djonga e Grupo Corpo; no terceiro andar, Brasil: Terra Indígena reúne mais de 2 mil peças e fotografias de 45 artistas indígenas. Entrada gratuita, de terça a sábado, das 10h às 17h30, e às quintas até 20h30.",
+   "titulo": "Picasso no Sesc Palladium tem último dia neste domingo",
+   "texto": "Picasso, a construção de um gênio, com curadoria de Luca Baroni, reúne 120 obras, 80 delas originais de Picasso vindas de duas coleções particulares italianas, além de 15 trabalhos de Dora Maar e 16 de Françoise Gilot. A mostra gratuita fica no mezanino do Sesc Palladium, avenida Augusto de Lima, 420, até domingo, 13, das 9h às 20h, com ingressos pelo Sympla ou na bilheteria. A itinerância segue para o Rio, onde abre em 22 de dezembro no Sesc da avenida Presidente Vargas.",
    "fontes": [
     [
-     "O Tempo",
-     "https://www.otempo.com.br/entretenimento/2026/12/8/museu-minas-gerais-vale-e-reinaugurado-apos-dois-anos-com-predio-restaurado-e-novas-exposicoes"
+     "Diário do Comércio",
+     "https://diariodocomercio.com.br/variedades/obras-originais-picasso-sesc-palladium-graca/"
     ],
     [
-     "SouBH",
-     "https://soubh.uai.com.br/noticias/cultura/museu-minas-gerais-vale-reabre-em-bh-com-predio-restaurado/"
+     "Diário do Rio",
+     "https://diariodorio.com/agenda/2026/11/28/exposicao-gratuita-de-picasso-chega-ao-centro-do-rio-com-120-obras-originais.html"
     ]
    ],
    "imagem": {
-    "url": "https://soubh.uai.com.br/wp-content/uploads/2026/12/museu.jpeg",
-    "credito": "Créditos da imagem: Divulgação (via SouBH)",
-    "alt": "Museu Minas Gerais Vale, na Praça da Liberdade"
-   }
-  },
-  {
-   "tag": "São Paulo",
-   "titulo": "Museu da Língua Portuguesa abre mostra com Vik Muniz e Bispo do Rosário",
-   "texto": "Tomar a palavra/Reescrever o mapa, com curadoria de Keyna Eleison, reúne cerca de 50 obras sobre o português como língua comum de artistas, arquitetos e pensadores de vários continentes, entre elas o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata reduzida a carvão, de Vik Muniz, feita com cédulas defeituosas cedidas pela Casa da Moeda. Abre nesta sexta, 11, e fica até junho de 2027; ingressos a R$ 25, grátis às terças e domingos.",
-   "fontes": [
-    [
-     "São Paulo Secreto",
-     "https://saopaulosecreto.com/tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
-    ],
-    [
-     "Catraca Livre",
-     "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://offloadmedia.feverup.com/saopaulosecreto.com/wp-content/uploads/2026/12/09153847/NBE-Crop-2880x1920-Horizontal-80.jpg",
-    "credito": "Foto: wikimedia commons/Governo do Estado de São Paulo | Divulgação/Ciete Silverio (via São Paulo Secreto)",
-    "alt": "Museu da Língua Portuguesa, na Estação da Luz"
+    "url": "https://diariodocomercio.com.br/wp-content/uploads/2026/10/femme-assise.jpg",
+    "credito": "Foto: Reprodução litográfica / Coleção particular (via Diário do Comércio)",
+    "alt": "Femme assise, litografia de Picasso"
    }
   },
   {
@@ -153,46 +133,62 @@
    }
   },
   {
-   "tag": "Minas Gerais",
-   "titulo": "Museu Inimá de Paula reúne Tomie Ohtake, Luiz Zerbini e Lauren Quin em grande escala",
-   "texto": "Arte em Grandes Formatos ocupa o museu da rua da Bahia com telas monumentais de Tomie Ohtake, Luiz Zerbini, Lauren Quin e Aislan Pankararu, ao lado das individuais de José Adario e Aldir Mendes. Entrada gratuita até 24 de janeiro; às quintas, aberto das 12h às 20h30.",
+   "tag": "Rio de Janeiro",
+   "titulo": "Casa Roberto Marinho mostra 300 obras da coleção Chrysostomo",
+   "texto": "Guardar, com curadoria de Paulo Venancio Filho, apresenta cerca de 300 peças da coleção de Marcia e Luiz Chrysostomo, com foco em abstração e construtivismo, na antiga residência de Roberto Marinho, no Cosme Velho. Até 14 de março, de terça a domingo, das 12h às 18h; ingresso a R$ 10, grátis às quartas.",
    "fontes": [
     [
-     "Itatiaia",
-     "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+     "Diário do Rio",
+     "https://diariodorio.com/cultura/2026/11/26/ex-chefao-da-rede-globo-roberto-marinho-transformou-mansao-no-rio-em-ponto-de-encontro-de-artistas-como-portinari-e-pancetti.html"
     ]
    ],
    "imagem": {
-    "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-    "credito": "Foto: Vitor Camarano/Museu Inimá de Paula (via Itatiaia)",
-    "alt": "Sala da exposição Arte em Grandes Formatos no Museu Inimá de Paula"
+    "url": "https://diariodorio.com/_midias/jpg/2026/11/26/1200x675/1_jmpixzof2oknvtf4b8sfcrzsggyntvjcg6i_bzeg_fzsa056o3wggxb5x4x4e96ms50oog__5vx7lcaig1vn13chiejbsxafkij6fk1lxfdtqqvvidbp8kzlbcvsbzx97ypiwb7nq15d_1ak42xxgdnvimcehpgcytxh5kynr123_66l5qgbkp2po3yczkvw-615369.jpg?20261126130553",
+    "credito": "Imagem: reprodução / Diário do Rio",
+    "alt": "Casa Roberto Marinho, no Cosme Velho"
+   }
+  },
+  {
+   "tag": "Minas Gerais",
+   "titulo": "Museu Minas Gerais Vale reabre na Praça da Liberdade após dois anos de restauro",
+   "texto": "O antigo Memorial Minas Gerais Vale voltou ao público em 9 de dezembro com novo nome e o prédio de 1897, tombado pelo Iepha-MG, restaurado. A mostra de longa duração ocupa 18 espaços com mais de 50 artistas, escritores, fotógrafos e coletivos, de Amílcar de Castro e Walter Firmo a Djonga e Grupo Corpo; no terceiro andar, Brasil: Terra Indígena reúne mais de 2 mil peças e fotografias de 45 artistas indígenas. Entrada gratuita, de terça a sábado, das 10h às 17h30, e às quintas até 20h30.",
+   "fontes": [
+    [
+     "O Tempo",
+     "https://www.otempo.com.br/entretenimento/2026/12/8/museu-minas-gerais-vale-e-reinaugurado-apos-dois-anos-com-predio-restaurado-e-novas-exposicoes"
+    ],
+    [
+     "SouBH",
+     "https://soubh.uai.com.br/noticias/cultura/museu-minas-gerais-vale-reabre-em-bh-com-predio-restaurado/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://soubh.uai.com.br/wp-content/uploads/2026/12/museu.jpeg",
+    "credito": "Créditos da imagem: Divulgação (via SouBH)",
+    "alt": "Museu Minas Gerais Vale, na Praça da Liberdade"
    }
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Pintura",
-  "titulo": "J.M.W. Turner, O Temerário sendo rebocado para seu último ancoradouro",
-  "ano": "1839",
-  "texto": "No dia seguinte ao Turner Prize, vale voltar ao pintor que dá nome ao prêmio. Em óleo sobre tela de 90,7 por 121,6 centímetros, Turner registra a última viagem do HMS Temeraire, veterano de Trafalgar, rebocado em 1838 por um vapor de Sheerness a Rotherhithe, no Tâmisa, para ser desmontado. O pintor tomou liberdades com os fatos para dar dignidade e simbolismo à cena: o navio fantasmagórico contra o pôr do sol e o rebocador escuro resumem a passagem da vela ao vapor, num olhar ambíguo sobre a modernidade que ele próprio abraçava viajando de trem e barco a vapor. Turner chamava a tela de sua querida e a manteve consigo; ela entrou para a National Gallery, em Londres, com o legado do artista em 1856 e hoje está na sala 40.",
+  "k": "Referência do dia · Escultura",
+  "titulo": "Auguste Rodin, O Pensador",
+  "ano": "1880 · ampliado em 1904",
+  "texto": "Na semana em que um Pensador esquecido num apartamento de Genebra chegou a US$ 7,8 milhões, vale voltar à figura original. Rodin a concebeu em 1880, com cerca de 70 centímetros, para coroar A Porta do Inferno, inspirada na Divina Comédia: de início chamada O Poeta, representava Dante contemplando os círculos do inferno. Exposta como obra independente a partir de 1888, foi ampliada em 1904 para 1,89 metro e fundida em bronze pela Alexis Rudier; um exemplar foi instalado diante do Panthéon em 1906, e outro está sobre o túmulo do escultor e de sua mulher, em Meudon. O exemplar do Musée Rodin, em Paris, entrou para a coleção em 1922 e hoje domina o jardim do Hôtel Biron, onde a tensão do corpo dobrado sobre si mesmo transforma o ato de pensar em esforço físico.",
   "fontes": [
    [
-    "The National Gallery",
-    "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire"
-   ],
-   [
-    "The National Gallery · Heroine of Trafalgar",
-    "https://www.nationalgallery.org.uk/paintings/learn-about-art/paintings-in-depth/heroine-of-trafalgar-the-fighting-temeraire"
+    "Musée Rodin",
+    "https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker"
    ]
   ],
   "imagem": {
-   "url": "https://www.nationalgallery.org.uk/media/i4wfa4u2/n-0524-00-000102-xl-hd.jpg",
-   "credito": "© The National Gallery, Londres (Turner Bequest, 1856)",
-   "alt": "The Fighting Temeraire, de J.M.W. Turner"
+   "url": "https://www.musee-rodin.fr/sites/default/files/styles/diaporama_mav_0_5/public/2021-04/2020_06_23_jardin_jm009.jpg?itok=GF7YFaxH",
+   "credito": "© Photographic Agency of musée Rodin - Jérome Manoukian",
+   "alt": "O Pensador, de Rodin, no jardim do Musée Rodin"
   }
  },
  "fotografia": {
-  "titulo": "Galeria Mario Cohen mostra os bastidores de Carandiru pelos 80 anos de Babenco",
-  "texto": "Carandiru: Uma Exposição reúne fotografias de Walter Carvalho, Bob Wolfenson, Claudia Jaguaribe e Marlene Bergamo feitas nos bastidores do filme de Hector Babenco, de 2003, e encerra as homenagens pelos 80 anos que o cineasta completaria. A ideia partiu do próprio galerista Mario Cohen, um dos principais nomes da fotografia em São Paulo. Entrada gratuita até 12 de fevereiro, na rua Capitão Francisco Padilha, 69, Jardim Europa: de terça a quinta, das 14h às 18h; sextas, das 11h às 18h; e sábados, das 11h às 16h. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
+  "titulo": "Gordon Parks ganha no CCBB Rio sua maior retrospectiva na América Latina",
+  "texto": "Gordon Parks: a América sou eu, parceria do Instituto Moreira Salles com a Gordon Parks Foundation, reúne cerca de 200 fotografias, além de filmes, revistas e depoimentos, do fotógrafo americano que documentou a segregação racial e os direitos civis. Estão lá American Gothic, da série com Ella Watson, os retratos de Malcolm X, Martin Luther King Jr. e Muhammad Ali e a reportagem de 1961 para a Life sobre a família Silva, no Rio, que levou o menino Flávio a tratamento nos Estados Unidos e rendeu o filme Flavio, de 1964. A curadoria é de Janaína Damasceno e Iliriana Fontoura Rodrigues. Entrada gratuita até 8 de março, de quarta a segunda, das 9h às 20h, na rua Primeiro de Março, 66. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
   "prazos": [
    [
     "LensCulture Art Photography Awards",
@@ -221,38 +217,32 @@
   ],
   "fontes": [
    [
-    "Rolling Stone Brasil",
-    "https://rollingstone.com.br/entretenimento/galeria-mario-cohen-abre-exposicao-gratuita-sobre-os-bastidores-de-carandiru-de-hector-babenco-em-sao-paulo/"
+    "Sopa Cultural",
+    "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
    ],
    [
-    "TV Sim Brasil",
-    "https://tvsimbrasil.com.br/sp/sao-paulo/pop/noticia/2026/12/10/exposicao-carandiru-fotos-ineditas-bastidores-filme-babenco"
+    "Agência Brasil via Acessa",
+    "https://www.acessa.com/noticias/2026/12/345851-a-america-sou-eu-mostra-de-gordon-parks-destaca-luta-antirracista.html"
    ]
   ],
   "imagem": {
-   "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/carandiru-divulgacao-rolling-stone.jpg",
-   "credito": "Foto: Divulgação (via Rolling Stone Brasil)",
-   "alt": "Fotografia dos bastidores do filme Carandiru"
+   "url": "https://sopacultural.com/wp-content/uploads/2026/11/18.039_GordonParks_1500px4.jpg",
+   "credito": "Imagem: reprodução / Sopa Cultural",
+   "alt": "Fotografia de Gordon Parks na mostra do CCBB Rio"
   }
  },
  "agenda": [
   [
-   "2026-12-11",
-   "Tomar a palavra/Reescrever o mapa",
-   "Abertura no Museu da Língua Portuguesa, São Paulo",
-   "https://saopaulosecreto.com/tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
-  ],
-  [
-   "2026-12-11",
-   "Trabalhos em Vizinhança",
-   "Abertura com 26 artistas na Galeria Van Dijk, Petrópolis, às 19h",
-   "https://abihrj.com.br/noticias/petropolis-exposicao-profissao-artista-galeria-van-dijk-11-dezembro-2026"
-  ],
-  [
-   "2026-12-12",
+   "2026-12-13",
    "JUNTA · Feira de Arte Contemporânea",
-   "Último fim de semana, Galeria Mama Cadela, BH; também 13 de dezembro",
+   "Último dia, Galeria Mama Cadela, BH, das 10h às 20h",
    "https://www.otempo.com.br/entretenimento/2026/12/1/feira-junta-de-arte-contemporanea-celebra-10-anos-com-edicao-em-dois-fins-de-semana-em-bh"
+  ],
+  [
+   "2026-12-13",
+   "Picasso, a construção de um gênio",
+   "Último dia no Sesc Palladium, BH",
+   "https://diariodocomercio.com.br/variedades/obras-originais-picasso-sesc-palladium-graca/"
   ],
   [
    "2026-12-13",
@@ -261,10 +251,22 @@
    "https://www.folhape.com.br/cultura/casacor-pernambuco-2026-ultimos-dias/527467/"
   ],
   [
+   "2026-12-19",
+   "El Anatsui · Prints and Play",
+   "Abertura no Philadelphia Museum of Art",
+   "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
+  ],
+  [
    "2026-12-20",
    "World Press Photo 2026",
    "Último dia na CAIXA Cultural Curitiba",
    "https://www.wherecuritiba.com.br/exposicao-internacional-de-fotojornalismo-world-press-photo-2026/"
+  ],
+  [
+   "2026-12-22",
+   "Picasso, a construção de um gênio",
+   "Abertura no Sesc da av. Presidente Vargas, Rio",
+   "https://diariodorio.com/agenda/2026/11/28/exposicao-gratuita-de-picasso-chega-ao-centro-do-rio-com-120-obras-originais.html"
   ],
   [
    "2027-01-24",
@@ -279,22 +281,16 @@
    "https://rollingstone.com.br/entretenimento/galeria-mario-cohen-abre-exposicao-gratuita-sobre-os-bastidores-de-carandiru-de-hector-babenco-em-sao-paulo/"
   ],
   [
-   "2027-02-21",
-   "O sol daqui · Tomie Ohtake",
-   "Último dia no Instituto Tomie Ohtake, São Paulo",
-   "https://spdiario.com.br/noticias/entretenimento/retrospectiva-de-tomie-ohtake.html"
+   "2027-03-08",
+   "Gordon Parks: a América sou eu",
+   "Último dia no CCBB Rio",
+   "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
   ],
   [
-   "2027-03-07",
-   "Ricardo Brennand, colecionador de tudo",
-   "Último dia no Museu Palácio Joaquim Nabuco, Recife",
-   "https://www.cbnrecife.com/2026/12/09/alepe-inaugura-museu-no-palacio-joaquim-nabuco-apos-restauracao-de-predio-historico-no-centro-do-recife/"
-  ],
-  [
-   "2027-03-29",
-   "Turner Prize 2026",
-   "Último dia da mostra dos finalistas no MIMA, Middlesbrough",
-   "https://fadmagazine.com/2026/12/10/simeon-barclay-turner-prize-2026-winner/"
+   "2027-03-14",
+   "Guardar · Coleção Chrysostomo",
+   "Último dia na Casa Roberto Marinho, Rio",
+   "https://diariodorio.com/cultura/2026/11/26/ex-chefao-da-rede-globo-roberto-marinho-transformou-mansao-no-rio-em-ponto-de-encontro-de-artistas-como-portinari-e-pancetti.html"
   ]
  ]
 }
