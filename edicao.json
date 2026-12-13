@@ -1,194 +1,154 @@
 {
- "data": "2026-12-12",
- "numero": 13,
+ "data": "2026-12-13",
+ "numero": 14,
  "destaque": {
-  "kicker": "Mercado · Leilões",
-  "titulo": "Christie's fecha 2026 com US$ 8,5 bilhões, o maior total anual em seus 260 anos",
-  "texto": "A Christie's projeta encerrar 2026 com US$ 8,5 bilhões em vendas, alta de 38% sobre 2025 e o maior resultado anual da história da casa. Os leilões avançaram 40%, para US$ 6,5 bilhões, e as vendas privadas cresceram 32%, para o recorde de US$ 1,9 bilhão, quase um quarto do negócio; 23 obras foram negociadas reservadamente acima de US$ 15 milhões, contra 18 no ano anterior. A taxa de lotes vendidos subiu de 87% para 90%, com média de 3,9 lances por lote. Os destaques vieram da coleção de S.I. Newhouse, vendida em maio em Nova York por US$ 631 milhões: Number 7A, 1948, de Jackson Pollock, a US$ 181,2 milhões, e Danaïde, de Constantin Brancusi, a US$ 107,6 milhões, recordes de ambos os artistas. Em novembro, um Rothko da coleção de Agnes Gund chegou a US$ 98,4 milhões. Por departamento, arte dos séculos 20 e 21 somou US$ 4,1 bilhões, os Old Masters mais que dobraram, para US$ 314 milhões, e o segmento de luxo chegou a cerca de US$ 1,3 bilhão. As Américas responderam por US$ 3,7 bilhões em leilões, Europa, Oriente Médio e África por US$ 2 bilhões e Ásia-Pacífico por US$ 833 milhões. Para a CEO Bonnie Brennan, os colecionadores seguem criteriosos com o que compram.",
-  "leitura": "Depois de dois anos de retração, o número confirma a virada do mercado de primeira linha, puxada por coleções históricas, obras-troféu e pelo crescimento das vendas privadas, que oferecem discrição a quem compra e vende. Para galeristas e colecionadores brasileiros, o sinal é de liquidez de volta ao topo da pirâmide e de compradores mais seletivos: qualidade, procedência e estado de conservação pesam mais do que nunca na formação de preço.",
+  "kicker": "Museus · Programação 2027",
+  "titulo": "Brooklyn Museum traz em 2027 o friso de 90 metros de Hockney e abre quatro galerias de arte africana",
+  "texto": "O Brooklyn Museum anunciou sua programação de 2027, e o centro dela é A Year in Normandie, friso de cerca de 90 metros (298 pés) que David Hockney pintou no iPad em 2020 e 2021 e que fará sua estreia nos Estados Unidos em 9 de abril, na rotunda do quinto andar, até 15 de agosto. É a primeira exposição de Hockney no museu e inclui outras obras sobre papel da coleção de Jordan D. Schnitzer. No mesmo dia abre uma mostra de Georgia O'Keeffe que marca os cem anos de sua primeira individual em museu, realizada justamente no Brooklyn: são 14 obras exibidas com as molduras originais, verso anotado e a correspondência com a conservadora Caroline Keck. Em outubro, o terceiro andar ganha quatro novas galerias dedicadas às artes da África, com mais de 300 peças que cobrem dois mil anos em cerca de 600 metros quadrados, organizadas por rotas como o Nilo, o rio Congo e o Saara, entre elas cruzes processionais etíopes, um traje de mascarada iorubá e uma das mais antigas figuras ndop do reino Kuba. O calendário segue com Brooklyn Now, com 50 artistas do bairro, em 28 de maio; uma retrospectiva de cinco décadas da pintora feminista Juanita McNeely, em 22 de outubro; e, em 3 de dezembro, as 80 gravuras de Los Caprichos, de Goya, reunidas pela primeira vez em mais de 40 anos. A mostra Art of Manga, com mais de 600 desenhos originais, foi prorrogada até 21 de março.",
+  "leitura": "O anúncio mostra como grandes museus estão montando o calendário: uma obra de impacto e escala, capaz de atrair público amplo, ao lado de investimento de longo prazo na coleção permanente e na reorganização de acervos não ocidentais. Para quem pensa espaço expositivo, o friso de Hockney, concebido digitalmente e exibido numa rotunda, é um estudo de caso sobre como a arquitetura do museu passa a ditar a leitura da obra.",
   "fontes": [
    [
-    "ARTnews",
-    "https://www.artnews.com/art-news/market/christies-2026-year-end-sales-results-art-market-recovery-1234810296/"
-   ],
-   [
-    "Robb Report via Yahoo Finance",
-    "https://finance.yahoo.com/media-advertising/articles/christie-finish-record-8-5-160000274.html"
-   ],
-   [
-    "Artforum",
-    "https://www.artforum.com/news/christies-nets-a-record-8-billion-in-sales-in-2026-1234765671/"
+    "Time Out New York",
+    "https://timeout.com/newyork/news/the-brooklyn-museums-2027-lineup-includes-a-298-foot-hockney-and-4-new-african-art-galleries-121126"
    ]
   ],
   "imagem": {
-   "url": "https://s.yimg.com/lo/mysterio/api/172da6ccb3a53ad1712744280052fb92298f1d83c1cc9297b5cb58f701895fab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frobb_report_967%2Fe17e510555856ff51e35e0533c94d63a.jpg_up.jpg",
-   "credito": "Courtesy of Christie's (via Robb Report / ARTnews)",
-   "alt": "Leilão da Christie's"
+   "url": "https://media.timeout.com/images/106474839/image.jpg",
+   "credito": "Courtesy of the Artist's Estate | David Hockney, A Year in Normandie, 2020–21 (via Time Out New York)",
+   "alt": "Trecho do friso A Year in Normandie, de David Hockney"
   }
  },
  "leiloes": [
   {
-   "valor": "77,9",
+   "valor": "58",
    "un": "mi",
-   "titulo": "Turner e Rembrandt levam Old Masters da Sotheby's a £ 77,9 milhões em Londres",
-   "texto": "O leilão noturno de Old Masters da Sotheby's, em 9 de dezembro, somou £ 77,9 milhões com taxas, alta de 153% sobre os £ 30,7 milhões de 2025. Rome, from Mount Aventine, de J.M.W. Turner, saiu por £ 35 milhões com taxas, abaixo das expectativas de até £ 60 milhões, e um estudo de cabeça de Rembrandt de 1635 chegou a £ 18,9 milhões, mais que o dobro da estimativa de £ 6 milhões a 8 milhões. Dos 33 lotes, oito não foram vendidos.",
+   "titulo": "Semana de colecionadores de Abu Dhabi soma US$ 58 milhões em sete leilões",
+   "texto": "A segunda Abu Dhabi Collectors' Week, organizada pela Sotheby's, encerrou com mais de US$ 58 milhões em sete leilões e compradores de mais de 50 países, levando as vendas da casa no Oriente Médio a quase US$ 85 milhões no ano. Além do Picasso de US$ 4,6 milhões e do conjunto completo das serigrafias Ads, de Warhol, a US$ 2,7 milhões, Bindu, de S.H. Raza, fez US$ 665,6 mil, cerca de três vezes a estimativa, e uma tela sem título de 1991 de Mohamed Ahmed Ibrahim chegou a US$ 108,8 mil, recorde para um artista dos Emirados.",
    "fontes": [
     [
-     "The Art Newspaper",
-     "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
+     "The National",
+     "https://www.thenationalnews.com/arts-culture/2026/12/11/sothebys-abu-dhabi-sales-exceed-58-million-as-mohamed-ahmed-ibrahim-sets-auction-record/"
+    ],
+    [
+     "The Art Newspaper (conteúdo patrocinado)",
+     "https://www.theartnewspaper.com/2026/12/11/abu-dhabi-hosts-its-first-international-fine-art-auction-as-collectors-week-realises-58m"
     ]
    ],
    "imagem": {
-    "url": "https://cdn.sanity.io/images/cxgd3urn/production/d88c571aca36f2c4a69e0b3acf55a637cb77bdcc-3000x2000.jpg?rect=0,100,3000,1800&w=1200&h=720&q=85&fit=crop&auto=format",
-    "credito": "Courtesy of Sotheby's (via The Art Newspaper)",
-    "alt": "Rome, from Mount Aventine, de J.M.W. Turner"
+    "url": "https://www.thenationalnews.com/resizer/v2/DAUY4D6Y6VB47KVNUSDORB6JXQ.jpg?auth=41c53bfdfa93ee6cf584bd5f96f6f8cb010d8ed8126bf0de086798a96a375539&smart=true&width=1200&height=630",
+    "credito": "Chris Whiteoak / The National",
+    "alt": "Leilão da Sotheby's em Abu Dhabi"
    }
   },
   {
-   "valor": "44,4",
+   "valor": "3,55",
    "un": "mi",
-   "titulo": "Christie's tem recorde para Quentin Massys em noite de Old Masters",
-   "texto": "Na véspera, em 8 de dezembro, a Christie's de Londres somou quase £ 44,4 milhões com taxas, ante £ 12 milhões no ano passado, com apenas um de 32 lotes sem comprador. Retrato de um velho, de Quentin Massys, mestre flamengo do início do século 16, fez £ 11,32 milhões, recorde do artista, e Maçãs num cesto de vime, de Juan de Zurbarán, chegou a £ 5,96 milhões, acima da estimativa de £ 2,5 milhões a 3,5 milhões.",
+   "titulo": "Dorotheum fecha 2026 com o melhor ano de sua história",
+   "texto": "A casa vienense, com cerca de 100 mil obras oferecidas no ano, anunciou o maior resultado anual de sua trajetória, embora sem divulgar o total. O lote mais caro foi O Quarteto Hess, de Max Oppenheimer, de 1914, vendido por € 3,55 milhões; Subida dos esquiadores, de Alfons Walde, chegou a cerca de € 1,99 milhão, recorde do artista, e o busto em mármore Donna velata, de Antonio Corradini, a € 1,925 milhão, também recorde. Um fragmento de Maria Madalena de Artemisia Gentileschi fez € 837,5 mil.",
    "fontes": [
     [
-     "The Art Newspaper",
-     "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
-    ],
-    [
-     "Snob",
-     "https://snob.ru/news/kartina-masseisa-pozhiloi-muzhchina-ustanovila-rekord-stoimosti-na-auktsione/"
+     "Artdaily",
+     "https://artdaily.com/news/203995/Dorotheum-closes-2026-with-the-best-annual-result-in-its-history"
     ]
    ],
    "imagem": {
-    "url": "https://80260a38-cd53-43e6-9a46-b87501bf37bc.selstorage.ru/efa16ecf-fcec-4b22-9e44-0ac0ada31e9d.webp",
-    "credito": "Foto: Christie's (via Snob)",
-    "alt": "Retrato de um velho, de Quentin Massys"
+    "url": "https://artdaily.cc/imagenes/2026/12/11/doro-2.jpg",
+    "credito": "Imagem: reprodução / Dorotheum (via Artdaily)",
+    "alt": "Subida dos esquiadores, de Alfons Walde"
    }
   },
   {
-   "valor": "7,8",
+   "valor": "7,9",
    "un": "mi",
-   "titulo": "Pensador de Rodin guardado num apartamento em Genebra sai por US$ 7,8 milhões",
-   "texto": "Um bronze de O Pensador fundido em 1919 pela Alexis Rudier, dois anos após a morte de Rodin, com 71,6 centímetros, foi vendido pela casa Piguet, em Genebra, por CHF 6,7 milhões, cerca de US$ 7,8 milhões, a um colecionador da costa oeste dos Estados Unidos. A peça passou quase um século com descendentes das famílias de Paul Julius Reuter, fundador da Reuters, e James Gordon Bennett Jr., do New York Herald, e nunca tinha ido a leilão. É a venda mais cara da história da Piguet.",
+   "titulo": "Safiras da Caxemira lideram leilão de joias de US$ 7,9 milhões da Heritage",
+   "texto": "O leilão de joias de fim de ano da Heritage Auctions, em Dallas, em 7 de dezembro, somou US$ 7,9 milhões. Quatro anéis com safiras da Caxemira renderam juntos US$ 945 mil, com destaque para uma pedra de 8,15 quilates em lapidação esmeralda, vendida por US$ 450 mil; uma pulseira art déco de platina da Cartier fez US$ 175 mil.",
    "fontes": [
     [
-     "Swissinfo",
-     "https://swissinfo.ch/eng/history/a-previously-unseen-thinker-by-rodin-sold-for-7-2-million-euros-in-geneva/92517254"
-    ],
-    [
-     "Kuwait Times / AFP",
-     "https://kuwaittimes.com/article/55364/lifestyle/art-fashion/thinker-bronze-cast-sells-for-78m/"
-    ],
-    [
-     "O Povo",
-     "https://www.opovo.com.br/noticias/mundo/2026/12/09/pensador-inedito-e-leiloado-por-uss-78-milhoes.html"
+     "Artdaily",
+     "https://artdaily.com/news/203980/Four-Kashmir-Sapphire-rings-bring-combined--945-000-at--7-9-million-Heritage-Jewelry-Auction"
     ]
    ],
    "imagem": {
-    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/12/10/485286.jpg",
-    "credito": "Imagem: reprodução / Kuwait Times (AFP)",
-    "alt": "Bronze de O Pensador, de Rodin, vendido em Genebra"
+    "url": "https://artdaily.cc/imagenes/2026/12/11/fourkash-2.jpg",
+    "credito": "Imagem: reprodução / Heritage Auctions (via Artdaily)",
+    "alt": "Anel com safira da Caxemira, diamantes e platina"
    }
   }
  ],
  "brasil": [
   {
    "tag": "Minas Gerais",
-   "titulo": "Picasso no Sesc Palladium tem último dia neste domingo",
-   "texto": "Picasso, a construção de um gênio, com curadoria de Luca Baroni, reúne 120 obras, 80 delas originais de Picasso vindas de duas coleções particulares italianas, além de 15 trabalhos de Dora Maar e 16 de Françoise Gilot. A mostra gratuita fica no mezanino do Sesc Palladium, avenida Augusto de Lima, 420, até domingo, 13, das 9h às 20h, com ingressos pelo Sympla ou na bilheteria. A itinerância segue para o Rio, onde abre em 22 de dezembro no Sesc da avenida Presidente Vargas.",
+   "titulo": "Casa Fiat reúne a geometria brasileira em mais de 100 obras e peças de design",
+   "texto": "A construção da forma, com curadoria de Yuri Quevedo, traz da Pinacoteca de São Paulo e do Museu da Casa Brasileira pinturas, esculturas e mobiliário do fim dos anos 1940 a 1992, em seis núcleos, com Lygia Clark, Lygia Pape, Hélio Oiticica, Willys de Castro, Amilcar de Castro, Geraldo de Barros, Waldemar Cordeiro, Volpi e Rubem Valentim, entre outros. Encerra o ano de 20 anos da Casa Fiat de Cultura, na Praça da Liberdade, 10. Entrada gratuita até 31 de janeiro, de terça a sexta, das 10h às 21h, e nos fins de semana e feriados, das 10h às 18h.",
    "fontes": [
     [
-     "Diário do Comércio",
-     "https://diariodocomercio.com.br/variedades/obras-originais-picasso-sesc-palladium-graca/"
+     "Estado de Minas",
+     "https://www.em.com.br/cultura/2026/12/7547525-exposicao-a-construcao-da-forma-rompe-fronteiras-entre-arte-e-industria.html"
     ],
-    [
-     "Diário do Rio",
-     "https://diariodorio.com/agenda/2026/11/28/exposicao-gratuita-de-picasso-chega-ao-centro-do-rio-com-120-obras-originais.html"
-    ]
-   ],
-   "imagem": {
-    "url": "https://diariodocomercio.com.br/wp-content/uploads/2026/10/femme-assise.jpg",
-    "credito": "Foto: Reprodução litográfica / Coleção particular (via Diário do Comércio)",
-    "alt": "Femme assise, litografia de Picasso"
-   }
-  },
-  {
-   "tag": "Minas Gerais",
-   "titulo": "JUNTA encerra a edição de 10 anos neste fim de semana em Santa Tereza",
-   "texto": "A 15ª edição da feira de arte contemporânea, com 50 artistas e curadoria do Comum e de Thiago Alvim, com a artista convidada Shima, tem seu segundo e último fim de semana no sábado e no domingo, 12 e 13, na Galeria Mama Cadela, rua Pouso Alegre, 2.048, das 10h às 20h. Obras e gravuras em várias faixas de preço, entrada gratuita e festa de encerramento no domingo.",
-   "fontes": [
     [
      "O Tempo",
-     "https://www.otempo.com.br/entretenimento/2026/12/1/feira-junta-de-arte-contemporanea-celebra-10-anos-com-edicao-em-dois-fins-de-semana-em-bh"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/minas-gerais/belo-mc-livinho-e-passeios-gratis-veja-o-que-fazer-no-fim-de-semana-em-bh"
+     "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
     ]
    ],
    "imagem": {
-    "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/1/entretenimento-arte_contemporanea-feira-junta-1796134173.jpg",
-    "credito": "Foto: Cadu Passos/Divulgação (via O Tempo)",
-    "alt": "Feira JUNTA na Galeria Mama Cadela"
+    "url": "https://midias.em.com.br/_midias/jpg/2026/12/01/1000x1000/1_wmc4forma1-68344743.jpg?20261201223108?20261201223108",
+    "credito": "Foto: Leo Lara/divulgação (via Estado de Minas)",
+    "alt": "Vista da exposição A construção da forma, na Casa Fiat de Cultura"
    }
   },
   {
    "tag": "Rio de Janeiro",
-   "titulo": "Casa Roberto Marinho mostra 300 obras da coleção Chrysostomo",
-   "texto": "Guardar, com curadoria de Paulo Venancio Filho, apresenta cerca de 300 peças da coleção de Marcia e Luiz Chrysostomo, com foco em abstração e construtivismo, na antiga residência de Roberto Marinho, no Cosme Velho. Até 14 de março, de terça a domingo, das 12h às 18h; ingresso a R$ 10, grátis às quartas.",
+   "titulo": "Forte de Copacabana recebe sua primeira mostra de arte contemporânea",
+   "texto": "Vestígios da paisagem, com curadoria de Isabel Sanson Portella, reúne 21 artistas, entre eles Raul Mourão, Walter Carvalho, Gabriela Machado e Jeane Terra, no Salão Exército Brasileiro do Museu Histórico do Exército e Forte de Copacabana, no Posto 6. Abertura em 16 de dezembro, às 19h; visitação de 17 de dezembro a 31 de janeiro, de terça a domingo, das 10h às 19h, com o ingresso do Forte, a R$ 10.",
    "fontes": [
     [
      "Diário do Rio",
-     "https://diariodorio.com/cultura/2026/11/26/ex-chefao-da-rede-globo-roberto-marinho-transformou-mansao-no-rio-em-ponto-de-encontro-de-artistas-como-portinari-e-pancetti.html"
+     "https://diariodorio.com/agenda/2026/12/11/forte-de-copacabana-recebe-primeira-exposicao-de-arte-contemporanea-com-obras-de-21-artistas.html"
     ]
    ],
    "imagem": {
-    "url": "https://diariodorio.com/_midias/jpg/2026/11/26/1200x675/1_jmpixzof2oknvtf4b8sfcrzsggyntvjcg6i_bzeg_fzsa056o3wggxb5x4x4e96ms50oog__5vx7lcaig1vn13chiejbsxafkij6fk1lxfdtqqvvidbp8kzlbcvsbzx97ypiwb7nq15d_1ak42xxgdnvimcehpgcytxh5kynr123_66l5qgbkp2po3yczkvw-615369.jpg?20261126130553",
-    "credito": "Imagem: reprodução / Diário do Rio",
-    "alt": "Casa Roberto Marinho, no Cosme Velho"
+    "url": "https://diariodorio.com/_midias/jpg/2026/12/11/1200x675/1_dani_justus-624297.jpg",
+    "credito": "Foto: Divulgação (via Diário do Rio)",
+    "alt": "Obra Rio de Janeiro, de Dani Justus"
    }
   },
   {
-   "tag": "Minas Gerais",
-   "titulo": "Museu Minas Gerais Vale reabre na Praça da Liberdade após dois anos de restauro",
-   "texto": "O antigo Memorial Minas Gerais Vale voltou ao público em 9 de dezembro com novo nome e o prédio de 1897, tombado pelo Iepha-MG, restaurado. A mostra de longa duração ocupa 18 espaços com mais de 50 artistas, escritores, fotógrafos e coletivos, de Amílcar de Castro e Walter Firmo a Djonga e Grupo Corpo; no terceiro andar, Brasil: Terra Indígena reúne mais de 2 mil peças e fotografias de 45 artistas indígenas. Entrada gratuita, de terça a sábado, das 10h às 17h30, e às quintas até 20h30.",
+   "tag": "Rio de Janeiro",
+   "titulo": "Lisette Lagnado leva 40 obras sobre casos que marcaram o Brasil ao Museu da Justiça",
+   "texto": "Um desastre, três (ou quatro) versões ocupa o terceiro andar do antigo Palácio da Justiça, que completou cem anos em novembro, com cerca de 40 obras de 15 artistas, como Regina Silveira, Cildo Meireles, Claudia Andujar, Denilson Baniwa, Márcia Falcão, Yhuri Cruz e Cinthia Marcelle. Entrada gratuita até 5 de março, de segunda a sexta, das 11h às 17h, na rua Dom Manuel, 29, no Centro.",
    "fontes": [
     [
-     "O Tempo",
-     "https://www.otempo.com.br/entretenimento/2026/12/8/museu-minas-gerais-vale-e-reinaugurado-apos-dois-anos-com-predio-restaurado-e-novas-exposicoes"
-    ],
-    [
-     "SouBH",
-     "https://soubh.uai.com.br/noticias/cultura/museu-minas-gerais-vale-reabre-em-bh-com-predio-restaurado/"
+     "Diário do Rio",
+     "https://diariodorio.com/cultura/patrimonio/2026/12/07/antigo-palacio-da-justica-do-rio-reune-40-obras-sobre-casos-que-marcaram-o-brasil.html"
     ]
    ],
    "imagem": {
-    "url": "https://soubh.uai.com.br/wp-content/uploads/2026/12/museu.jpeg",
-    "credito": "Créditos da imagem: Divulgação (via SouBH)",
-    "alt": "Museu Minas Gerais Vale, na Praça da Liberdade"
+    "url": "https://diariodorio.com/_midias/jpg/2026/12/07/museu_da_justica_1_1024x671-621674.jpg",
+    "credito": "Acervo institucional/AMAERJ (via Diário do Rio)",
+    "alt": "Antigo Palácio da Justiça do Rio de Janeiro"
    }
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Escultura",
-  "titulo": "Auguste Rodin, O Pensador",
-  "ano": "1880 · ampliado em 1904",
-  "texto": "Na semana em que um Pensador esquecido num apartamento de Genebra chegou a US$ 7,8 milhões, vale voltar à figura original. Rodin a concebeu em 1880, com cerca de 70 centímetros, para coroar A Porta do Inferno, inspirada na Divina Comédia: de início chamada O Poeta, representava Dante contemplando os círculos do inferno. Exposta como obra independente a partir de 1888, foi ampliada em 1904 para 1,89 metro e fundida em bronze pela Alexis Rudier; um exemplar foi instalado diante do Panthéon em 1906, e outro está sobre o túmulo do escultor e de sua mulher, em Meudon. O exemplar do Musée Rodin, em Paris, entrou para a coleção em 1922 e hoje domina o jardim do Hôtel Biron, onde a tensão do corpo dobrado sobre si mesmo transforma o ato de pensar em esforço físico.",
+  "k": "Referência do dia · Pintura",
+  "titulo": "David Hockney, A Bigger Splash",
+  "ano": "1967",
+  "texto": "No dia em que o Brooklyn anuncia o friso digital de Hockney, vale rever a piscina mais famosa da pintura britânica. Em A Bigger Splash, quase do tamanho de uma pessoa, com cerca de 2,5 metros de lado, Hockney pinta uma piscina de Los Angeles sob sol forte: uma casa modernista rosada, uma cadeira vazia, duas palmeiras e nenhum mergulhador, só a marca de sua entrada na água. As áreas planas foram construídas com rolo em duas ou três camadas de acrílica sobre lona de algodão presa à parede; o borrifo, copiado de uma fotografia encontrada num livro sobre construção de piscinas, levou cerca de duas semanas, pintado com pincéis pequenos. A faixa de lona crua deixada nas bordas lembra que tudo ali é imagem construída. A obra está na coleção da Tate, em Londres.",
   "fontes": [
    [
-    "Musée Rodin",
-    "https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker"
+    "Tate",
+    "https://www.tate.org.uk/art/artworks/hockney-a-bigger-splash-t03254/understanding-david-hockneys-bigger-splash"
    ]
   ],
   "imagem": {
-   "url": "https://www.musee-rodin.fr/sites/default/files/styles/diaporama_mav_0_5/public/2021-04/2020_06_23_jardin_jm009.jpg?itok=GF7YFaxH",
-   "credito": "© Photographic Agency of musée Rodin - Jérome Manoukian",
-   "alt": "O Pensador, de Rodin, no jardim do Musée Rodin"
+   "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_2zGhHxk.jpg",
+   "credito": "© Estate of David Hockney / Tate",
+   "alt": "A Bigger Splash, de David Hockney"
   }
  },
  "fotografia": {
-  "titulo": "Gordon Parks ganha no CCBB Rio sua maior retrospectiva na América Latina",
-  "texto": "Gordon Parks: a América sou eu, parceria do Instituto Moreira Salles com a Gordon Parks Foundation, reúne cerca de 200 fotografias, além de filmes, revistas e depoimentos, do fotógrafo americano que documentou a segregação racial e os direitos civis. Estão lá American Gothic, da série com Ella Watson, os retratos de Malcolm X, Martin Luther King Jr. e Muhammad Ali e a reportagem de 1961 para a Life sobre a família Silva, no Rio, que levou o menino Flávio a tratamento nos Estados Unidos e rendeu o filme Flavio, de 1964. A curadoria é de Janaína Damasceno e Iliriana Fontoura Rodrigues. Entrada gratuita até 8 de março, de quarta a segunda, das 9h às 20h, na rua Primeiro de Março, 66. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
+  "titulo": "Foco OFF ocupa o Memorial do Paço, em Paraty, com três mostras de fotografia",
+  "texto": "A terceira edição do Foco OFF, com o tema Diálogos, abriu no sábado, 12, no Memorial do Paço, em Paraty, com três exposições gratuitas. Entre Olhares reúne 35 artistas escolhidos pelos curadores convidados Bruno Leão, Flor Azul, Gustavo Massola, Marina Klink e Ratão Diniz; Entrelinhas, com curadoria de Mirian Machado, mostra imagens de artistas e moradores da Mangueira, da Ilha das Cobras e da Ponta Negra; e Ato Falho, Diálogos do Inconsciente tem curadoria de Eric Schmitt e StahPunk. A visitação vai de 18 de dezembro a 16 de janeiro, às sextas e sábados, das 17h às 21h, um programa para quem passa as festas na costa verde. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
   "prazos": [
    [
     "LensCulture Art Photography Awards",
@@ -217,38 +177,32 @@
   ],
   "fontes": [
    [
-    "Sopa Cultural",
-    "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
+    "Paraty.com.br",
+    "https://paraty.com.br/foco-off-2026-reune-tres-exposicoes-de-fotografia-e-artes-visuais-em-paraty/"
    ],
    [
-    "Agência Brasil via Acessa",
-    "https://www.acessa.com/noticias/2026/12/345851-a-america-sou-eu-mostra-de-gordon-parks-destaca-luta-antirracista.html"
+    "Foco OFF",
+    "https://focooff.com/"
    ]
   ],
   "imagem": {
-   "url": "https://sopacultural.com/wp-content/uploads/2026/11/18.039_GordonParks_1500px4.jpg",
-   "credito": "Imagem: reprodução / Sopa Cultural",
-   "alt": "Fotografia de Gordon Parks na mostra do CCBB Rio"
+   "url": "https://paraty.com.br/wp-content/uploads/2026/12/FocoOff-Dialogos.webp",
+   "credito": "Imagem: reprodução / Paraty.com.br",
+   "alt": "Cartaz do Foco OFF 2026, Diálogos"
   }
  },
  "agenda": [
   [
-   "2026-12-13",
-   "JUNTA · Feira de Arte Contemporânea",
-   "Último dia, Galeria Mama Cadela, BH, das 10h às 20h",
-   "https://www.otempo.com.br/entretenimento/2026/12/1/feira-junta-de-arte-contemporanea-celebra-10-anos-com-edicao-em-dois-fins-de-semana-em-bh"
+   "2026-12-16",
+   "Vestígios da paisagem",
+   "Abertura no Forte de Copacabana, Rio, às 19h",
+   "https://diariodorio.com/agenda/2026/12/11/forte-de-copacabana-recebe-primeira-exposicao-de-arte-contemporanea-com-obras-de-21-artistas.html"
   ],
   [
-   "2026-12-13",
-   "Picasso, a construção de um gênio",
-   "Último dia no Sesc Palladium, BH",
-   "https://diariodocomercio.com.br/variedades/obras-originais-picasso-sesc-palladium-graca/"
-  ],
-  [
-   "2026-12-13",
-   "CASACOR Pernambuco 2026",
-   "Último dia, Galpões Casario, Recife",
-   "https://www.folhape.com.br/cultura/casacor-pernambuco-2026-ultimos-dias/527467/"
+   "2026-12-18",
+   "Foco OFF 2026 · Diálogos",
+   "Início da visitação no Memorial do Paço, Paraty",
+   "https://paraty.com.br/foco-off-2026-reune-tres-exposicoes-de-fotografia-e-artes-visuais-em-paraty/"
   ],
   [
    "2026-12-19",
@@ -275,10 +229,16 @@
    "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
   ],
   [
-   "2027-02-12",
-   "Carandiru: Uma Exposição",
-   "Último dia na Galeria Mario Cohen, São Paulo",
-   "https://rollingstone.com.br/entretenimento/galeria-mario-cohen-abre-exposicao-gratuita-sobre-os-bastidores-de-carandiru-de-hector-babenco-em-sao-paulo/"
+   "2027-01-31",
+   "A construção da forma",
+   "Último dia na Casa Fiat de Cultura, BH",
+   "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
+  ],
+  [
+   "2027-03-05",
+   "Um desastre, três (ou quatro) versões",
+   "Último dia no Museu da Justiça, Rio",
+   "https://diariodorio.com/cultura/patrimonio/2026/12/07/antigo-palacio-da-justica-do-rio-reune-40-obras-sobre-casos-que-marcaram-o-brasil.html"
   ],
   [
    "2027-03-08",
@@ -291,6 +251,12 @@
    "Guardar · Coleção Chrysostomo",
    "Último dia na Casa Roberto Marinho, Rio",
    "https://diariodorio.com/cultura/2026/11/26/ex-chefao-da-rede-globo-roberto-marinho-transformou-mansao-no-rio-em-ponto-de-encontro-de-artistas-como-portinari-e-pancetti.html"
+  ],
+  [
+   "2027-04-09",
+   "David Hockney · A Year in Normandie",
+   "Estreia nos EUA no Brooklyn Museum, Nova York",
+   "https://timeout.com/newyork/news/the-brooklyn-museums-2027-lineup-includes-a-298-foot-hockney-and-4-new-african-art-galleries-121126"
   ]
  ]
 }
