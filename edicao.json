@@ -1,99 +1,139 @@
 {
- "data": "2026-12-13",
- "numero": 14,
+ "data": "2026-12-14",
+ "numero": 15,
  "destaque": {
-  "kicker": "Museus · Programação 2027",
-  "titulo": "Brooklyn Museum traz em 2027 o friso de 90 metros de Hockney e abre quatro galerias de arte africana",
-  "texto": "O Brooklyn Museum anunciou sua programação de 2027, e o centro dela é A Year in Normandie, friso de cerca de 90 metros (298 pés) que David Hockney pintou no iPad em 2020 e 2021 e que fará sua estreia nos Estados Unidos em 9 de abril, na rotunda do quinto andar, até 15 de agosto. É a primeira exposição de Hockney no museu e inclui outras obras sobre papel da coleção de Jordan D. Schnitzer. No mesmo dia abre uma mostra de Georgia O'Keeffe que marca os cem anos de sua primeira individual em museu, realizada justamente no Brooklyn: são 14 obras exibidas com as molduras originais, verso anotado e a correspondência com a conservadora Caroline Keck. Em outubro, o terceiro andar ganha quatro novas galerias dedicadas às artes da África, com mais de 300 peças que cobrem dois mil anos em cerca de 600 metros quadrados, organizadas por rotas como o Nilo, o rio Congo e o Saara, entre elas cruzes processionais etíopes, um traje de mascarada iorubá e uma das mais antigas figuras ndop do reino Kuba. O calendário segue com Brooklyn Now, com 50 artistas do bairro, em 28 de maio; uma retrospectiva de cinco décadas da pintora feminista Juanita McNeely, em 22 de outubro; e, em 3 de dezembro, as 80 gravuras de Los Caprichos, de Goya, reunidas pela primeira vez em mais de 40 anos. A mostra Art of Manga, com mais de 600 desenhos originais, foi prorrogada até 21 de março.",
-  "leitura": "O anúncio mostra como grandes museus estão montando o calendário: uma obra de impacto e escala, capaz de atrair público amplo, ao lado de investimento de longo prazo na coleção permanente e na reorganização de acervos não ocidentais. Para quem pensa espaço expositivo, o friso de Hockney, concebido digitalmente e exibido numa rotunda, é um estudo de caso sobre como a arquitetura do museu passa a ditar a leitura da obra.",
+  "kicker": "Mercado · Balanço 2026",
+  "titulo": "Christie's projeta US$ 8,5 bilhões em vendas e fecha o melhor ano de seus 260 anos",
+  "texto": "A Christie's divulgou na quinta-feira, 11, a projeção de US$ 8,5 bilhões em vendas globais em 2026, alta de 38% sobre o ano anterior e o maior resultado anual da casa, acima dos US$ 8,4 bilhões de 2022, ainda que, corrigido pela inflação, aquele ano continue à frente. Os leilões somaram US$ 6,5 bilhões, com 90% dos lotes vendidos, a melhor taxa desde a pandemia, e uma média de 3,9 lances por lote. As vendas privadas bateram recorde, com US$ 1,9 bilhão e 23 obras acima de US$ 15 milhões. O lote mais caro do ano foi Number 7A, de Jackson Pollock, de 1948, arrematado em maio em Nova York por US$ 181,2 milhões, recorde do artista, vindo da coleção de S.I. Newhouse, cujas 16 pinturas renderam US$ 631 milhões. Seguiram-se Danaïde, de Brancusi, a US$ 107,6 milhões, e 15 (Two Greens and Red Stripe), de Rothko, a US$ 98,4 milhões, recorde do pintor, da coleção de Agnes Gund. Os Antigos Mestres mais que dobraram, com alta de 107%, para US$ 314 milhões. Por região, as Américas fizeram US$ 3,69 bilhões, Europa, Oriente Médio e África US$ 2 bilhões e Ásia-Pacífico US$ 833 milhões, com compras da China continental em alta de 56%. Cerca de 36% dos compradores eram novos na casa. A Sotheby's deve divulgar seu balanço nesta semana.",
+  "leitura": "Depois de dois anos de retração, o mercado de topo voltou a se apoiar em grandes coleções de herança e em obras de procedência impecável, enquanto as vendas privadas ganham peso. Para galeristas e colecionadores, o recado é que a demanda existe, mas é seletiva: qualidade, raridade e história da peça seguem pesando mais do que a tendência do momento.",
   "fontes": [
    [
-    "Time Out New York",
-    "https://timeout.com/newyork/news/the-brooklyn-museums-2027-lineup-includes-a-298-foot-hockney-and-4-new-african-art-galleries-121126"
+    "Ocula",
+    "https://ocula.com/magazine/art-news/christies-global-sales-results-2026-record/"
+   ],
+   [
+    "The Art Newspaper",
+    "https://theartnewspaper.com/2026/12/11/christies-projects-85bn-in-global-sales-for-2026-its-highest-result-ever"
    ]
   ],
   "imagem": {
-   "url": "https://media.timeout.com/images/106474839/image.jpg",
-   "credito": "Courtesy of the Artist's Estate | David Hockney, A Year in Normandie, 2020–21 (via Time Out New York)",
-   "alt": "Trecho do friso A Year in Normandie, de David Hockney"
+   "url": "https://files.ocula.com/ri/b5/b58aea6b-6570-405a-9654-d8f571672567/1200/800/christies-reports-record-8.jpg",
+   "credito": "Courtesy Christie's (via Ocula)",
+   "alt": "Number 7A, de Jackson Pollock, vendida por US$ 181,2 milhões na Christie's"
   }
  },
  "leiloes": [
   {
-   "valor": "58",
+   "valor": "101,5",
    "un": "mi",
-   "titulo": "Semana de colecionadores de Abu Dhabi soma US$ 58 milhões em sete leilões",
-   "texto": "A segunda Abu Dhabi Collectors' Week, organizada pela Sotheby's, encerrou com mais de US$ 58 milhões em sete leilões e compradores de mais de 50 países, levando as vendas da casa no Oriente Médio a quase US$ 85 milhões no ano. Além do Picasso de US$ 4,6 milhões e do conjunto completo das serigrafias Ads, de Warhol, a US$ 2,7 milhões, Bindu, de S.H. Raza, fez US$ 665,6 mil, cerca de três vezes a estimativa, e uma tela sem título de 1991 de Mohamed Ahmed Ibrahim chegou a US$ 108,8 mil, recorde para um artista dos Emirados.",
+   "titulo": "Turner de £ 35 milhões leva a Sotheby's ao maior total de Antigos Mestres",
+   "texto": "O leilão noturno de Antigos Mestres e pintura do século 19 da Sotheby's em Londres, em 9 de dezembro, somou £ 77,9 milhões, cerca de US$ 101,5 milhões, o maior resultado da casa na categoria, com 25 dos 33 lotes vendidos. Rome, from Mount Aventine, de Turner, de 1836, fez £ 35 milhões; um estudo de cabeça de Rembrandt chegou a £ 18,9 milhões, mais que o dobro da estimativa máxima, e uma paisagem de Altdorfer, a £ 5,2 milhões.",
    "fontes": [
     [
-     "The National",
-     "https://www.thenationalnews.com/arts-culture/2026/12/11/sothebys-abu-dhabi-sales-exceed-58-million-as-mohamed-ahmed-ibrahim-sets-auction-record/"
+     "FindArtInfo",
+     "https://findartinfo.com/news/sothebys-old-master-19th-century-paintings-evening-auction-december-2026-results"
     ],
     [
-     "The Art Newspaper (conteúdo patrocinado)",
-     "https://www.theartnewspaper.com/2026/12/11/abu-dhabi-hosts-its-first-international-fine-art-auction-as-collectors-week-realises-58m"
+     "Eigen Radar",
+     "https://eigenradar.com/en/arts/briefs/2026-12-10/sothebys-old-masters-record-total"
     ]
    ],
    "imagem": {
-    "url": "https://www.thenationalnews.com/resizer/v2/DAUY4D6Y6VB47KVNUSDORB6JXQ.jpg?auth=41c53bfdfa93ee6cf584bd5f96f6f8cb010d8ed8126bf0de086798a96a375539&smart=true&width=1200&height=630",
-    "credito": "Chris Whiteoak / The National",
-    "alt": "Leilão da Sotheby's em Abu Dhabi"
+    "url": "https://cdn.findartinfo.net/uploads/artImage/202611/179508335404361761.jpg",
+    "credito": "Photo: Sotheby's (via FindArtInfo)",
+    "alt": "Rome, from Mount Aventine, de J.M.W. Turner"
    }
   },
   {
-   "valor": "3,55",
+   "valor": "44,4",
    "un": "mi",
-   "titulo": "Dorotheum fecha 2026 com o melhor ano de sua história",
-   "texto": "A casa vienense, com cerca de 100 mil obras oferecidas no ano, anunciou o maior resultado anual de sua trajetória, embora sem divulgar o total. O lote mais caro foi O Quarteto Hess, de Max Oppenheimer, de 1914, vendido por € 3,55 milhões; Subida dos esquiadores, de Alfons Walde, chegou a cerca de € 1,99 milhão, recorde do artista, e o busto em mármore Donna velata, de Antonio Corradini, a € 1,925 milhão, também recorde. Um fragmento de Maria Madalena de Artemisia Gentileschi fez € 837,5 mil.",
+   "titulo": "Metsys bate recorde e lidera noite de Antigos Mestres da Christie's em Londres",
+   "texto": "Na véspera, em 8 de dezembro, a Christie's somou £ 44,4 milhões em seu leilão noturno de Antigos Mestres, com cinco recordes de artista. O destaque foi An Old Man, de Quentin Metsys, vendido por £ 11,32 milhões, cerca de US$ 14,7 milhões, acima da estimativa de £ 6 a 8 milhões, superando o recorde anterior do pintor, de 2024. Sozinha, a obra respondeu por um quarto do total da noite.",
    "fontes": [
     [
-     "Artdaily",
-     "https://artdaily.com/news/203995/Dorotheum-closes-2026-with-the-best-annual-result-in-its-history"
+     "Art in Context",
+     "https://artincontext.org/quentin-metsys-an-old-man-auction-record-2026/"
+    ],
+    [
+     "The Art Newspaper",
+     "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
     ]
    ],
    "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/11/doro-2.jpg",
-    "credito": "Imagem: reprodução / Dorotheum (via Artdaily)",
-    "alt": "Subida dos esquiadores, de Alfons Walde"
+    "url": "https://artincontext.org/wp-content/uploads/2026/12/quentin-metsys-an-old-man-auction-record-2026-social.jpg",
+    "credito": "Imagem: reprodução / Art in Context",
+    "alt": "An Old Man, de Quentin Metsys"
    }
   },
   {
-   "valor": "7,9",
+   "valor": "173",
    "un": "mi",
-   "titulo": "Safiras da Caxemira lideram leilão de joias de US$ 7,9 milhões da Heritage",
-   "texto": "O leilão de joias de fim de ano da Heritage Auctions, em Dallas, em 7 de dezembro, somou US$ 7,9 milhões. Quatro anéis com safiras da Caxemira renderam juntos US$ 945 mil, com destaque para uma pedra de 8,15 quilates em lapidação esmeralda, vendida por US$ 450 mil; uma pulseira art déco de platina da Cartier fez US$ 175 mil.",
+   "titulo": "Semana de relógios em Nova York soma US$ 173 milhões e Phillips bate recorde",
+   "texto": "Os leilões de relógios de Christie's, Phillips e Sotheby's em Nova York, de 4 a 7 de dezembro, totalizaram US$ 173 milhões. A Phillips, com Bacs & Russo, fez US$ 110,1 milhões, recorde para um leilão de relógios nos Estados Unidos, liderado por um F.P. Journe Tourbillon Souverain de US$ 8,83 milhões. A Christie's somou US$ 29,4 milhões, e a Sotheby's, US$ 33,5 milhões, com US$ 12,8 milhões vindos de uma única coleção de Patek Philippe.",
    "fontes": [
     [
-     "Artdaily",
-     "https://artdaily.com/news/203980/Four-Kashmir-Sapphire-rings-bring-combined--945-000-at--7-9-million-Heritage-Jewelry-Auction"
+     "WatchPro",
+     "https://usa.watchpro.com/sothebys-takes-nyc-watch-auction-total-to-173m/"
     ]
    ],
    "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/11/fourkash-2.jpg",
-    "credito": "Imagem: reprodução / Heritage Auctions (via Artdaily)",
-    "alt": "Anel com safira da Caxemira, diamantes e platina"
+    "url": "https://usa.watchpro.com/cloud/2026/12/08/Ref-5260-5208-and-5374.jpg",
+    "credito": "Imagem: reprodução / Sotheby's (via WatchPro)",
+    "alt": "Relógios Patek Philippe leiloados pela Sotheby's em Nova York"
    }
   }
  ],
  "brasil": [
   {
    "tag": "Minas Gerais",
-   "titulo": "Casa Fiat reúne a geometria brasileira em mais de 100 obras e peças de design",
-   "texto": "A construção da forma, com curadoria de Yuri Quevedo, traz da Pinacoteca de São Paulo e do Museu da Casa Brasileira pinturas, esculturas e mobiliário do fim dos anos 1940 a 1992, em seis núcleos, com Lygia Clark, Lygia Pape, Hélio Oiticica, Willys de Castro, Amilcar de Castro, Geraldo de Barros, Waldemar Cordeiro, Volpi e Rubem Valentim, entre outros. Encerra o ano de 20 anos da Casa Fiat de Cultura, na Praça da Liberdade, 10. Entrada gratuita até 31 de janeiro, de terça a sexta, das 10h às 21h, e nos fins de semana e feriados, das 10h às 18h.",
+   "titulo": "Museu Minas Gerais Vale reabre na Praça da Liberdade com prédio restaurado",
+   "texto": "O antigo Memorial Minas Gerais Vale voltou ao público em 9 de dezembro com novo nome e o edifício de 1897, tombado pelo Iepha, restaurado entre 2024 e 2026. A mostra de longa duração ocupa 18 espaços sobre a história e a cultura mineira, com obras de mais de 50 artistas, como Amilcar de Castro, Walter Firmo, Djonga e Grupo Corpo. Entre as temporárias estão Brasil: Terra Indígena, com mais de 2 mil peças e fotografias de 45 artistas indígenas, e O que se abre por dentro, com selecionados do 8º Edital Novos Artistas. Entrada gratuita na Praça da Liberdade, 640; de terça a sábado, exceto quinta, das 10h às 17h30, e às quintas até 20h30.",
    "fontes": [
     [
-     "Estado de Minas",
-     "https://www.em.com.br/cultura/2026/12/7547525-exposicao-a-construcao-da-forma-rompe-fronteiras-entre-arte-e-industria.html"
+     "Culturadoria",
+     "https://culturadoria.com.br/museu-minas-gerais-vale-reabre/"
     ],
     [
-     "O Tempo",
-     "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
+     "Agenda BH",
+     "https://agendabh.com.br/exposicao/museu-minas-gerais-vale-reinaugura-com-novas-exposicoes-09-12/"
     ]
    ],
    "imagem": {
-    "url": "https://midias.em.com.br/_midias/jpg/2026/12/01/1000x1000/1_wmc4forma1-68344743.jpg?20261201223108?20261201223108",
-    "credito": "Foto: Leo Lara/divulgação (via Estado de Minas)",
-    "alt": "Vista da exposição A construção da forma, na Casa Fiat de Cultura"
+    "url": "https://culturadoria.com.br/wp-content/uploads/2026/12/Fachada.-Foto-Marcelo-Coelho.jpg",
+    "credito": "Foto: Marcelo Coelho (via Culturadoria)",
+    "alt": "Fachada restaurada do Museu Minas Gerais Vale, na Praça da Liberdade"
+   }
+  },
+  {
+   "tag": "São Paulo",
+   "titulo": "Museu da Língua Portuguesa reúne Bispo do Rosário e Vik Muniz em mostra sobre a palavra",
+   "texto": "Tomar a Palavra/Reescrever o Mapa, com curadoria de Keyna Eleison, abriu em 11 de dezembro com cerca de 50 obras entre pinturas, instalações e textos literários, entre elas o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, da série Dinheiro Vivo, de Vik Muniz. Fica até junho de 2027, de terça a domingo, das 9h às 16h30; ingresso a R$ 25, com entrada gratuita às terças e domingos.",
+   "fontes": [
+    [
+     "Catraca Livre",
+     "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://catracalivre.com.br/i/zNWgGYfT1VUIvqRAsEwELuVvIki-9WWRPfICdJqc6Uc/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi9hbmEtc2lsdmEtc2lsLTEyNS1vcmlnaW5hbC0xLXNjYWxlZC1lMTc5NjE0OTIzMjkyNS5qcGc",
+    "credito": "Imagem: reprodução / Catraca Livre",
+    "alt": "Exposição Tomar a Palavra/Reescrever o Mapa, no Museu da Língua Portuguesa"
+   }
+  },
+  {
+   "tag": "São Paulo",
+   "titulo": "Krajcberg e Janaina Mello Landini abrem mostra sobre a terra em Porto Feliz",
+   "texto": "A Galapagos Capital Art House inaugurou no sábado, 12, sua terceira exposição, TERRA, a matéria da vida, com curadoria de Fernanda Ingletto Vidigal, no Town Center da Boa Vista Village, em Porto Feliz, no interior paulista. A mostra parte da land art e das ideias de Gaston Bachelard sobre a matéria e reúne Frans Krajcberg, Janaina Mello Landini, Denise Milan, Fabiano Al Makul, Ogro e Rodolpho Rivolta.",
+   "fontes": [
+    [
+     "Canal Tadeu Ramos",
+     "https://www.canaltadeuramos.com.br/2026/12/galapagos-capital-art-house-terra-a-materia-da-vida-boa-vista-village.html"
+    ]
+   ],
+   "imagem": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhni_gmGkpRxsM2vPyf4wk1YRM59UG_Xt26VOjQ9nj1Il7rY7SyEA7bQhjpyI8KEgNxQveRGIaTyBWaqn3O1O7xkVzLm14wVXNkf0o86nQYxcaF5lrxMTnzDU8VIYrnkAL-6pn0F_gPgsdRWhr6YZb8-SVacNl6xbCtW4E5fYhkrLfyJcP_YrJgFzPJyBnl/w1200-h630-p-k-no-nu/unnamed%20%289%29.png",
+    "credito": "Divulgação: Galapagos Capital",
+    "alt": "Exposição TERRA, a matéria da vida, na Galapagos Capital Art House"
    }
   },
   {
@@ -111,44 +151,32 @@
     "credito": "Foto: Divulgação (via Diário do Rio)",
     "alt": "Obra Rio de Janeiro, de Dani Justus"
    }
-  },
-  {
-   "tag": "Rio de Janeiro",
-   "titulo": "Lisette Lagnado leva 40 obras sobre casos que marcaram o Brasil ao Museu da Justiça",
-   "texto": "Um desastre, três (ou quatro) versões ocupa o terceiro andar do antigo Palácio da Justiça, que completou cem anos em novembro, com cerca de 40 obras de 15 artistas, como Regina Silveira, Cildo Meireles, Claudia Andujar, Denilson Baniwa, Márcia Falcão, Yhuri Cruz e Cinthia Marcelle. Entrada gratuita até 5 de março, de segunda a sexta, das 11h às 17h, na rua Dom Manuel, 29, no Centro.",
-   "fontes": [
-    [
-     "Diário do Rio",
-     "https://diariodorio.com/cultura/patrimonio/2026/12/07/antigo-palacio-da-justica-do-rio-reune-40-obras-sobre-casos-que-marcaram-o-brasil.html"
-    ]
-   ],
-   "imagem": {
-    "url": "https://diariodorio.com/_midias/jpg/2026/12/07/museu_da_justica_1_1024x671-621674.jpg",
-    "credito": "Acervo institucional/AMAERJ (via Diário do Rio)",
-    "alt": "Antigo Palácio da Justiça do Rio de Janeiro"
-   }
   }
  ],
  "referencia": {
   "k": "Referência do dia · Pintura",
-  "titulo": "David Hockney, A Bigger Splash",
-  "ano": "1967",
-  "texto": "No dia em que o Brooklyn anuncia o friso digital de Hockney, vale rever a piscina mais famosa da pintura britânica. Em A Bigger Splash, quase do tamanho de uma pessoa, com cerca de 2,5 metros de lado, Hockney pinta uma piscina de Los Angeles sob sol forte: uma casa modernista rosada, uma cadeira vazia, duas palmeiras e nenhum mergulhador, só a marca de sua entrada na água. As áreas planas foram construídas com rolo em duas ou três camadas de acrílica sobre lona de algodão presa à parede; o borrifo, copiado de uma fotografia encontrada num livro sobre construção de piscinas, levou cerca de duas semanas, pintado com pincéis pequenos. A faixa de lona crua deixada nas bordas lembra que tudo ali é imagem construída. A obra está na coleção da Tate, em Londres.",
+  "titulo": "Jackson Pollock, Autumn Rhythm (Number 30)",
+  "ano": "1950",
+  "texto": "No ano em que Number 7A se tornou a obra mais cara da Christie's, vale voltar a uma das grandes telas de Pollock que nunca sairão de um museu. Autumn Rhythm tem cerca de 2,7 por 5,3 metros e foi feita com a tela estendida no chão, a tinta de resina alquídica despejada e gotejada em camadas de preto, branco, marrom e cinza, sem um centro definido. Pollock queria quadros grandes e móveis, que funcionassem entre a pintura de cavalete e o mural, herança do muralismo dos anos 1930, de Thomas Hart Benton e David Alfaro Siqueiros, com quem trabalhou. O Metropolitan comprou a tela em 1957, um ano depois da morte do pintor, e ela está agora na mostra Krasner and Pollock: Past Continuous, em Nova York, até 31 de janeiro.",
   "fontes": [
    [
-    "Tate",
-    "https://www.tate.org.uk/art/artworks/hockney-a-bigger-splash-t03254/understanding-david-hockneys-bigger-splash"
+    "The Metropolitan Museum of Art",
+    "https://www.metmuseum.org/art/collection/search/488978"
+   ],
+   [
+    "The Met · Perspectives",
+    "https://www.metmuseum.org/perspectives/installing-jackson-pollocks-autumn-rhythm-number-30-1950"
    ]
   ],
   "imagem": {
-   "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_2zGhHxk.jpg",
-   "credito": "© Estate of David Hockney / Tate",
-   "alt": "A Bigger Splash, de David Hockney"
+   "url": "https://cdn.sanity.io/images/cctd4ker/production/693540e5f96d888464991302fc4ee2ee72431422-5120x2880.jpg?w=1200&q=75&auto=format",
+   "credito": "© 2026 Pollock-Krasner Foundation / Artists Rights Society (ARS), New York · Imagem: reprodução / The Metropolitan Museum of Art",
+   "alt": "Instalação de Autumn Rhythm (Number 30), de Jackson Pollock, no Metropolitan"
   }
  },
  "fotografia": {
-  "titulo": "Foco OFF ocupa o Memorial do Paço, em Paraty, com três mostras de fotografia",
-  "texto": "A terceira edição do Foco OFF, com o tema Diálogos, abriu no sábado, 12, no Memorial do Paço, em Paraty, com três exposições gratuitas. Entre Olhares reúne 35 artistas escolhidos pelos curadores convidados Bruno Leão, Flor Azul, Gustavo Massola, Marina Klink e Ratão Diniz; Entrelinhas, com curadoria de Mirian Machado, mostra imagens de artistas e moradores da Mangueira, da Ilha das Cobras e da Ponta Negra; e Ato Falho, Diálogos do Inconsciente tem curadoria de Eric Schmitt e StahPunk. A visitação vai de 18 de dezembro a 16 de janeiro, às sextas e sábados, das 17h às 21h, um programa para quem passa as festas na costa verde. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
+  "titulo": "Holandês Max Terwindt vence o International Landscape Photographer of the Year",
+  "texto": "O fotógrafo holandês Max Terwindt foi anunciado em 9 de dezembro como vencedor da 13ª edição do International Landscape Photographer of the Year, que recebeu 3.746 inscrições. O portfólio premiado tem quatro imagens: uma gazela-árabe cruzando as dunas de Al Ain, nos Emirados; troncos retorcidos emoldurando montanhas iluminadas em Utah; tajinastes em flor sob o céu noturno nas Canárias; e árvores endêmicas de Socotra, no Iêmen, recortadas contra a Via Láctea. O prêmio é de US$ 5 mil e destaque no livro anual. No Rio, o FotoRio 2026 segue com 12 exposições gratuitas no Centro Cultural Justiça Federal até 14 de fevereiro. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
   "prazos": [
    [
     "LensCulture Art Photography Awards",
@@ -177,18 +205,18 @@
   ],
   "fontes": [
    [
-    "Paraty.com.br",
-    "https://paraty.com.br/foco-off-2026-reune-tres-exposicoes-de-fotografia-e-artes-visuais-em-paraty/"
+    "Digital Camera World",
+    "https://www.digitalcameraworld.com/photography/awards-and-competitions/from-desert-gazelles-to-the-depths-of-a-glacier-2026-international-landscape-photographer-of-the-year-award-winners-revealed"
    ],
    [
-    "Foco OFF",
-    "https://focooff.com/"
+    "Das Artes",
+    "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
    ]
   ],
   "imagem": {
-   "url": "https://paraty.com.br/wp-content/uploads/2026/12/FocoOff-Dialogos.webp",
-   "credito": "Imagem: reprodução / Paraty.com.br",
-   "alt": "Cartaz do Foco OFF 2026, Diálogos"
+   "url": "https://cdn.mos.cms.futurecdn.net/TMha7tcmEHdcGNqPXYhkjB-1031-80.jpg",
+   "credito": "Max Terwindt / The 13th International Landscape Photographer of the Year",
+   "alt": "Árvore vista de baixo contra o céu estrelado"
   }
  },
  "agenda": [
@@ -235,16 +263,16 @@
    "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
   ],
   [
-   "2027-03-05",
-   "Um desastre, três (ou quatro) versões",
-   "Último dia no Museu da Justiça, Rio",
-   "https://diariodorio.com/cultura/patrimonio/2026/12/07/antigo-palacio-da-justica-do-rio-reune-40-obras-sobre-casos-que-marcaram-o-brasil.html"
+   "2027-01-31",
+   "Krasner and Pollock: Past Continuous",
+   "Último dia no Metropolitan Museum, Nova York",
+   "https://www.metmuseum.org/perspectives/installing-jackson-pollocks-autumn-rhythm-number-30-1950"
   ],
   [
-   "2027-03-08",
-   "Gordon Parks: a América sou eu",
-   "Último dia no CCBB Rio",
-   "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
+   "2027-02-14",
+   "FotoRio 2026",
+   "Último dia no Centro Cultural Justiça Federal, Rio",
+   "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
   ],
   [
    "2027-04-09",
