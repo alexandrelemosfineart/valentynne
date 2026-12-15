@@ -1,182 +1,174 @@
 {
- "data": "2026-12-14",
- "numero": 15,
+ "data": "2026-12-15",
+ "numero": 16,
  "destaque": {
-  "kicker": "Mercado · Balanço 2026",
-  "titulo": "Christie's projeta US$ 8,5 bilhões em vendas e fecha o melhor ano de seus 260 anos",
-  "texto": "A Christie's divulgou na quinta-feira, 11, a projeção de US$ 8,5 bilhões em vendas globais em 2026, alta de 38% sobre o ano anterior e o maior resultado anual da casa, acima dos US$ 8,4 bilhões de 2022, ainda que, corrigido pela inflação, aquele ano continue à frente. Os leilões somaram US$ 6,5 bilhões, com 90% dos lotes vendidos, a melhor taxa desde a pandemia, e uma média de 3,9 lances por lote. As vendas privadas bateram recorde, com US$ 1,9 bilhão e 23 obras acima de US$ 15 milhões. O lote mais caro do ano foi Number 7A, de Jackson Pollock, de 1948, arrematado em maio em Nova York por US$ 181,2 milhões, recorde do artista, vindo da coleção de S.I. Newhouse, cujas 16 pinturas renderam US$ 631 milhões. Seguiram-se Danaïde, de Brancusi, a US$ 107,6 milhões, e 15 (Two Greens and Red Stripe), de Rothko, a US$ 98,4 milhões, recorde do pintor, da coleção de Agnes Gund. Os Antigos Mestres mais que dobraram, com alta de 107%, para US$ 314 milhões. Por região, as Américas fizeram US$ 3,69 bilhões, Europa, Oriente Médio e África US$ 2 bilhões e Ásia-Pacífico US$ 833 milhões, com compras da China continental em alta de 56%. Cerca de 36% dos compradores eram novos na casa. A Sotheby's deve divulgar seu balanço nesta semana.",
-  "leitura": "Depois de dois anos de retração, o mercado de topo voltou a se apoiar em grandes coleções de herança e em obras de procedência impecável, enquanto as vendas privadas ganham peso. Para galeristas e colecionadores, o recado é que a demanda existe, mas é seletiva: qualidade, raridade e história da peça seguem pesando mais do que a tendência do momento.",
+  "kicker": "Exposições · Melbourne",
+  "titulo": "Trienal da NGV abre em Melbourne com cerca de 100 artistas e 38 obras inéditas",
+  "texto": "A National Gallery of Victoria abriu no domingo, 13, a quarta edição de sua Trienal, que ocupa todos os andares da NGV International, em Melbourne, com entrada gratuita até 11 de abril de 2027. São quase 100 artistas e coletivos de 36 países, mais de 80 projetos e perto de 200 obras, entre arte contemporânea, design, moda, têxteis e cerâmica. Trinta e oito trabalhos são encomendas apresentadas pela primeira vez, e cerca de 120 peças vão entrar no acervo do museu. Logo na chegada, a libanesa Najla El Zein instalou no pátio Shared Grounds, uma escultura em calcário entalhado, enquanto a parede d'água da fachada recebe uma figura Wandjina projetada por Angelina Karadada Boona. No Federation Court, a suíça Pamela Rosenkranz ergue Old Tree, árvore escultórica de 7,5 metros; no Great Hall, Louise Paramor espalha 32 peças de xadrez na altura de uma pessoa. Jenny Holzer comparece com WTF, letreiro de LED suspenso, Wolfgang Tillmans monta Love Life Installation com 25 fotografias numa só composição e Zanele Muholi apresenta Umkhuseli (The Protector), escultura de 3,3 metros. A edição anterior, em 2023, recebeu mais de 1 milhão de visitantes.",
+  "leitura": "A Trienal da NGV consolidou um modelo que interessa a quem pensa espaço: obras de grande escala pensadas para a arquitetura do próprio museu, design e moda no mesmo plano da arte e um programa de encomendas que alimenta o acervo. Para arquitetos e curadores, vale observar como as instalações redesenham a circulação de um edifício conhecido, do pátio ao grande salão.",
   "fontes": [
    [
-    "Ocula",
-    "https://ocula.com/magazine/art-news/christies-global-sales-results-2026-record/"
+    "Secret Melbourne",
+    "https://secretmelbourne.com/ngv-triennial-free-exhibition-open-2026/"
    ],
    [
-    "The Art Newspaper",
-    "https://theartnewspaper.com/2026/12/11/christies-projects-85bn-in-global-sales-for-2026-its-highest-result-ever"
+    "Artdaily",
+    "https://artdaily.com/news/204082/2026-NGV-Triennial-opens-in-Melbourne-with-38-world-premiere-commissions"
    ]
   ],
   "imagem": {
-   "url": "https://files.ocula.com/ri/b5/b58aea6b-6570-405a-9654-d8f571672567/1200/800/christies-reports-record-8.jpg",
-   "credito": "Courtesy Christie's (via Ocula)",
-   "alt": "Number 7A, de Jackson Pollock, vendida por US$ 181,2 milhões na Christie's"
+   "url": "https://offloadmedia.feverup.com/secretmelbourne.com/wp-content/uploads/2026/12/09125337/ngv-triennial-Pamela-Rosenkranz-Old-Tree-Photo-Hamish-McLaren-1.jpg",
+   "credito": "Photo: Hamish McLaren (via Secret Melbourne)",
+   "alt": "Old Tree, escultura de Pamela Rosenkranz na Trienal da NGV, em Melbourne"
   }
  },
  "leiloes": [
   {
-   "valor": "101,5",
+   "valor": "276,7",
    "un": "mi",
-   "titulo": "Turner de £ 35 milhões leva a Sotheby's ao maior total de Antigos Mestres",
-   "texto": "O leilão noturno de Antigos Mestres e pintura do século 19 da Sotheby's em Londres, em 9 de dezembro, somou £ 77,9 milhões, cerca de US$ 101,5 milhões, o maior resultado da casa na categoria, com 25 dos 33 lotes vendidos. Rome, from Mount Aventine, de Turner, de 1836, fez £ 35 milhões; um estudo de cabeça de Rembrandt chegou a £ 18,9 milhões, mais que o dobro da estimativa máxima, e uma paisagem de Altdorfer, a £ 5,2 milhões.",
+   "titulo": "Sotheby's fecha 2026 com recorde de US$ 276,7 milhões em design",
+   "texto": "A Sotheby's encerrou em 14 de dezembro a temporada de design com US$ 276,7 milhões no ano, o maior total anual da casa na categoria e alta de 46% sobre 2025. Só os cinco leilões de dezembro somaram US$ 73 milhões, contra estimativa máxima de US$ 56 milhões, com 96% dos lotes vendidos e compradores de 35 países. A venda de luminárias Tiffany Studios, Dreaming in Glass, vendeu os 48 lotes por US$ 10,6 milhões, cerca do dobro do previsto, e o Grizzly Bear Bench de Judy Kensley McKie chegou a US$ 1,5 milhão, recorde da artista.",
    "fontes": [
     [
-     "FindArtInfo",
-     "https://findartinfo.com/news/sothebys-old-master-19th-century-paintings-evening-auction-december-2026-results"
+     "ARTnews",
+     "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620/"
     ],
     [
-     "Eigen Radar",
-     "https://eigenradar.com/en/arts/briefs/2026-12-10/sothebys-old-masters-record-total"
+     "Wisevoter",
+     "https://wisevoter.com/world/2026/12/14/sothebys-design-sales-record-2026"
     ]
    ],
    "imagem": {
-    "url": "https://cdn.findartinfo.net/uploads/artImage/202611/179508335404361761.jpg",
-    "credito": "Photo: Sotheby's (via FindArtInfo)",
-    "alt": "Rome, from Mount Aventine, de J.M.W. Turner"
+    "url": "https://www.artnews.com/wp-content/uploads/2026/12/split-image-1000-9.jpg?w=1000",
+    "credito": "Imagem: reprodução / ARTnews",
+    "alt": "Peças de design vendidas pela Sotheby's em dezembro de 2026"
    }
   },
   {
-   "valor": "44,4",
+   "valor": "41,6",
    "un": "mi",
-   "titulo": "Metsys bate recorde e lidera noite de Antigos Mestres da Christie's em Londres",
-   "texto": "Na véspera, em 8 de dezembro, a Christie's somou £ 44,4 milhões em seu leilão noturno de Antigos Mestres, com cinco recordes de artista. O destaque foi An Old Man, de Quentin Metsys, vendido por £ 11,32 milhões, cerca de US$ 14,7 milhões, acima da estimativa de £ 6 a 8 milhões, superando o recorde anterior do pintor, de 2024. Sozinha, a obra respondeu por um quarto do total da noite.",
+   "titulo": "Leilão dedicado aos Lalanne vende as 31 obras e soma US$ 41,6 milhões",
+   "texto": "Les Lalanne: Beyond Imagination, primeiro leilão de vários proprietários dedicado só a Claude e François-Xavier Lalanne, fez US$ 41,6 milhões em 8 de dezembro, na nova sede da Sotheby's no edifício Breuer, em Nova York, contra estimativa de cerca de US$ 25 milhões. Todas as 31 obras foram vendidas e 81% superaram a estimativa máxima. O Gorille de Sûreté I chegou a US$ 10,1 milhões, 40% acima do que alcançou em 2021, e cada Mouton de Pierre saiu por US$ 704 mil, recorde para o modelo. No ano, os Lalanne somaram US$ 133,4 milhões na casa.",
    "fontes": [
     [
-     "Art in Context",
-     "https://artincontext.org/quentin-metsys-an-old-man-auction-record-2026/"
+     "Galerie",
+     "https://galeriemagazine.com/the-fantastical-creations-of-les-lalanne-head-to-sothebys/"
     ],
     [
-     "The Art Newspaper",
-     "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
+     "Sotheby's",
+     "https://www.sothebys.com/en/articles/editorial-dianas-revenge-dress-turners-rome-and-les-lalanne-in-one-record-breaking-action-packed-week"
     ]
    ],
    "imagem": {
-    "url": "https://artincontext.org/wp-content/uploads/2026/12/quentin-metsys-an-old-man-auction-record-2026-social.jpg",
-    "credito": "Imagem: reprodução / Art in Context",
-    "alt": "An Old Man, de Quentin Metsys"
+    "url": "https://galeriemagazine.com/wp-content/uploads/2026/11/Francois-Xavier-Lalanne-Three-Mouton-de-Pierre-and-Two-Agneau.jpg.jpg",
+    "credito": "Photo: Courtesy of Sotheby's (via Galerie)",
+    "alt": "Moutons de Pierre e Agneaux de François-Xavier Lalanne"
    }
   },
   {
-   "valor": "173",
+   "valor": "7,8",
    "un": "mi",
-   "titulo": "Semana de relógios em Nova York soma US$ 173 milhões e Phillips bate recorde",
-   "texto": "Os leilões de relógios de Christie's, Phillips e Sotheby's em Nova York, de 4 a 7 de dezembro, totalizaram US$ 173 milhões. A Phillips, com Bacs & Russo, fez US$ 110,1 milhões, recorde para um leilão de relógios nos Estados Unidos, liderado por um F.P. Journe Tourbillon Souverain de US$ 8,83 milhões. A Christie's somou US$ 29,4 milhões, e a Sotheby's, US$ 33,5 milhões, com US$ 12,8 milhões vindos de uma única coleção de Patek Philippe.",
+   "titulo": "Pensador de Rodin guardado num apartamento em Genebra é vendido por US$ 7,8 milhões",
+   "texto": "Um bronze de O Pensador fundido em 1919 pela Alexis Rudier, fundição oficial de Rodin, foi arrematado pela casa Piguet, em Genebra, por 6,7 milhões de francos suíços, cerca de US$ 7,8 milhões, a maior venda da história da leiloeira. A peça, de 71,6 centímetros, na escala original concebida pelo escultor, ficou quase um século com a mesma família e nunca havia ido a leilão. O comprador é um colecionador particular da costa oeste dos Estados Unidos.",
    "fontes": [
     [
-     "WatchPro",
-     "https://usa.watchpro.com/sothebys-takes-nyc-watch-auction-total-to-173m/"
+     "CP24 / AFP",
+     "https://www.cp24.com/news/world/2026/12/10/bronze-cast-of-rodin-thinker-found-in-swiss-flat-sells-for-us78-million/"
+    ],
+    [
+     "Swissinfo",
+     "https://swissinfo.ch/eng/history/a-previously-unseen-thinker-by-rodin-sold-for-7-2-million-euros-in-geneva/92517254"
     ]
    ],
    "imagem": {
-    "url": "https://usa.watchpro.com/cloud/2026/12/08/Ref-5260-5208-and-5374.jpg",
-    "credito": "Imagem: reprodução / Sotheby's (via WatchPro)",
-    "alt": "Relógios Patek Philippe leiloados pela Sotheby's em Nova York"
+    "url": "https://www.cp24.com/resizer/v2/BNQSRRZEGWJZMGARF76CZGQV6A.jpg?smart=true&auth=ac07a941b4d9182222720b91cb7208a91c636301d26cf60f71e3154f348c4096&width=1200&height=630",
+    "credito": "AP Photo/Thibault Camus (via CP24)",
+    "alt": "O Pensador, de Rodin, no jardim do Museu Rodin, em Paris (foto de arquivo)"
    }
   }
  ],
  "brasil": [
   {
-   "tag": "Minas Gerais",
-   "titulo": "Museu Minas Gerais Vale reabre na Praça da Liberdade com prédio restaurado",
-   "texto": "O antigo Memorial Minas Gerais Vale voltou ao público em 9 de dezembro com novo nome e o edifício de 1897, tombado pelo Iepha, restaurado entre 2024 e 2026. A mostra de longa duração ocupa 18 espaços sobre a história e a cultura mineira, com obras de mais de 50 artistas, como Amilcar de Castro, Walter Firmo, Djonga e Grupo Corpo. Entre as temporárias estão Brasil: Terra Indígena, com mais de 2 mil peças e fotografias de 45 artistas indígenas, e O que se abre por dentro, com selecionados do 8º Edital Novos Artistas. Entrada gratuita na Praça da Liberdade, 640; de terça a sábado, exceto quinta, das 10h às 17h30, e às quintas até 20h30.",
+   "tag": "Ceará",
+   "titulo": "Rosângela Rennó reúne 137 artistas na maior mostra da Pinacoteca do Ceará",
+   "texto": "Ovações, murmúrios e silêncios, com curadoria da artista mineira Rosângela Rennó, abriu em 9 de dezembro na Pinacoteca do Ceará, em Fortaleza, como parte do Solar Fotofestival. São 137 artistas brasileiros, 41 deles cearenses, em quatro núcleos: Abre-alas, Floresta, Coreto e Terreiro; só o Coreto exibe trabalhos audiovisuais de cerca de 70 artistas em 32 monitores. A mostra marca os quatro anos do museu e fica em cartaz até 1º de agosto de 2027, com entrada gratuita.",
    "fontes": [
     [
-     "Culturadoria",
-     "https://culturadoria.com.br/museu-minas-gerais-vale-reabre/"
+     "Portal IN",
+     "https://www.portalin.com.br/cena/pinacoteca-do-ceara-celebra-quatro-anos-com-a-maior-exposicao-de-sua-historia/"
     ],
     [
-     "Agenda BH",
-     "https://agendabh.com.br/exposicao/museu-minas-gerais-vale-reinaugura-com-novas-exposicoes-09-12/"
+     "O Povo",
+     "https://mais.opovo.com.br/colunistas/renato-abe/2026/12/07/pinacoteca-do-ceara-celebra-4-anos-e-acerta-com-nova-exposicao.html"
     ]
    ],
    "imagem": {
-    "url": "https://culturadoria.com.br/wp-content/uploads/2026/12/Fachada.-Foto-Marcelo-Coelho.jpg",
-    "credito": "Foto: Marcelo Coelho (via Culturadoria)",
-    "alt": "Fachada restaurada do Museu Minas Gerais Vale, na Praça da Liberdade"
+    "url": "https://www.portalin.com.br/wp-content/uploads/2026/12/visitantes-exposicao-corpos-explicitos_corpos-ocultos_jan20026_foto-marilia-camelo-1024x683.jpeg",
+    "credito": "Foto: Marília Camelo (via Portal IN)",
+    "alt": "Visitantes em exposição na Pinacoteca do Ceará, em Fortaleza"
    }
   },
   {
    "tag": "São Paulo",
-   "titulo": "Museu da Língua Portuguesa reúne Bispo do Rosário e Vik Muniz em mostra sobre a palavra",
-   "texto": "Tomar a Palavra/Reescrever o Mapa, com curadoria de Keyna Eleison, abriu em 11 de dezembro com cerca de 50 obras entre pinturas, instalações e textos literários, entre elas o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, da série Dinheiro Vivo, de Vik Muniz. Fica até junho de 2027, de terça a domingo, das 9h às 16h30; ingresso a R$ 25, com entrada gratuita às terças e domingos.",
+   "titulo": "Instituto Tomie Ohtake celebra 25 anos com retrospectiva gratuita da artista",
+   "texto": "Tomie Ohtake: O sol daqui reúne cerca de 150 itens, perto de 100 deles pinturas, em percurso cronológico que vai das primeiras telas figurativas feitas na Mooca às grandes abstrações, gravuras e esculturas públicas, como as ondas de concreto da avenida 23 de Maio. Há ainda cartas, fotos e estudos inéditos da casa-ateliê e registros das pinturas cegas do fim dos anos 1950. Curadoria de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo. Até 21 de fevereiro, de terça a domingo, das 11h às 19h, na rua Coropé, 88, em Pinheiros, com entrada gratuita.",
    "fontes": [
     [
      "Catraca Livre",
-     "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/"
+     "https://catracalivre.com.br/gira/instituto-tomie-ohtake-abre-grande-retrospectiva-gratuita-da-artista-em-celebracao-aos-seus-25-anos/"
     ]
    ],
    "imagem": {
-    "url": "https://catracalivre.com.br/i/zNWgGYfT1VUIvqRAsEwELuVvIki-9WWRPfICdJqc6Uc/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi9hbmEtc2lsdmEtc2lsLTEyNS1vcmlnaW5hbC0xLXNjYWxlZC1lMTc5NjE0OTIzMjkyNS5qcGc",
+    "url": "https://catracalivre.com.br/i/IC18dQ9uEd4X9bKC80VaFRUedbX0lRyVfyuKyMJ6YDY/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMS8xOTUzLTU0eDUzY20tc2NhbGVkLmpwZw",
     "credito": "Imagem: reprodução / Catraca Livre",
-    "alt": "Exposição Tomar a Palavra/Reescrever o Mapa, no Museu da Língua Portuguesa"
+    "alt": "Pintura de Tomie Ohtake na retrospectiva O sol daqui"
    }
   },
   {
-   "tag": "São Paulo",
-   "titulo": "Krajcberg e Janaina Mello Landini abrem mostra sobre a terra em Porto Feliz",
-   "texto": "A Galapagos Capital Art House inaugurou no sábado, 12, sua terceira exposição, TERRA, a matéria da vida, com curadoria de Fernanda Ingletto Vidigal, no Town Center da Boa Vista Village, em Porto Feliz, no interior paulista. A mostra parte da land art e das ideias de Gaston Bachelard sobre a matéria e reúne Frans Krajcberg, Janaina Mello Landini, Denise Milan, Fabiano Al Makul, Ogro e Rodolpho Rivolta.",
+   "tag": "Minas Gerais",
+   "titulo": "Museu Inimá de Paula mantém a geometria de Aldir Mendes e o ferro de José Adário",
+   "texto": "Em BH, o Museu Inimá de Paula segue até 24 de janeiro com três mostras gratuitas. Aldir Mendes: Geometrias do olhar, com curadoria de Vitor Camarano, reúne cerca de 30 pinturas do paulista Aldir Mendes de Souza (1941-2007), que também era médico. José Adário: Raiz de ferro, primeira individual em Minas do ferreiro conhecido como Zé Diabo, traz cerca de 30 peças em ferro ligadas ao candomblé e instrumentos de percussão, com curadoria de Alana Silveira. Completa o programa Arte em grandes formatos, com Luiz Zerbini, Lauren Quin e Tomie Ohtake. Rua da Bahia, 1.201, Centro.",
    "fontes": [
     [
-     "Canal Tadeu Ramos",
-     "https://www.canaltadeuramos.com.br/2026/12/galapagos-capital-art-house-terra-a-materia-da-vida-boa-vista-village.html"
+     "Estado de Minas",
+     "https://www.em.com.br/cultura/2026/10/7512703-museu-inima-de-paula-abre-tres-exposicoes-ineditas.html"
+    ],
+    [
+     "Brasil de Fato",
+     "https://www.brasildefato.com.br/2026/12/09/museus-de-bh-tem-oficinas-exposicoes-e-atividades-gratuitas-na-programacao-de-dezembro/"
     ]
    ],
    "imagem": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhni_gmGkpRxsM2vPyf4wk1YRM59UG_Xt26VOjQ9nj1Il7rY7SyEA7bQhjpyI8KEgNxQveRGIaTyBWaqn3O1O7xkVzLm14wVXNkf0o86nQYxcaF5lrxMTnzDU8VIYrnkAL-6pn0F_gPgsdRWhr6YZb8-SVacNl6xbCtW4E5fYhkrLfyJcP_YrJgFzPJyBnl/w1200-h630-p-k-no-nu/unnamed%20%289%29.png",
-    "credito": "Divulgação: Galapagos Capital",
-    "alt": "Exposição TERRA, a matéria da vida, na Galapagos Capital Art House"
-   }
-  },
-  {
-   "tag": "Rio de Janeiro",
-   "titulo": "Forte de Copacabana recebe sua primeira mostra de arte contemporânea",
-   "texto": "Vestígios da paisagem, com curadoria de Isabel Sanson Portella, reúne 21 artistas, entre eles Raul Mourão, Walter Carvalho, Gabriela Machado e Jeane Terra, no Salão Exército Brasileiro do Museu Histórico do Exército e Forte de Copacabana, no Posto 6. Abertura em 16 de dezembro, às 19h; visitação de 17 de dezembro a 31 de janeiro, de terça a domingo, das 10h às 19h, com o ingresso do Forte, a R$ 10.",
-   "fontes": [
-    [
-     "Diário do Rio",
-     "https://diariodorio.com/agenda/2026/12/11/forte-de-copacabana-recebe-primeira-exposicao-de-arte-contemporanea-com-obras-de-21-artistas.html"
-    ]
-   ],
-   "imagem": {
-    "url": "https://diariodorio.com/_midias/jpg/2026/12/11/1200x675/1_dani_justus-624297.jpg",
-    "credito": "Foto: Divulgação (via Diário do Rio)",
-    "alt": "Obra Rio de Janeiro, de Dani Justus"
+    "url": "https://midias.em.com.br/_midias/jpg/2026/10/01/1000x1000/1_wmc6expo-67843046.jpg?20261001181609?20261001181609",
+    "credito": "Foto: Divulgação (via Estado de Minas)",
+    "alt": "Pintura abstrata colorida de Aldir Mendes"
    }
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Pintura",
-  "titulo": "Jackson Pollock, Autumn Rhythm (Number 30)",
-  "ano": "1950",
-  "texto": "No ano em que Number 7A se tornou a obra mais cara da Christie's, vale voltar a uma das grandes telas de Pollock que nunca sairão de um museu. Autumn Rhythm tem cerca de 2,7 por 5,3 metros e foi feita com a tela estendida no chão, a tinta de resina alquídica despejada e gotejada em camadas de preto, branco, marrom e cinza, sem um centro definido. Pollock queria quadros grandes e móveis, que funcionassem entre a pintura de cavalete e o mural, herança do muralismo dos anos 1930, de Thomas Hart Benton e David Alfaro Siqueiros, com quem trabalhou. O Metropolitan comprou a tela em 1957, um ano depois da morte do pintor, e ela está agora na mostra Krasner and Pollock: Past Continuous, em Nova York, até 31 de janeiro.",
+  "k": "Referência do dia · Escultura",
+  "titulo": "François-Xavier Lalanne, Troupeau de moutons",
+  "ano": "1965/1979",
+  "texto": "Na semana em que um leilão inteiro dos Lalanne vendeu todas as peças, vale lembrar o rebanho que pôs o casal no mapa. François-Xavier começou os carneiros em 1965, com pele de carneiro verdadeira sobre estrutura de metal e madeira, e logo os mostrou no Salon de la Jeune Sculpture, em Paris. Em 1966, na galeria de Alexandre Iolas, o conjunto tinha 24 carneiros sobre rodas, 14 deles sem cabeça: ao mesmo tempo escultura e assento, a peça desafiava a separação entre arte e mobiliário que o casal recusaria a vida toda. Em 1969, Gunter Sachs e Gianni Agnelli encomendaram réplicas. Pontus Hulten levou o rebanho para o Centre Pompidou, que o comprou em 1979; hoje ele está no Centre Pompidou-Metz, na mostra Dimanche sans fin, com Maurizio Cattelan, até 25 de janeiro.",
   "fontes": [
    [
-    "The Metropolitan Museum of Art",
-    "https://www.metmuseum.org/art/collection/search/488978"
+    "Centre Pompidou · Acervo",
+    "https://www.centrepompidou.fr/fr/ressources/oeuvre/cAb8qB"
    ],
    [
-    "The Met · Perspectives",
-    "https://www.metmuseum.org/perspectives/installing-jackson-pollocks-autumn-rhythm-number-30-1950"
+    "Centre Pompidou · Magazine",
+    "https://www.centrepompidou.fr/fr/pompidou-plus/magazine/article/claude-et-francois-xavier-lalanne-damour-et-de-sculpture"
    ]
   ],
   "imagem": {
-   "url": "https://cdn.sanity.io/images/cctd4ker/production/693540e5f96d888464991302fc4ee2ee72431422-5120x2880.jpg?w=1200&q=75&auto=format",
-   "credito": "© 2026 Pollock-Krasner Foundation / Artists Rights Society (ARS), New York · Imagem: reprodução / The Metropolitan Museum of Art",
-   "alt": "Instalação de Autumn Rhythm (Number 30), de Jackson Pollock, no Metropolitan"
+   "url": "https://www.centrepompidou.fr/media/picture/e4/1b/e41b32b696fe85754a1e0e4a58271b14/thumb_large.jpg",
+   "credito": "© Adagp, Paris · Crédit photographique : Centre Pompidou, MNAM-CCI/Philippe Migeat/Dist. GrandPalaisRmn",
+   "alt": "Troupeau de moutons, de François-Xavier Lalanne"
   }
  },
  "fotografia": {
-  "titulo": "Holandês Max Terwindt vence o International Landscape Photographer of the Year",
-  "texto": "O fotógrafo holandês Max Terwindt foi anunciado em 9 de dezembro como vencedor da 13ª edição do International Landscape Photographer of the Year, que recebeu 3.746 inscrições. O portfólio premiado tem quatro imagens: uma gazela-árabe cruzando as dunas de Al Ain, nos Emirados; troncos retorcidos emoldurando montanhas iluminadas em Utah; tajinastes em flor sob o céu noturno nas Canárias; e árvores endêmicas de Socotra, no Iêmen, recortadas contra a Via Láctea. O prêmio é de US$ 5 mil e destaque no livro anual. No Rio, o FotoRio 2026 segue com 12 exposições gratuitas no Centro Cultural Justiça Federal até 14 de fevereiro. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
+  "titulo": "Gordon Parks ganha no CCBB Rio sua maior retrospectiva na América Latina",
+  "texto": "Gordon Parks: a América sou eu reúne cerca de 200 fotografias, além de filmes, revistas e documentos, no segundo andar do CCBB Rio, em parceria com o Instituto Moreira Salles e a Gordon Parks Foundation. Com curadoria de Janaína Damasceno, a mostra passa pelos retratos de Martin Luther King, Malcolm X e Muhammad Ali, pelas séries sobre a segregação racial no sul dos Estados Unidos e pelas imagens que Parks fez no Rio em 1961, a serviço da revista Life, entre elas a reportagem sobre a família Da Silva. Fica até 8 de março, de quarta a segunda, das 9h às 20h, com entrada gratuita. Em Veneza, o Palazzo Franchetti abre amanhã, 16, Alice Springs & Helmut Newton: A Dual Gaze, com mais de 100 fotografias, até 29 de março. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
   "prazos": [
    [
     "LensCulture Art Photography Awards",
@@ -205,18 +197,22 @@
   ],
   "fontes": [
    [
-    "Digital Camera World",
-    "https://www.digitalcameraworld.com/photography/awards-and-competitions/from-desert-gazelles-to-the-depths-of-a-glacier-2026-international-landscape-photographer-of-the-year-award-winners-revealed"
+    "Alma Preta",
+    "https://almapreta.com.br/sessao/cultura/exposicao-gordon-parks-ccbb-rj"
    ],
    [
-    "Das Artes",
-    "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
+    "Diário do Rio",
+    "https://diariodorio.com/agenda/2026/11/25/ccbb-rio-apresenta-200-obras-de-gordon-parks-homenagem-a-fernando-brant-e-encontro-com-valter-hugo-mae.html"
+   ],
+   [
+    "Artdaily",
+    "https://artdaily.com/news/204069/Over-100-photographs-explore-the-creative-dialogue-between-Alice-Springs-and-Helmut-Newton"
    ]
   ],
   "imagem": {
-   "url": "https://cdn.mos.cms.futurecdn.net/TMha7tcmEHdcGNqPXYhkjB-1031-80.jpg",
-   "credito": "Max Terwindt / The 13th International Landscape Photographer of the Year",
-   "alt": "Árvore vista de baixo contra o céu estrelado"
+   "url": "https://almapreta.com.br/images/2026/12/Martin-Luther-King-Jr.-Washington-D.C.-1963.-Foto-de-Gordon-Parks-Cortesia-©-Fundacao-Gordon-Parks.webp",
+   "credito": "Foto de Gordon Parks. Cortesia © Fundação Gordon Parks (via Alma Preta)",
+   "alt": "Martin Luther King Jr. em Washington, 1963, fotografado por Gordon Parks"
   }
  },
  "agenda": [
@@ -225,6 +221,12 @@
    "Vestígios da paisagem",
    "Abertura no Forte de Copacabana, Rio, às 19h",
    "https://diariodorio.com/agenda/2026/12/11/forte-de-copacabana-recebe-primeira-exposicao-de-arte-contemporanea-com-obras-de-21-artistas.html"
+  ],
+  [
+   "2026-12-16",
+   "Alice Springs & Helmut Newton",
+   "Abertura no Palazzo Franchetti, Veneza",
+   "https://artdaily.com/news/204069/Over-100-photographs-explore-the-creative-dialogue-between-Alice-Springs-and-Helmut-Newton"
   ],
   [
    "2026-12-18",
@@ -252,9 +254,9 @@
   ],
   [
    "2027-01-24",
-   "Arte em Grandes Formatos",
+   "Aldir Mendes e José Adário",
    "Último dia no Museu Inimá de Paula, BH",
-   "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+   "https://www.em.com.br/cultura/2026/10/7512703-museu-inima-de-paula-abre-tres-exposicoes-ineditas.html"
   ],
   [
    "2027-01-31",
@@ -263,22 +265,16 @@
    "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
   ],
   [
-   "2027-01-31",
-   "Krasner and Pollock: Past Continuous",
-   "Último dia no Metropolitan Museum, Nova York",
-   "https://www.metmuseum.org/perspectives/installing-jackson-pollocks-autumn-rhythm-number-30-1950"
+   "2027-02-21",
+   "Tomie Ohtake · O sol daqui",
+   "Último dia no Instituto Tomie Ohtake, São Paulo",
+   "https://catracalivre.com.br/gira/instituto-tomie-ohtake-abre-grande-retrospectiva-gratuita-da-artista-em-celebracao-aos-seus-25-anos/"
   ],
   [
-   "2027-02-14",
-   "FotoRio 2026",
-   "Último dia no Centro Cultural Justiça Federal, Rio",
-   "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
-  ],
-  [
-   "2027-04-09",
-   "David Hockney · A Year in Normandie",
-   "Estreia nos EUA no Brooklyn Museum, Nova York",
-   "https://timeout.com/newyork/news/the-brooklyn-museums-2027-lineup-includes-a-298-foot-hockney-and-4-new-african-art-galleries-121126"
+   "2027-03-08",
+   "Gordon Parks: a América sou eu",
+   "Último dia no CCBB Rio",
+   "https://almapreta.com.br/sessao/cultura/exposicao-gordon-parks-ccbb-rj"
   ]
  ]
 }
