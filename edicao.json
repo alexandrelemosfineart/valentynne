@@ -1,89 +1,81 @@
 {
- "data": "2026-12-17",
- "numero": 17,
+ "data": "2026-12-18",
+ "numero": 18,
  "destaque": {
-  "kicker": "Museus · Abu Dhabi",
-  "titulo": "Guggenheim Abu Dhabi, último projeto de Frank Gehry, completa a primeira semana aberto ao público",
-  "texto": "Anunciado em 2006, paralisado em 2011 e retomado só em 2019, o Guggenheim Abu Dhabi abriu as portas na sexta-feira, 11, na ilha de Saadiyat, de frente para o golfo Pérsico. É o último grande edifício de Frank Gehry, morto em dezembro de 2025, e o maior museu da rede Guggenheim: são 28 galerias e 11.600 metros quadrados de espaço expositivo interno, mais 23 mil metros quadrados ao ar livre, organizados em torno de um conjunto de grandes cones escultóricos. O acervo reúne mais de mil obras de 85 países, com foco na produção a partir dos anos 1960 e peso deliberado para artistas da Ásia Ocidental, do Norte da África e do Sul da Ásia, como o sírio Marwan, a iraniana Monir Shahroudy Farmanfarmaian e o sudanês Ibrahim El-Salahi, ao lado de Warhol e Basquiat. No percurso inaugural, Anish Kapoor arrasta um disco de cera vermelha pelo chão em My Red Homeland, Takashi Murakami ergue Tongari-kun, de sete metros, um Companion gigante de KAWS ocupa o térreo e uma galeria de cultura pop junta Nam June Paik, Warhol e Roy Lichtenstein. Louise Bourgeois comparece com Cell XV (For Turner).",
-  "leitura": "Para arquitetos, o edifício fecha a trajetória que Gehry abriu em Bilbao trinta anos atrás: volumes que funcionam como escultura urbana e galerias em escala capaz de receber obras que não cabem em museus convencionais. Para o mercado, confirma o Golfo como polo institucional, na mesma semana em que as casas de leilão consolidaram suas vendas na região.",
+  "kicker": "Museus · Ásia e Ocidente",
+  "titulo": "Mangá e anime ganham o selo dos grandes museus, das galerias de Hong Kong às salas de leilão",
+  "texto": "Por muito tempo tratados como cultura de massa, o mangá e o anime passaram a ocupar o centro da programação de museus de primeira linha. Em Hong Kong, o M+ apresenta até 4 de abril Myths and Monsters: The Art of Fantasy in Asia, com um mural encomendado ao artista local Oscar Chan Yik-long, Fear Catcher. Em Nova York, Art of Manga, no Brooklyn Museum até 31 de janeiro, recebeu mais de 22 mil visitantes no primeiro mês, depois de somar cerca de 176 mil em quatro meses no de Young, em São Francisco. Em Tóquio, o National Art Center celebra seus 20 anos com Shojo Manga Infinity, dedicada a Moto Hagio, Ryoko Yamagishi e Waki Yamato, até 8 de fevereiro. O precedente foi a mostra Manga do British Museum, em 2019, que atraiu 184 mil pessoas em três meses, 70% delas com até 35 anos. O mercado acompanha: os leilões Anime Starts Here, da Christie's, passaram de US$ 1,4 milhão em março e de US$ 1 milhão em outubro, quando um fundo de cena de Princesa Mononoke, do Studio Ghibli, saiu por US$ 57,6 mil, quase 30 vezes a estimativa mínima.",
+  "leitura": "Para museus, o desenho japonês é hoje uma das poucas portas de entrada confiáveis para o público com menos de 35 anos. Para colecionadores, células e fundos de cena originais começam a ganhar o tratamento de desenho de mestre, com proveniência, catálogo e estimativas em alta.",
   "fontes": [
    [
-    "designboom",
-    "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/"
-   ],
-   [
-    "PBS NewsHour / AP",
-    "https://www.pbs.org/newshour/arts/guggenheim-abu-dhabi-opens-its-doors-after-a-nearly-two-decade-wait"
+    "The Art Newspaper",
+    "https://www.theartnewspaper.com/2026/12/17/manga-anime-art-world-seal-approval-blockbuster-museum-shows"
    ]
   ],
   "imagem": {
-   "url": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-scale-designboom-1800.jpg",
-   "credito": "© designboom",
-   "alt": "Interior do Guggenheim Abu Dhabi, projeto de Frank Gehry, com obras do acervo inaugural"
+   "url": "https://cdn.sanity.io/images/cxgd3urn/production/ca8bbd9a903a965a84abe4de3774d7d23ea940c6-2135x1201.jpg?rect=67,0,2002,1201&w=1200&h=720&q=85&fit=crop&auto=format",
+   "credito": "Photo: Wilson Lam; courtesy of M+, Hong Kong (via The Art Newspaper)",
+   "alt": "Fear Catcher, mural de Oscar Chan Yik-long na exposição Myths and Monsters, no M+, em Hong Kong"
   }
  },
  "leiloes": [
   {
-   "valor": "9,7",
-   "un": "bi",
-   "titulo": "Sotheby's projeta US$ 9,7 bilhões em 2026, o maior ano em 283 anos",
-   "texto": "A Sotheby's anunciou em 16 de dezembro que deve fechar 2026 com US$ 9,7 bilhões em vendas, alta de 36% sobre 2025 e acima dos US$ 8,5 bilhões divulgados pela Christie's na semana anterior. Foram US$ 7,9 bilhões em leilões e US$ 1,8 bilhão em vendas privadas, com 89% dos lotes vendidos e 74 obras acima de US$ 10 milhões, o dobro do ano passado. O topo foi Châtaigniers en fleurs, de Van Gogh, a US$ 190,4 milhões; o Impressionismo e o Moderno somaram US$ 1,8 bilhão e o segmento de luxo, US$ 2,9 bilhões.",
-   "fontes": [
-    [
-     "Artnet News",
-     "https://news.artnet.com/market/sothebys-2026-sales-results-2850301"
-    ],
-    [
-     "ARTnews",
-     "https://www.artnews.com/art-news/market/sothebys-projected-2026-sales-results-luxury-masterpieces-1234810871/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://p-news-upload.storage.googleapis.com/2026/06/062626_Header_Sothebys-scaled.jpg",
-    "credito": "Photo: Rayan Bamhayan. Courtesy of Sotheby's (via Artnet News)",
-    "alt": "Sala de leilão da Sotheby's"
-   }
-  },
-  {
-   "valor": "117,1",
+   "valor": "15,3",
    "un": "mi",
-   "titulo": "Semana de design em Nova York soma US$ 117,1 milhões com Diego Giacometti em alta",
-   "texto": "Os leilões de design de Sotheby's, Christie's e Phillips em Nova York, entre 8 e 12 de dezembro, totalizaram cerca de US$ 117,1 milhões. A Sotheby's respondeu por US$ 72,9 milhões, a Christie's por US$ 32,4 milhões e a Phillips por quase US$ 12 milhões. Diego Giacometti liderou nas três casas: a Console aux Trois Plateaux, de 1967, fez US$ 1,13 milhão na Sotheby's, a mesa baixa Grecque saiu por US$ 793 mil na Phillips e a Caryatides, por US$ 768 mil na Christie's.",
-   "fontes": [
-    [
-     "WOL",
-     "https://www.wol.com/2026/12/15/les-lalanne-and-giacometti-led-new-yorks-december-design-auctions/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.wol.com/wp-content/uploads/2026/12/imgi_2_e25510d15f15e59a0cdef0e68731a6e2-l.jpg-e1797279441431-1024x745.jpeg",
-    "credito": "Credit: Sotheby's (via WOL)",
-    "alt": "Peças de design leiloadas pela Sotheby's no edifício Breuer, em Nova York"
-   }
-  },
-  {
-   "valor": "1,3",
-   "un": "mi",
-   "titulo": "Pastel de Monet faz 1,3 milhão de francos e lidera dezembro da Koller, em Zurique",
-   "texto": "Os leilões de dezembro da Koller, em Zurique, fecharam com valores de martelo em 125% das estimativas mínimas. O destaque foi o pastel Bateaux sur la Tamise, de Claude Monet, vendido por 1,3 milhão de francos suíços, acima da estimativa de até 900 mil. Paul Delvaux chegou a 1,23 milhão com Les dames aux cerfs-volants, um Chagall tardio fez 990 mil e o suíço Édouard Vallet bateu recorde mundial com uma paisagem do Valais, a 425 mil francos.",
+   "titulo": "Heritage soma US$ 15,3 milhões com cartas de Pokémon, recorde da categoria",
+   "texto": "O leilão de jogos de cartas colecionáveis da Heritage Auctions, em 11 e 12 de dezembro, passou de US$ 15,32 milhões, o maior resultado da casa no segmento, com folga de mais de US$ 3 milhões sobre o anterior. O lote principal foi uma Pikachu Illustrator com nota PSA 8, a US$ 1,69 milhão; uma caixa lacrada da primeira edição do Base Set fez US$ 1,38 milhão. O conjunto de cartas do concurso Art Academy, com ilustrações premiadas, somou US$ 772,5 mil, confirmando o apetite por imagem original ligada à cultura pop japonesa.",
    "fontes": [
     [
      "Artdaily",
-     "https://artdaily.com/news/204115/Hammer-prices-total-125--of-estimates-in-Koller-s-December-auctions"
+     "https://artdaily.com/news/204150/Heritage-Trading-Card-Games-auction-draws-all-time-high-of--15-32-million"
     ]
    ],
    "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/16/hammer-2.jpg",
+    "url": "https://artdaily.cc/imagenes/2026/12/17/heritrad-2.jpg",
     "credito": "Imagem: reprodução / Artdaily",
-    "alt": "Bateaux sur la Tamise, pastel de Claude Monet"
+    "alt": "Carta premiada do concurso Pokémon Art Academy, com Pikachu"
+   }
+  },
+  {
+   "valor": "2,5",
+   "un": "mi",
+   "titulo": "Hipopótamo egípcio da coleção Guennol vai à Sotheby's com estimativa de até US$ 2,5 milhões",
+   "texto": "A Sotheby's apresentou o Hipopótamo Guennol, figura de faiança vitrificada em azul-turquesa com cerca de 4 mil anos, que vai a leilão em Nova York em fevereiro, estimada entre US$ 1,5 milhão e US$ 2,5 milhões. A peça pertenceu a Alastair Bradley e Edith Park Martin, que a emprestaram por décadas ao Brooklyn Museum e ao Metropolitan. O recorde para um hipopótamo de faiança é de US$ 1,1 milhão, de 2004; da mesma coleção saiu a Leoa Guennol, vendida por US$ 57,2 milhões, a antiguidade mais cara já leiloada.",
+   "fontes": [
+    [
+     "Artdaily",
+     "https://artdaily.com/news/204153/Sotheby-s-unveils-a-4-000-year-old-Egyptian-turquoise-glazed-faience-figure-of-a-hippopotamus"
+    ]
+   ],
+   "imagem": {
+    "url": "https://artdaily.cc/imagenes/2026/12/17/sothunv-2.jpg",
+    "credito": "Imagem: reprodução / Artdaily",
+    "alt": "Hipopótamo de faiança egípcia azul-turquesa da coleção Guennol"
+   }
+  },
+  {
+   "valor": "3,96",
+   "un": "mi",
+   "titulo": "Wanda Pimentel chega a R$ 3,96 milhões e bate o próprio recorde em leilão",
+   "texto": "Uma pintura da série Envolvimento, de Wanda Pimentel, foi arrematada por R$ 3,96 milhões na Bolsa de Arte, em São Paulo, em novembro, novo recorde para a artista carioca. A série, iniciada no fim dos anos 1960, recorta interiores domésticos em cores chapadas e é hoje uma das mais disputadas da pop brasileira. O resultado confirma o interesse de colecionadores e instituições pela produção feminina do período, que vem sendo revista por museus dentro e fora do país.",
+   "fontes": [
+    [
+     "Das Artes",
+     "https://dasartes.com.br/de-arte-a-z/tela-de-wanda-pimentel-alcanca-recorde-em-leilao-em-sao-paulo/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/11/19105730/Wanda-Pimentel-01.JPG-scaled-e1795097656640-300x229.jpeg",
+    "credito": "Foto: reprodução (via Das Artes)",
+    "alt": "Pintura da série Envolvimento, de Wanda Pimentel"
    }
   }
  ],
  "brasil": [
   {
    "tag": "Minas Gerais",
-   "titulo": "Prêmio Décio Noviello abre amanhã duas individuais no Palácio das Artes",
-   "texto": "A sexta edição do Prêmio Décio Noviello de Artes Visuais, da Fundação Clóvis Salgado, abre na sexta, 18, às 19h, duas mostras que somam quase 60 obras. Na galeria Arlinda Corrêa Lima, o mineiro Dalber de Brito apresenta Afronta, com nove trabalhos inéditos, entre pintura no teto, escultura e instalação multimídia, sobre as fronteiras entre sagrado e profano. Na Genesco Murta, a gaúcha Thix mostra Porta de não abrir, com pinturas, esculturas e móveis que tratam a casa como estrutura psicológica. Até 28 de março, com entrada gratuita, na avenida Afonso Pena, 737.",
+   "titulo": "Prêmio Décio Noviello abre hoje duas individuais no Palácio das Artes",
+   "texto": "A sexta edição do Prêmio Décio Noviello de Artes Visuais, da Fundação Clóvis Salgado, abre nesta sexta, 18, às 19h, duas mostras que somam quase 60 obras. Na galeria Arlinda Corrêa Lima, o mineiro Dalber de Brito apresenta Afronta, com nove trabalhos inéditos, entre pintura no teto, escultura e instalação multimídia, sobre as fronteiras entre sagrado e profano. Na Genesco Murta, a gaúcha Thix mostra Porta de não abrir, com pinturas, esculturas e móveis que tratam a casa como estrutura psicológica. Até 28 de março, com entrada gratuita, na avenida Afonso Pena, 737.",
    "fontes": [
     [
      "Agenda BH",
@@ -97,66 +89,78 @@
    }
   },
   {
-   "tag": "Rio de Janeiro",
-   "titulo": "Santídio Pereira leva suas madeiras recortadas à Sala do Trono do Paço Imperial",
-   "texto": "Santídio Pereira: A natureza do olhar ocupa a Sala do Trono e a Sala do Dossel do Paço Imperial com 25 obras do artista piauiense, nascido em 1996 e radicado em São Paulo. São objetos em madeira com incisões, recortes e encaixes, acabados em cera de abelha, das séries Bromélias, Morros e Céus e pássaros da caatinga, além de monotipias de cabaças da série Cultura. Curadoria de Vanda Klabin. Até 28 de fevereiro, de terça a domingo, das 12h às 18h, na praça Quinze.",
+   "tag": "Mercado",
+   "titulo": "ARCOmadrid 2027 terá 12 galerias brasileiras entre 175 selecionadas",
+   "texto": "A ARCOmadrid divulgou as 175 galerias de 31 países do Programa Geral de sua 46ª edição, de 3 a 7 de março de 2027, no IFEMA. São 68 espanholas e 107 estrangeiras, e o Brasil aparece com 12 participantes. Entre os nomes listados estão Fortes D'Aloia & Gabriel, Luisa Strina, A Gentil Carioca e Nara Roesler, casas que usam Madri como ponte para colecionadores europeus e latino-americanos.",
    "fontes": [
     [
-     "Aurora Cultural",
-     "https://auroracultural.com/noticias/cultura/exposicao-santidio-pereira-no-rio-de-janeiro-leva-25-obras-ao-paco/"
-    ],
-    [
-     "Guia das Artes",
-     "https://www.guiadasartes.com.br/rio-de-janeiro/santidio-pereira-a-natureza-do-olhar-2026-12-12"
+     "IFEMA / ARCOmadrid",
+     "https://www.ifema.es/en/arco/press-releases/general-program-selected-galleries-2027"
     ]
    ],
    "imagem": {
-    "url": "https://auroracultural.com/wp-content/uploads/2026/12/exposicao-santidio-pereira-no-rio-de-janeiro-leva-25-obras-ao-paco-featured.webp",
-    "credito": "Imagem: reprodução / Aurora Cultural",
-    "alt": "Obra em madeira de Santídio Pereira"
+    "url": "https://www.ifema.es/arco/img/xl/escultura-obras-arte-contemporaneo-arcomadrid-2026/ar26-ambiente-at-0077pg.jpg",
+    "credito": "Imagem: reprodução / IFEMA ARCOmadrid",
+    "alt": "Esculturas e obras contemporâneas no pavilhão da ARCOmadrid 2026"
    }
   },
   {
-   "tag": "São Paulo",
-   "titulo": "39º Panorama da Arte Brasileira entra nas últimas semanas no MAM São Paulo",
-   "texto": "Depois que tudo foi dito, o 39º Panorama da Arte Brasileira, com curadoria de Diane Lima a partir das reflexões da filósofa Denise Ferreira da Silva, fica no MAM, no Ibirapuera, até 10 de janeiro. A mostra trata de ancestralidade, memória e desigualdades raciais, com nomes como Allan Weber, Lita Cerqueira, Rodrigo Cass, Rose Afefé, Thaís Muniz e Jota Mombaça. De terça a domingo, das 10h às 18h; ingresso a R$ 40, com entrada gratuita aos domingos.",
+   "tag": "Rio de Janeiro",
+   "titulo": "Ofícios quilombolas do Pará e do Maranhão chegam ao Museu de Folclore",
+   "texto": "O Museu de Folclore Edison Carneiro, no Catete, abre no sábado, 19, às 14h, a exposição Entre mares, rios e florestas: ofícios quilombolas no Pará e no Maranhão, na Galeria Mestre Vitalino. A mostra reúne saberes artesanais de comunidades quilombolas das duas regiões e é seguida de uma roda de conversa com artesãs e pesquisadores. Entrada gratuita, na rua do Catete, 179.",
    "fontes": [
     [
-     "NC News",
-     "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
+     "ABIH-RJ",
+     "https://abihrj.com.br/noticias/rio-exposicao-oficios-quilombolas-museu-de-folclore-catete-19-dezembro-2026"
     ]
    ],
    "imagem": {
-    "url": "https://ncnews.com.br/app/uploads/2026/12/mam.webp",
-    "credito": "Foto: Reprodução (via NC News)",
-    "alt": "Vista do 39º Panorama da Arte Brasileira no MAM São Paulo"
+    "url": "https://abihrj.com.br/wp-content/uploads/2026/12/rio-exposicao-oficios-quilombolas-museu-de-folclore-catete-19-dezembro-2026.webp",
+    "credito": "Foto: Juliana Santana/Iphan",
+    "alt": "Peças artesanais de comunidades quilombolas do Pará e do Maranhão"
+   }
+  },
+  {
+   "tag": "Minas Gerais",
+   "titulo": "Viva Mauricio ocupa o CCBB BH com 25 ambientes até fevereiro",
+   "texto": "Na Praça da Liberdade, o CCBB BH apresenta até 5 de fevereiro Viva Mauricio, exposição imersiva sobre a obra de Mauricio de Sousa, com cerca de 210 itens exclusivos e mais de 200 reproduções distribuídos em 25 ambientes, entre hologramas e projeções mapeadas. A mostra tem audiodescrição, Libras e mapa tátil. Funciona de quarta a segunda, das 10h às 22h, com entrada gratuita mediante ingresso no site do CCBB.",
+   "fontes": [
+    [
+     "Revista Encontro",
+     "https://www.revistaencontro.com.br/canal/atualidades/2026/12/exposicao-de-mauricio-de-sousa-no-ccbb-bh-tera-palestras-gratuitas.html"
+    ]
+   ],
+   "imagem": {
+    "url": "https://imgsapp.revistaencontro.com.br/app/noticia_152466458717/2026/12/11/171114/20261211170352814194a.JPG",
+    "credito": "Imagem: reprodução / Revista Encontro",
+    "alt": "Ambiente da exposição Viva Mauricio no CCBB BH"
    }
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Arquitetura",
-  "titulo": "Frank Gehry, Museu Guggenheim Bilbao",
-  "ano": "1992/1997",
-  "texto": "Na semana em que o último museu de Gehry abre em Abu Dhabi, vale voltar ao edifício que mudou a escala da arquitetura de museus. Projetado entre 1992 e 1997 à beira do rio Nervión, numa área industrial degradada de Bilbao, o Guggenheim combinou pedra calcária, vidro e volumes curvos revestidos de escamas de titânio, desenhados com o auxílio de software da indústria aeroespacial. Inaugurado em outubro de 1997, atraiu visitantes do mundo inteiro e deu nome a um fenômeno, o efeito Bilbao: a ideia de que um único edifício cultural pode reposicionar uma cidade. Desde então, a pergunta sobre até onde um museu deve competir com as obras que abriga acompanha cada novo projeto do gênero.",
+  "k": "Referência do dia · Gravura",
+  "titulo": "Katsushika Hokusai, A Grande Onda de Kanagawa",
+  "ano": "c. 1830–32",
+  "texto": "Antes do mangá, houve Hokusai. A xilogravura da série Trinta e Seis Vistas do Monte Fuji põe uma onda em garra sobre três barcos, com o Fuji reduzido a um ponto ao fundo, e tornou-se talvez a imagem japonesa mais reproduzida do mundo. Parte do impacto vem de um pigmento então novo no Japão, o azul da Prússia, que os impressores misturaram ao índigo e sobrepuseram para aprofundar o tom. A impressão do Metropolitan, de cerca de 26 por 38 centímetros, veio da coleção Havemeyer em 1929. Para fotógrafos e designers, segue como lição de enquadramento: primeiro plano dominante, horizonte baixo e escala invertida.",
   "fontes": [
    [
-    "Arquitectura Viva",
-    "https://arquitecturaviva.com/obras/museo-guggenheim-bilbao"
+    "The Metropolitan Museum of Art",
+    "https://www.metmuseum.org/art/collection/search/45434"
    ],
    [
-    "Dezeen",
-    "https://www.dezeen.com/2022/05/18/frank-gehry-guggenheim-museum-bilbao-deconstructivism/amp/"
+    "The Met · Essay",
+    "https://www.metmuseum.org/essays/hokusai-great-wave"
    ]
   ],
   "imagem": {
-   "url": "https://arquitecturaviva.com/assets/uploads/obras/52360/av_imagen.webp?h=ac57e401",
-   "credito": "Fotografía: Duccio Malagamba (via Arquitectura Viva)",
-   "alt": "Museu Guggenheim Bilbao, de Frank Gehry, às margens do rio Nervión"
+   "url": "https://cdn.sanity.io/images/cctd4ker/production/b87e1b6cb771b2ac2a8d5b0f3a9019940c4c1ed5-5120x2880.jpg?w=1200&q=75&auto=format",
+   "credito": "The Metropolitan Museum of Art, New York, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929 (JP1847)",
+   "alt": "Detalhe de A Grande Onda de Kanagawa, xilogravura de Katsushika Hokusai"
   }
  },
  "fotografia": {
-  "titulo": "Centenário de William Klein reúne vintages raros na Howard Greenberg, em Nova York",
-  "texto": "Klein + Vintage + Fashion, em cartaz até 27 de janeiro na Howard Greenberg Gallery, em parceria com a Grob Gallery, de Genebra, marca os cem anos de William Klein (1926-2022) com mais de 50 fotografias feitas entre 1954 e meados dos anos 1960 em Nova York, Paris, Moscou e Roma. Há cópias de época exibidas pela primeira vez nos Estados Unidos, contatos pintados, dye transfers e platinum prints, e a mostra põe lado a lado a fotografia de rua de Life is Good and Good For You (1956) e a moda que ele levou para fora do estúdio a serviço da Vogue. Para quem prepara portfólio, os prazos abaixo seguem abertos.",
+  "titulo": "Christie's leva 60 obras-primas do modernismo fotográfico a leilão em janeiro",
+  "texto": "A Christie's Nova York anunciou In a Modernist Light: Masterworks of Photography, venda de coleção única com cerca de 60 fotografias que percorrem o primeiro século da fotografia até o modernismo americano, marcada para 21 de janeiro, no Rockefeller Center, com exposição de 15 a 20. O lote principal é uma cópia em gelatina e prata assinada de Shell (Nautilus), de Edward Weston, de 1927, acompanhada de outras três conchas do autor. Há ainda um retrato de Georgia O'Keeffe feito por Alfred Stieglitz por volta de 1918 e Ranchos Church, New Mexico, de Paul Strand, de 1932, exibida na retrospectiva do MoMA em 1945. Talbot, Atget, Kertész, Man Ray e Muybridge completam a seleção.",
   "prazos": [
    [
     "Oppo Photography Awards",
@@ -182,22 +186,16 @@
   "fontes": [
    [
     "Artdaily",
-    "https://artdaily.com/news/204136/William-Klein-centennial-exhibition-on-view-at-Howard-Greenberg-Gallery"
+    "https://artdaily.com/news/204169/Christie-s-New-York-presents-In-a-Modernist-Light--Masterworks-of-Photography"
    ]
   ],
   "imagem": {
-   "url": "https://artdaily.cc/imagenes/2026/12/16/Howard-2.jpg",
-   "credito": "© Estate of William Klein, courtesy of Howard Greenberg Gallery, New York, and Grob Gallery, Geneva (via Artdaily)",
-   "alt": "William Klein, Dolores + Pink Coat + The New York Times, Nova York, 1958"
+   "url": "https://artdaily.cc/imagenes/2026/12/17/chriny-2.jpg",
+   "credito": "Imagem: reprodução / Artdaily",
+   "alt": "Edward Weston, Shell (Nautilus), 1927"
   }
  },
  "agenda": [
-  [
-   "2026-12-18",
-   "Foco OFF 2026 · Diálogos",
-   "Início da visitação no Memorial do Paço, Paraty",
-   "https://paraty.com.br/foco-off-2026-reune-tres-exposicoes-de-fotografia-e-artes-visuais-em-paraty/"
-  ],
   [
    "2026-12-18",
    "Prêmio Décio Noviello · Dalber de Brito e Thix",
@@ -206,9 +204,9 @@
   ],
   [
    "2026-12-19",
-   "El Anatsui · Prints and Play",
-   "Abertura no Philadelphia Museum of Art",
-   "https://theartnewspaper.com/2026/12/16/el-anatsui-printmaking-practice-philadelphia-museum-exhibition"
+   "Ofícios quilombolas no Pará e no Maranhão",
+   "Abertura no Museu de Folclore, Rio, às 14h",
+   "https://abihrj.com.br/noticias/rio-exposicao-oficios-quilombolas-museu-de-folclore-catete-19-dezembro-2026"
   ],
   [
    "2026-12-20",
@@ -229,16 +227,10 @@
    "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
   ],
   [
-   "2027-01-24",
-   "Aldir Mendes e José Adário",
-   "Último dia no Museu Inimá de Paula, BH",
-   "https://www.em.com.br/cultura/2026/10/7512703-museu-inima-de-paula-abre-tres-exposicoes-ineditas.html"
-  ],
-  [
-   "2027-01-27",
-   "Klein + Vintage + Fashion",
-   "Último dia na Howard Greenberg Gallery, Nova York",
-   "https://artdaily.com/news/204136/William-Klein-centennial-exhibition-on-view-at-Howard-Greenberg-Gallery"
+   "2027-01-21",
+   "In a Modernist Light",
+   "Leilão de fotografia na Christie's, Nova York",
+   "https://artdaily.com/news/204169/Christie-s-New-York-presents-In-a-Modernist-Light--Masterworks-of-Photography"
   ],
   [
    "2027-01-31",
@@ -247,10 +239,22 @@
    "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
   ],
   [
+   "2027-02-05",
+   "Viva Mauricio",
+   "Último dia no CCBB BH",
+   "https://www.revistaencontro.com.br/canal/atualidades/2026/12/exposicao-de-mauricio-de-sousa-no-ccbb-bh-tera-palestras-gratuitas.html"
+  ],
+  [
    "2027-02-28",
    "Santídio Pereira · A natureza do olhar",
    "Último dia no Paço Imperial, Rio",
    "https://auroracultural.com/noticias/cultura/exposicao-santidio-pereira-no-rio-de-janeiro-leva-25-obras-ao-paco/"
+  ],
+  [
+   "2027-03-03",
+   "ARCOmadrid 2027",
+   "Abertura da feira no IFEMA, Madri",
+   "https://www.ifema.es/en/arco/press-releases/general-program-selected-galleries-2027"
   ]
  ]
 }
