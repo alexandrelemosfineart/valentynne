@@ -1,107 +1,127 @@
 {
- "data": "2026-12-19",
- "numero": 19,
+ "data": "2026-12-20",
+ "numero": 20,
  "destaque": {
-  "kicker": "Arte pública · Nova York",
-  "titulo": "Mural que Lichtenstein não chegou a pintar ganha forma em Nova York, ponto a ponto",
-  "texto": "Em 1997, ano de sua morte, Roy Lichtenstein desenhou um estudo para um mural no saguão do hotel Bellagio, em Las Vegas: Still Life with Reclining Nude, uma natureza-morta com nu reclinado no vocabulário de retículas e contornos que o consagrou. O painel nunca foi executado. Nesta sexta, 18, uma versão em escala real, com cerca de 5,8 por 4 metros, foi montada diante do Moynihan Train Hall, na estação Penn, por perto de 500 pessoas, cada uma colando um adesivo numerado no lugar de um ponto Ben-Day. O primeiro foi colado por Mitchell Lichtenstein, filho do artista. A ação reúne o Whitney Museum, dono do estudo, o espólio do artista e a agência BBDO, e abre uma parceria de um ano entre o museu e a agência de desenvolvimento do estado de Nova York. O mural fica exposto por um mês, com uma placa com o nome dos participantes, e quem colou um ponto ganhou ingresso para Roy Lichtenstein: Like New, em cartaz no Whitney até 10 de maio.",
-  "leitura": "O gesto inverte o método do pop: o ponto de retícula, que Lichtenstein pintava à mão para imitar a impressão industrial, volta a ser trabalho manual coletivo. Para museus, é um modelo de programação fora das paredes que transforma um estudo de acervo em obra pública e em público pagante.",
+  "kicker": "Arquitetura · Prêmio",
+  "titulo": "Forensic Architecture recebe o Prêmio Frederick Kiesler, de 55 mil euros",
+  "texto": "A agência Forensic Architecture, criada em 2010 na Goldsmiths, Universidade de Londres, e dirigida pelo arquiteto Eyal Weizman, é a vencedora da 14ª edição do Prêmio Austríaco Frederick Kiesler de Arquitetura e Artes, um dos mais bem dotados da área, com 55 mil euros. O júri, presidido pela arquiteta dinamarquesa Dorte Mandrup e formado por Antón García-Abril, Nikolaus Hirsch, Goshka Macuga e Peter Sandbichler, destacou o que chamou de redefinição visionária do que a arquitetura pode ser. O grupo usa análise espacial, modelagem digital, investigação em fontes abertas e depoimentos de testemunhas para reconstruir casos de violação de direitos humanos, destruição ambiental e violência política. Seus estudos circulam tanto em relatórios e tribunais quanto em museus, como a reconstrução a partir de testemunhos do incêndio da Grenfell Tower, em Londres. Para a fundação Kiesler, o coletivo encarna a abertura e a interdisciplinaridade do arquiteto que dá nome ao prêmio.",
+  "leitura": "O prêmio confirma uma virada no campo: a arquitetura reconhecida não como edifício, mas como método de ler o espaço e produzir prova. Para arquitetos e curadores, é um sinal de que a fronteira entre projeto, pesquisa e exposição segue cada vez mais aberta.",
   "fontes": [
    [
+    "Goldsmiths, University of London",
+    "https://www.gold.ac.uk/news/2026/frederick-kiesler-prize/"
+   ],
+   [
     "Artdaily",
-    "https://artdaily.com/news/204188/Roy-Lichtenstein-s-unrealized-mural-comes-to-life-outside-Moynihan-Train-Hall"
+    "https://artdaily.com/news/204218/The-14th-Austrian-Frederick-Kiesler-Prize-for-Architecture-and-the-Arts-goes-to-Forensic-Architecture"
    ]
   ],
   "imagem": {
-   "url": "https://artdaily.cc/imagenes/2026/12/18/roy-2.jpg",
-   "credito": "Imagem: reprodução / Artdaily",
-   "alt": "Mural de Roy Lichtenstein montado com pontos adesivos diante do Moynihan Train Hall, em Nova York"
+   "url": "https://artdaily.cc/imagenes/2026/12/19/thefour-2.jpg",
+   "credito": "© Forensic Architecture, 2024 (via Artdaily)",
+   "alt": "The Grenfell Tower Fire: Situated Testimonies, investigação da Forensic Architecture"
   }
  },
  "leiloes": [
   {
-   "valor": "23",
-   "un": "mi",
-   "titulo": "Tesouros da A La Vieille Russie somam US$ 23 milhões e superam a estimativa na Sotheby's",
-   "texto": "A venda dos tesouros da A La Vieille Russie, tradicional antiquário nova-iorquino de arte russa, totalizou US$ 23 milhões na Sotheby's, acima da estimativa de US$ 14 milhões a US$ 20,5 milhões, com 91% dos lotes vendidos. O lote principal foi A Baía de Ialta, de Ivan Aivazovsky, a US$ 2 milhões, mais que o dobro da estimativa máxima. Uma caixa com pássaro autômato da Humbert & Golay fez US$ 1,6 milhão, e um modelo de pedras duras da Fabergé retratando a cantora cigana Varya Panina, US$ 1,5 milhão, abaixo do previsto.",
-   "fontes": [
-    [
-     "Artdaily",
-     "https://artdaily.com/news/204186/Sotheby-s-sale-of-treasures-from-A-La-Vieille-Russie-achieves--23-million--surpassing-high-estimate"
-    ]
-   ],
-   "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/18/sosale-2.jpg",
-    "credito": "Courtesy Sotheby's (via Artdaily)",
-    "alt": "Peças da venda A La Vieille Russie na Sotheby's"
-   }
-  },
-  {
-   "valor": "1,6",
+   "valor": "1,3",
    "un": "bi",
-   "titulo": "RM Sotheby's passa de US$ 1,6 bilhão e tem o melhor ano de sua história",
-   "texto": "A RM Sotheby's, braço de automóveis de coleção da Sotheby's, fechou 2026 com mais de US$ 1,6 bilhão em 31 leilões e vendas privadas, com 95% de lotes vendidos e mais de 85 recordes. O maior preço foi de um McLaren F1 GTR de 1996, a US$ 34,7 milhões, em Monterey; em Mônaco, uma Ferrari 250 GT SWB California Spider de 1961 bateu recorde mundial do modelo. O resultado reforça o automóvel como categoria de coleção ao lado da arte e do design.",
+   "titulo": "Phillips soma US$ 1,3 bilhão em 2026 e cresce 40% sobre o ano anterior",
+   "texto": "A Phillips fechou 2026 com US$ 1,3 bilhão em vendas globais, alta de 40% em relação a 2025. Os leilões passaram de US$ 1 bilhão, crescimento de 50%, e as vendas privadas somaram US$ 219 milhões. O lote mais caro do ano foi a escultura Tête, de Amedeo Modigliani, a US$ 44,63 milhões, acima da estimativa de US$ 28 milhões a US$ 35 milhões. A casa registrou ainda mais de 200 recordes em gravuras e edições e dois leilões de relógios acima de US$ 100 milhões, algo inédito no setor.",
    "fontes": [
     [
-     "Artdaily",
-     "https://artdaily.com/news/204194/RM-Sotheby-s-achieves-over--1-6-billion-in-total-sales--cementing-a-record-setting-year-"
+     "Phillips",
+     "https://www.phillips.com/article/phillips-2026-the-best-year-yet-auction-results"
     ]
    ],
    "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/18/rm-2.jpg",
-    "credito": "Courtesy RM Sotheby's (via Artdaily)",
-    "alt": "Ferrari 250 GT SWB California Spider de 1961, by Scaglietti, no leilão de Mônaco"
+    "url": "https://dist.phillips.com/website/uploads/articles/EOY-LEAD-0ab523c3-c871-4575-b61f-11de180ec7c2.jpg",
+    "credito": "Photo by On White Wall Studio / Phillips",
+    "alt": "Leilão noturno de arte moderna e contemporânea da Phillips em Nova York"
    }
   },
   {
-   "valor": "3,8",
-   "un": "mi",
-   "titulo": "Coleção de 320 garrafas de bourbon vai à Sotheby's estimada em até US$ 3,8 milhões",
-   "texto": "A Sotheby's leva a leilão em 23 de janeiro, no edifício Breuer, em Nova York, a coleção de whisky americano de William A. Richardson, de Las Vegas, com 320 garrafas estimadas entre US$ 2,7 milhões e US$ 3,8 milhões, a mais valiosa do gênero já oferecida. O destaque é um Old Rip Van Winkle engarrafado para o leilão dos mestres destiladores do Kentucky Bourbon Festival de 2007, estimado entre US$ 200 mil e US$ 300 mil.",
+   "valor": "2,4",
+   "un": "bi",
+   "titulo": "Semana de novembro em Nova York fez US$ 2,4 bilhões, 8% acima de 2025",
+   "texto": "Balanço do The Art Newspaper mostra que a temporada de novembro de Sotheby's, Christie's e Phillips em Nova York somou US$ 2,4 bilhões, cerca de 8% acima de 2025. Coleções de um único dono responderam por 27% do valor, e as garantias voltaram ao nível mais alto desde 2022. O topo foi Châtaigniers en fleurs, de Van Gogh, a US$ 190,4 milhões. Segundo a ArtTactic, as 108 obras revendidas na semana renderam em média 4,6% ao ano, retorno modesto diante da recente euforia do mercado de tecnologia.",
    "fontes": [
     [
-     "Artdaily",
-     "https://artdaily.com/news/204185/Sotheby-s-to-offer-the-most-valuable-collection-of-American-whiskey-ever-to-come-to-auction"
+     "The Art Newspaper",
+     "https://www.theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge"
     ]
    ],
    "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/18/sowine-2.jpg",
-    "credito": "Courtesy Sotheby's (via Artdaily)",
-    "alt": "Garrafas da coleção de whisky William A. Richardson"
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/c1f50b0ca62e282a88000016233733848eafd636-1772x1181.jpg?rect=0,60,1772,1063&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credito": "Richard Levine/Alamy Stock Photo (via The Art Newspaper)",
+    "alt": "Ilustração da reportagem do The Art Newspaper sobre mercado de arte e tecnologia"
+   }
+  },
+  {
+   "valor": "43,5",
+   "un": "mi",
+   "titulo": "Joias da Christie's fazem US$ 43,5 milhões, com turmalina Paraíba brasileira entre os destaques",
+   "texto": "O leilão Magnificent Jewels da Christie's em Nova York somou US$ 43,5 milhões, com 90% dos lotes vendidos e nove peças acima de US$ 1 milhão. O lote principal foi um anel com rubi birmanês sem tratamento, de 4,26 quilates, a US$ 1,86 milhão. Logo atrás veio um pendente da Tiffany & Co. com turmalina Paraíba brasileira de 6,49 quilates, arrematado por US$ 1,79 milhão.",
+   "fontes": [
+    [
+     "Artdaily",
+     "https://artdaily.com/news/203968/Christie-s-New-York-Magnificent-Jewels-auction-achieves--43-5-million"
+    ]
+   ],
+   "imagem": {
+    "url": "https://artdaily.cc/imagenes/2026/12/10/chriny-2.jpg",
+    "credito": "Imagem: reprodução / Artdaily",
+    "alt": "Pendente da Tiffany & Co. com turmalina Paraíba brasileira e diamantes"
    }
   }
  ],
  "brasil": [
   {
-   "tag": "Calendário 2027",
-   "titulo": "Lorenzato na Pinacoteca, Van Gogh no MASP e a volta da galeria de Cildo no Inhotim",
-   "texto": "O calendário de 2027 já tem âncoras definidas. A Pinacoteca de São Paulo abre em 6 de março uma mostra do mineiro Amadeo Luciano Lorenzato, até 1º de agosto, e programa retrospectiva de Keith Haring. O MASP dedica o ano a histórias da loucura e do delírio, com Van Gogh delirante de 2 de julho a 3 de outubro e a Coleção Prinzhorn em dezembro. No Inhotim, a galeria Cildo Meireles reabre em abril. O IMS Paulista começa em 23 de janeiro com as fotografias amazônicas de Albert Frisch e terá Geraldo de Barros e Eustáquio Neves.",
+   "tag": "Brasil no mundo",
+   "titulo": "Heitor dos Prazeres em Nova York é a segunda melhor exposição do ano para Jerry Saltz",
+   "texto": "O crítico Jerry Saltz, da revista New York, elegeu Abundant Existence, na Andrew Kreps Gallery, a segunda melhor exposição de 2026 na cidade. Primeira individual do carioca Heitor dos Prazeres (1898-1966) em Nova York, a mostra reuniu pinturas feitas entre 1944 e 1966, com as cenas de samba, frevo e vida popular que fizeram dele um dos nomes centrais da arte brasileira do século 20. A exposição ficou em cartaz até sábado, 19.",
    "fontes": [
     [
      "Das Artes",
-     "https://dasartes.com.br/de-arte-a-z/descubra-as-exposicoes-ja-confirmadas-em-2027/"
+     "https://dasartes.com.br/de-arte-a-z/exposicao-de-heitor-dos-prazeres-e-eleita-a-segunda-melhor-do-ano-em-nova-york/"
     ]
    ],
    "imagem": {
-    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/18150823/cildo-meireles_desvio-001_pedro_motta.png-300x201.jpg",
-    "credito": "Foto: Pedro Motta (via Das Artes)",
-    "alt": "Desvio para o vermelho, de Cildo Meireles, no Inhotim"
+    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/15091628/Heitor-dos-Prazeres.-Frevo.-Sergio-Guerini-scaled-e1797337328402.jpg",
+    "credito": "Foto: Sergio Guerini (via Das Artes)",
+    "alt": "Frevo, pintura de Heitor dos Prazeres"
    }
   },
   {
-   "tag": "Design",
-   "titulo": "Gaetano Pesce ganha no MON sua primeira individual no Brasil",
-   "texto": "O Museu Oscar Niemeyer, em Curitiba, abriu na quinta, 17, La donna, la diversità, il tempo, primeira individual no país do designer e arquiteto italiano Gaetano Pesce, morto em 2024. São mais de 50 peças, entre mobiliário, esculturas, tapeçarias e maquetes, em uma exposição concebida pelo próprio Pesce em 2023, com cocuradoria de Consuelo Cornelsen e da fundação que leva seu nome. Ingressos a R$ 36, com entrada gratuita às quartas e no último domingo do mês.",
+   "tag": "Belo Horizonte",
+   "titulo": "Centro Cultural UFMG abre mostra sobre a arte como campo de pesquisa",
+   "texto": "Aberta na sexta, 18, na Grande Galeria do Centro Cultural UFMG, Práticas Investigativas em Arte reúne 24 artistas, entre eles Laura Belém, Marcelo Figueiredo e Rita Clemente, além do convidado alemão Lukas Kühne, com curadoria de Fabrício Fernandino e Rita Lages. A mostra trata a produção artística como forma de conhecimento. Fica até 24 de janeiro, de terça a sexta das 9h às 20h e nos fins de semana das 9h às 17h, com entrada gratuita.",
    "fontes": [
     [
-     "Das Artes",
-     "https://dasartes.com.br/de-arte-a-z/mon-recebe-primeira-individual-de-gaetano-pesce-no-brasil/"
+     "UFMG",
+     "https://www.ufmg.br/centrocultural/praticas-investigativas-em-arte-apresenta-a-producao-artistica-como-campo-de-conhecimento/"
     ]
    ],
    "imagem": {
-    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/15092902/link-300x200.jpeg",
-    "credito": "Foto: Fundação Gaetano Pesce (via Das Artes)",
-    "alt": "Tavolo Uomo Rinato, de Gaetano Pesce"
+    "url": "https://www.ufmg.br/centrocultural/wp-content/uploads/2026/12/yurika-1.png",
+    "credito": "Imagem: reprodução / Centro Cultural UFMG",
+    "alt": "Obra de Yurika Morais na mostra Práticas Investigativas em Arte"
+   }
+  },
+  {
+   "tag": "Rio de Janeiro",
+   "titulo": "Plataforma Afrikanizm estreia no Brasil com arte angolana e brasileira no Centro do Rio",
+   "texto": "A plataforma de arte africana Afrikanizm, fundada por João Boavida, inaugurou sua primeira mostra no país no Consulado-Geral de Angola, na avenida Rio Branco. São cerca de 23 artistas de Angola, do Brasil e da diáspora, como Francisco Vidal, Robinho Santana e Adriano Chandama, em cartaz até 31 de março.",
+   "fontes": [
+    [
+     "Das Artes",
+     "https://dasartes.com.br/de-arte-a-z/plataforma-de-arte-africana-afrikanizm-chega-ao-brasil-com-exposicao-no-rio-de-janeiro/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/08103727/link-2-e1796737095285.jpeg",
+    "credito": "Foto: reprodução (via Das Artes)",
+    "alt": "Kaela, obra de Adriano Chandama"
    }
   },
   {
@@ -119,48 +139,28 @@
     "credito": "Foto: Yuji Kodato",
     "alt": "Jardins e obras do Inhotim, em Brumadinho"
    }
-  },
-  {
-   "tag": "Belo Horizonte",
-   "titulo": "Museus de BH seguem com Markito, presépio colaborativo e geometria nas férias",
-   "texto": "Quem fica em Belo Horizonte nas festas tem programação gratuita. O Museu da Moda apresenta Markito: Cintilações da Noite, sobre o estilista mineiro, dentro dos dez anos da instituição. A Casa Fiat de Cultura mantém o 12º Presépio Colaborativo até 10 de janeiro e A construção da forma, com obras da Pinacoteca de São Paulo e do Museu da Casa Brasileira, até 31 de janeiro. No CCBB BH, Viva Mauricio segue até 5 de fevereiro.",
-   "fontes": [
-    [
-     "Brasil de Fato",
-     "https://www.brasildefato.com.br/2026/12/09/museus-de-bh-tem-oficinas-exposicoes-e-atividades-gratuitas-na-programacao-de-dezembro/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/imgi12natal-d2499544.webp",
-    "credito": "Foto: Reprodução/redes sociais (via Brasil de Fato)",
-    "alt": "Decoração de luzes de Natal na Praça da Liberdade, em Belo Horizonte"
-   }
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Pintura",
-  "titulo": "René Magritte, A traição das imagens (Isto não é um cachimbo)",
-  "ano": "1929",
-  "texto": "Com o anúncio de Magritte. Cut out. Paste., que o Grimaldi Forum, em Mônaco, abre em 3 de julho com mais de cem obras do belga, vale voltar à tela que resume seu pensamento. Sobre fundo neutro, um cachimbo pintado com clareza de anúncio publicitário e, abaixo, em letra escolar, a frase que o nega. Magritte lembrava que não se pode encher de fumo uma imagem: o quadro é representação, não a coisa. A pintura, de cerca de 60 por 81 centímetros, pertence ao LACMA, em Los Angeles, desde 1978. Para fotógrafos e designers, segue como a lição mais curta sobre a distância entre imagem, objeto e legenda.",
+  "k": "Referência do dia · Arquitetura",
+  "titulo": "Frederick Kiesler, Endless House",
+  "ano": "1947-1960",
+  "texto": "O prêmio dado à Forensic Architecture leva o nome do arquiteto, cenógrafo e artista austro-americano Frederick Kiesler (1890-1965), e a Endless House é a melhor porta de entrada para seu pensamento. Por mais de uma década ele desenhou uma casa sem ângulos retos nem divisões fixas, feita de cascas contínuas em que piso, parede e teto se fundem, ideia que chamou de arquitetura correalista, atenta ao corpo e ao movimento de quem habita. A casa nunca foi construída, mas maquetes e desenhos foram mostrados pelo MoMA em 1960 e hoje fazem parte de seu acervo, como esta perspectiva preliminar a nanquim. Para arquitetos e designers de interiores, segue como referência de espaço pensado como fluxo, e não como soma de cômodos.",
   "fontes": [
    [
-    "LACMA",
-    "https://collections.lacma.org/node/239578"
-   ],
-   [
-    "Artdaily",
-    "https://artdaily.com/news/204196/Grimaldi-Forum-Monaco-to-stage-major-summer-show-on-Ren--Magritte-and-collage"
+    "MoMA",
+    "https://www.moma.org/collection/works/192892"
    ]
   ],
   "imagem": {
-   "url": "https://collections-images.lacma.org/images/31931/31931-1-primary.webp",
-   "credito": "Photo © Museum Associates/LACMA; © C. Herscovici/Artists Rights Society (ARS), New York",
-   "alt": "A traição das imagens, de René Magritte: um cachimbo pintado sobre a frase Ceci n'est pas une pipe"
+   "url": "https://www.moma.org/media/W1siZiIsIjU2Mzg4OSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=b48e7e47856661b4",
+   "credito": "Imagem: reprodução / The Museum of Modern Art, Nova York",
+   "alt": "Endless House Project, perspectiva preliminar de Frederick Kiesler, nanquim sobre papel"
   }
  },
  "fotografia": {
-  "titulo": "FotoRio 2026 reúne 12 exposições de fotografia no centro do Rio até fevereiro",
-  "texto": "O FotoRio 2026 ocupa o Centro Cultural Justiça Federal, na Cinelândia, com 12 das 15 exposições do festival, em cartaz até 14 de fevereiro, de terça a domingo, das 11h às 19h, com entrada gratuita. Entre os destaques estão M'kumba, de Gui Christ, sobre as religiões de matriz africana; Terra Vermelha, do italiano Tommaso Protti, sobre a Amazônia; Querido Pai, de Danilo Zocatelli; e Bruxas Carobnice, com seis fotógrafos eslovenos, sob curadoria de Ângela Berlinde. Em São Paulo, o MIS mantém até 31 de janeiro Tudo que paira, de Josias Teófilo, sobre Recife e o barroco.",
+  "titulo": "Rudi Meisel leva a vida cotidiana das duas Alemanhas ao Fotomuseum de Maastricht",
+  "texto": "O Fotomuseum aan het Vrijthof, em Maastricht, apresenta de 10 de fevereiro a 5 de setembro de 2027 ALLTAG, primeira exposição na Holanda do fotógrafo documental alemão Rudi Meisel, nascido em 1949. São 75 fotografias em preto e branco feitas entre 1977 e 1987 nas ruas, lojas, cafés, estações e mercados da Alemanha Oriental e Ocidental, ainda divididas. As imagens são compostas, mas não encenadas, e se detêm em pequenos momentos do dia a dia. A curadoria é da galerista Bene Taschen, de Colônia. Cofundador da agência VISUM em 1975, Meisel terá a obra completa preservada pela Deutsche Fotothek, em Dresden.",
   "prazos": [
    [
     "Oppo Photography Awards",
@@ -185,27 +185,17 @@
   ],
   "fontes": [
    [
-    "Das Artes",
-    "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
-   ],
-   [
-    "MIS",
-    "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/"
+    "Artdaily",
+    "https://artdaily.com/news/204222/Fotomuseum-in-Maastricht-presents-ALLTAG-by-Rudi-Meisel-"
    ]
   ],
   "imagem": {
-   "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/11/26094140/Mkumba_001-scaled-e1795696946861-300x237.jpg",
-   "credito": "Foto: Gui Christ",
-   "alt": "A verdadeira imagem de Yemanjá, Salvador, 2023, da série M'kumba, de Gui Christ"
+   "url": "https://artdaily.cc/imagenes/2026/12/19/foto-2.jpg",
+   "credito": "Foto: Rudi Meisel (via Artdaily)",
+   "alt": "Zollikoferstraße, Volkmarsdorf, Leipzig, 1984, de Rudi Meisel"
   }
  },
  "agenda": [
-  [
-   "2026-12-20",
-   "World Press Photo 2026",
-   "Último dia na CAIXA Cultural Curitiba",
-   "https://www.wherecuritiba.com.br/exposicao-internacional-de-fotojornalismo-world-press-photo-2026/"
-  ],
   [
    "2026-12-22",
    "Picasso, a construção de um gênio",
@@ -231,22 +221,28 @@
    "https://artdaily.com/news/204169/Christie-s-New-York-presents-In-a-Modernist-Light--Masterworks-of-Photography"
   ],
   [
+   "2027-01-24",
+   "Práticas Investigativas em Arte",
+   "Último dia no Centro Cultural UFMG, BH",
+   "https://www.ufmg.br/centrocultural/praticas-investigativas-em-arte-apresenta-a-producao-artistica-como-campo-de-conhecimento/"
+  ],
+  [
    "2027-01-31",
    "A construção da forma",
    "Último dia na Casa Fiat de Cultura, BH",
    "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
   ],
   [
-   "2027-01-31",
-   "Tudo que paira · Josias Teófilo",
-   "Último dia no MIS São Paulo",
-   "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/"
-  ],
-  [
    "2027-02-05",
    "Viva Mauricio",
    "Último dia no CCBB BH",
    "https://www.revistaencontro.com.br/canal/atualidades/2026/12/exposicao-de-mauricio-de-sousa-no-ccbb-bh-tera-palestras-gratuitas.html"
+  ],
+  [
+   "2027-02-10",
+   "ALLTAG · Rudi Meisel",
+   "Abertura no Fotomuseum aan het Vrijthof, Maastricht",
+   "https://artdaily.com/news/204222/Fotomuseum-in-Maastricht-presents-ALLTAG-by-Rudi-Meisel-"
   ],
   [
    "2027-02-14",
