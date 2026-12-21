@@ -1,127 +1,123 @@
 {
- "data": "2026-12-20",
- "numero": 20,
+ "data": "2026-12-21",
+ "numero": 21,
  "destaque": {
-  "kicker": "Arquitetura · Prêmio",
-  "titulo": "Forensic Architecture recebe o Prêmio Frederick Kiesler, de 55 mil euros",
-  "texto": "A agência Forensic Architecture, criada em 2010 na Goldsmiths, Universidade de Londres, e dirigida pelo arquiteto Eyal Weizman, é a vencedora da 14ª edição do Prêmio Austríaco Frederick Kiesler de Arquitetura e Artes, um dos mais bem dotados da área, com 55 mil euros. O júri, presidido pela arquiteta dinamarquesa Dorte Mandrup e formado por Antón García-Abril, Nikolaus Hirsch, Goshka Macuga e Peter Sandbichler, destacou o que chamou de redefinição visionária do que a arquitetura pode ser. O grupo usa análise espacial, modelagem digital, investigação em fontes abertas e depoimentos de testemunhas para reconstruir casos de violação de direitos humanos, destruição ambiental e violência política. Seus estudos circulam tanto em relatórios e tribunais quanto em museus, como a reconstrução a partir de testemunhos do incêndio da Grenfell Tower, em Londres. Para a fundação Kiesler, o coletivo encarna a abertura e a interdisciplinaridade do arquiteto que dá nome ao prêmio.",
-  "leitura": "O prêmio confirma uma virada no campo: a arquitetura reconhecida não como edifício, mas como método de ler o espaço e produzir prova. Para arquitetos e curadores, é um sinal de que a fronteira entre projeto, pesquisa e exposição segue cada vez mais aberta.",
+  "kicker": "Fotografia · Descoberta",
+  "titulo": "Foto inédita mostra artistas reunidos em Auvers no dia do enterro de Van Gogh",
+  "texto": "Uma fotografia guardada sem identificação no arquivo da Biblioteca da Universidade de Basileia mostra nove artistas, a maioria americanos, descansando na grama com uma garrafa em Auvers-sur-Oise em 30 de julho de 1890, dia do enterro de Vincent van Gogh, que havia atirado em si mesmo três dias antes. A arquivista Tamara Rodel procurou Teio Meedendorp, pesquisador do Museu Van Gogh, que identificou seis dos retratados, entre eles Robert John Wickenden, até agora o único do grupo citado na literatura como presente ao funeral, o escultor Cyrus Edwin Dallin e a pintora suíça Ida Reinhart. Como se estimava que a cerimônia tivesse cerca de 20 pessoas, a imagem sugere uma presença maior de colegas. Meedendorp acredita que o grupo estava no jardim do pintor Charles Sprague Pearce, na rua du Montcel, 34. A foto passou do espólio de Reinhart a um editor suíço e ao historiador Werner Weisbach, cujo acervo foi doado à biblioteca em 2011. O estudo sai na próxima edição da revista acadêmica Simiolus, prevista para o fim deste mês.",
+  "leitura": "Mais que uma curiosidade, a imagem desloca a ideia de um Van Gogh isolado até o fim: havia uma comunidade de artistas em Auvers naquele dia. Para fotógrafos e colecionadores, é também um lembrete do valor documental de acervos ainda não catalogados.",
   "fontes": [
    [
-    "Goldsmiths, University of London",
-    "https://www.gold.ac.uk/news/2026/frederick-kiesler-prize/"
-   ],
-   [
-    "Artdaily",
-    "https://artdaily.com/news/204218/The-14th-Austrian-Frederick-Kiesler-Prize-for-Architecture-and-the-Arts-goes-to-Forensic-Architecture"
+    "The Art Newspaper",
+    "https://www.theartnewspaper.com/2026/12/18/exclusive-extraordinary-photograph-taken-just-after-van-goghs-funeral-1890"
    ]
   ],
   "imagem": {
-   "url": "https://artdaily.cc/imagenes/2026/12/19/thefour-2.jpg",
-   "credito": "© Forensic Architecture, 2024 (via Artdaily)",
-   "alt": "The Grenfell Tower Fire: Situated Testimonies, investigação da Forensic Architecture"
+   "url": "https://cdn.sanity.io/images/cxgd3urn/production/779d756b0b81dc59fee50e42c936c23b824f1e3f-1098x960.tif?rect=0,47,1098,659&w=1200&h=720&q=85&fit=crop&auto=format",
+   "credito": "University of Basel Library (inv. NL91, b.v.d. 78) (via The Art Newspaper)",
+   "alt": "Fotografia de grupo de artistas em Auvers-sur-Oise, 30 de julho de 1890"
   }
  },
  "leiloes": [
   {
-   "valor": "1,3",
-   "un": "bi",
-   "titulo": "Phillips soma US$ 1,3 bilhão em 2026 e cresce 40% sobre o ano anterior",
-   "texto": "A Phillips fechou 2026 com US$ 1,3 bilhão em vendas globais, alta de 40% em relação a 2025. Os leilões passaram de US$ 1 bilhão, crescimento de 50%, e as vendas privadas somaram US$ 219 milhões. O lote mais caro do ano foi a escultura Tête, de Amedeo Modigliani, a US$ 44,63 milhões, acima da estimativa de US$ 28 milhões a US$ 35 milhões. A casa registrou ainda mais de 200 recordes em gravuras e edições e dois leilões de relógios acima de US$ 100 milhões, algo inédito no setor.",
-   "fontes": [
-    [
-     "Phillips",
-     "https://www.phillips.com/article/phillips-2026-the-best-year-yet-auction-results"
-    ]
-   ],
-   "imagem": {
-    "url": "https://dist.phillips.com/website/uploads/articles/EOY-LEAD-0ab523c3-c871-4575-b61f-11de180ec7c2.jpg",
-    "credito": "Photo by On White Wall Studio / Phillips",
-    "alt": "Leilão noturno de arte moderna e contemporânea da Phillips em Nova York"
-   }
-  },
-  {
-   "valor": "2,4",
-   "un": "bi",
-   "titulo": "Semana de novembro em Nova York fez US$ 2,4 bilhões, 8% acima de 2025",
-   "texto": "Balanço do The Art Newspaper mostra que a temporada de novembro de Sotheby's, Christie's e Phillips em Nova York somou US$ 2,4 bilhões, cerca de 8% acima de 2025. Coleções de um único dono responderam por 27% do valor, e as garantias voltaram ao nível mais alto desde 2022. O topo foi Châtaigniers en fleurs, de Van Gogh, a US$ 190,4 milhões. Segundo a ArtTactic, as 108 obras revendidas na semana renderam em média 4,6% ao ano, retorno modesto diante da recente euforia do mercado de tecnologia.",
-   "fontes": [
-    [
-     "The Art Newspaper",
-     "https://www.theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge"
-    ]
-   ],
-   "imagem": {
-    "url": "https://cdn.sanity.io/images/cxgd3urn/production/c1f50b0ca62e282a88000016233733848eafd636-1772x1181.jpg?rect=0,60,1772,1063&w=1200&h=720&q=85&fit=crop&auto=format",
-    "credito": "Richard Levine/Alamy Stock Photo (via The Art Newspaper)",
-    "alt": "Ilustração da reportagem do The Art Newspaper sobre mercado de arte e tecnologia"
-   }
-  },
-  {
-   "valor": "43,5",
+   "valor": "88,8",
    "un": "mi",
-   "titulo": "Joias da Christie's fazem US$ 43,5 milhões, com turmalina Paraíba brasileira entre os destaques",
-   "texto": "O leilão Magnificent Jewels da Christie's em Nova York somou US$ 43,5 milhões, com 90% dos lotes vendidos e nove peças acima de US$ 1 milhão. O lote principal foi um anel com rubi birmanês sem tratamento, de 4,26 quilates, a US$ 1,86 milhão. Logo atrás veio um pendente da Tiffany & Co. com turmalina Paraíba brasileira de 6,49 quilates, arrematado por US$ 1,79 milhão.",
+   "titulo": "Semana de luxo da Christie's em Nova York soma US$ 88,8 milhões, 18% acima de 2025",
+   "texto": "As seis vendas ao vivo e online da Luxury Week da Christie's em Nova York, entre 24 de novembro e 11 de dezembro, somaram US$ 88,8 milhões, alta de 18% sobre o ano anterior e 158% da estimativa mínima combinada. O leilão Important Watches fez US$ 29,4 milhões, com todos os lotes vendidos, o maior total de relógios da casa na cidade. O destaque foi um Patek Philippe Dual-Time ref. 3452/1, peça única de cerca de 1961 com mostrador de Louis Cottier, vendido por US$ 5,18 milhões, ante estimativa de até US$ 1,6 milhão. Novos compradores responderam por 27% dos participantes.",
    "fontes": [
     [
-     "Artdaily",
-     "https://artdaily.com/news/203968/Christie-s-New-York-Magnificent-Jewels-auction-achieves--43-5-million"
+     "Haute Time",
+     "https://hautetime.com/christies-new-york-luxury-week-2026"
     ]
    ],
    "imagem": {
-    "url": "https://artdaily.cc/imagenes/2026/12/10/chriny-2.jpg",
-    "credito": "Imagem: reprodução / Artdaily",
-    "alt": "Pendente da Tiffany & Co. com turmalina Paraíba brasileira e diamantes"
+    "url": "https://www.hautetime.com/wp-content/uploads/2026/12/18104221/christies-new-york-luxury-week-2026-patek-philippe-dual-time-3452-1-lead.webp",
+    "credito": "Courtesy of Christie's (via Haute Time)",
+    "alt": "Relógio Patek Philippe Dual-Time ref. 3452/1"
+   }
+  },
+  {
+   "valor": "50,1",
+   "un": "mi",
+   "titulo": "Sotheby's revê os recordes de 2026, do T. rex Gus ao torso romano de US$ 34 milhões",
+   "texto": "Em balanço editorial publicado no dia 18, a Sotheby's reuniu os lances mais marcantes do ano. Além dos US$ 190,4 milhões de Châtaigniers en fleurs, de Van Gogh, a lista inclui o esqueleto de tiranossauro Gus, vendido em julho por US$ 50,1 milhões após dez minutos de disputa, o nanotiranossauro Jodi, a US$ 47,3 milhões, um torso romano em mármore de um imperador júlio-claudiano, a US$ 34 milhões, e o conjunto de 15 espelhos de Claude Lalanne da coleção Gunzburg, a US$ 33,5 milhões. Em Paris, Iris, de Monet, chegou a 50 milhões de euros.",
+   "fontes": [
+    [
+     "Sotheby's",
+     "https://www.sothebys.com/en/articles/editorial-the-most-thrilling-auction-records-set-in-2026"
+    ]
+   ],
+   "imagem": {
+    "url": "https://sothebys-com.brightspotcdn.com/9e/22/eb7345b74a75ae47687a2d3016be/sothebys2026-1118-191649-0961-alive.jpg",
+    "credito": "Imagem: reprodução / Sotheby's",
+    "alt": "Sala de leilões da Sotheby's em Nova York"
+   }
+  },
+  {
+   "valor": "30,4",
+   "un": "mi",
+   "titulo": "Moedas e cédulas da Heritage somam US$ 30,4 milhões em Hong Kong",
+   "texto": "Os leilões de moedas mundiais e antigas e de papel-moeda da Heritage Auctions em Hong Kong, realizados entre 5 e 8 de dezembro, somaram US$ 30,4 milhões. A sessão de moedas respondeu por US$ 25,25 milhões e a de cédulas por US$ 5,19 milhões. O lote principal foi um dólar Ben Sheng de Hupeh, de 1894, em estado de cunhagem, da coleção da família Peh, arrematado por US$ 1,89 milhão.",
+   "fontes": [
+    [
+     "Artdaily (via NewsBreak)",
+     "https://www.newsbreak.com/news/5066776923932-heritage-hkinf-numismatic-auctions-top-30-4-million"
+    ]
+   ],
+   "imagem": {
+    "url": "https://img.particlenews.com/img/id/4RiBHY_1I2OfCKc00",
+    "credito": "Imagem: reprodução / Artdaily (via NewsBreak)",
+    "alt": "Moeda chinesa vendida pela Heritage Auctions em Hong Kong"
    }
   }
  ],
  "brasil": [
   {
-   "tag": "Brasil no mundo",
-   "titulo": "Heitor dos Prazeres em Nova York é a segunda melhor exposição do ano para Jerry Saltz",
-   "texto": "O crítico Jerry Saltz, da revista New York, elegeu Abundant Existence, na Andrew Kreps Gallery, a segunda melhor exposição de 2026 na cidade. Primeira individual do carioca Heitor dos Prazeres (1898-1966) em Nova York, a mostra reuniu pinturas feitas entre 1944 e 1966, com as cenas de samba, frevo e vida popular que fizeram dele um dos nomes centrais da arte brasileira do século 20. A exposição ficou em cartaz até sábado, 19.",
+   "tag": "Belo Horizonte",
+   "titulo": "Museu Inimá de Paula reúne Tomie Ohtake e Luiz Zerbini em grandes formatos",
+   "texto": "Em cartaz até 24 de janeiro no Museu Inimá de Paula, na rua da Bahia, Arte em Grandes Formatos junta telas de escala monumental de Tomie Ohtake, Luiz Zerbini, Lauren Quin e Aislan Pankararu, com destaque para uma pintura de 2,80 metros de Tomie. A coordenação é de Vitor Camarano. O museu mantém ainda as mostras de José Adario e Aldir Mendes. Entrada gratuita, de terça a sábado das 10h às 18h30 (quinta das 12h às 20h30) e aos domingos das 10h às 16h30.",
    "fontes": [
     [
-     "Das Artes",
-     "https://dasartes.com.br/de-arte-a-z/exposicao-de-heitor-dos-prazeres-e-eleita-a-segunda-melhor-do-ano-em-nova-york/"
+     "Itatiaia",
+     "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
     ]
    ],
    "imagem": {
-    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/15091628/Heitor-dos-Prazeres.-Frevo.-Sergio-Guerini-scaled-e1797337328402.jpg",
-    "credito": "Foto: Sergio Guerini (via Das Artes)",
-    "alt": "Frevo, pintura de Heitor dos Prazeres"
+    "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+    "credito": "Foto: Vitor Camarano/Museu Inimá de Paula (via Itatiaia)",
+    "alt": "Sala da mostra Arte em Grandes Formatos no Museu Inimá de Paula"
+   }
+  },
+  {
+   "tag": "Curitiba",
+   "titulo": "MON mostra mais de 160 peças art déco da coleção de Dino Menasche",
+   "texto": "O Museu Oscar Niemeyer apresenta na Sala 2 Art déco na coleção Menasche, com mais de 160 peças reunidas ao longo de 40 anos pelo colecionador carioca Dino Menasche. Há cerâmica, vidro e metal esmaltado de ateliês europeus, com nomes como Lalique, Gio Ponti e Camille Fauré, além de desenhos de J. Carlos e peças neomarajoaras da Cerâmica Itaipava. A curadoria é de Paulo César Garcez Marins.",
+   "fontes": [
+    [
+     "Agência Estadual de Notícias do Paraná",
+     "https://www.parana.pr.gov.br/aen/Noticia/MON-realiza-exposicao-Art-deco-na-colecao-Menasche-com-mais-de-160-pecas"
+    ]
+   ],
+   "imagem": {
+    "url": "https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/styles/share/public/imagem/2026-12/foto_leonardo_finotti.jpg?itok=aHvUzLcs",
+    "credito": "Foto: Leonardo Finotti/MON",
+    "alt": "Museu Oscar Niemeyer, em Curitiba"
    }
   },
   {
    "tag": "Belo Horizonte",
-   "titulo": "Centro Cultural UFMG abre mostra sobre a arte como campo de pesquisa",
-   "texto": "Aberta na sexta, 18, na Grande Galeria do Centro Cultural UFMG, Práticas Investigativas em Arte reúne 24 artistas, entre eles Laura Belém, Marcelo Figueiredo e Rita Clemente, além do convidado alemão Lukas Kühne, com curadoria de Fabrício Fernandino e Rita Lages. A mostra trata a produção artística como forma de conhecimento. Fica até 24 de janeiro, de terça a sexta das 9h às 20h e nos fins de semana das 9h às 17h, com entrada gratuita.",
+   "titulo": "Museus do Centro de BH fecham 2026 com oficinas gratuitas e os 10 anos do Mumo",
+   "texto": "O Museu Histórico Abílio Barreto, o MIS BH e o Museu da Moda encerram o projeto Museus Centro com programação gratuita até 31 de dezembro. No Mumo, que completa dez anos com a mostra Markito, Cintilações da Noite, há oficina de colagem nesta terça, 22, das 19h às 21h. A programação completa está no Portal Belo Horizonte.",
    "fontes": [
     [
-     "UFMG",
-     "https://www.ufmg.br/centrocultural/praticas-investigativas-em-arte-apresenta-a-producao-artistica-como-campo-de-conhecimento/"
+     "Prefeitura de Belo Horizonte",
+     "https://prefeitura.pbh.gov.br/noticias/projeto-museus-centro-encerra-2026-com-programacao-especial-dezembro-sera-mes-de"
     ]
    ],
    "imagem": {
-    "url": "https://www.ufmg.br/centrocultural/wp-content/uploads/2026/12/yurika-1.png",
-    "credito": "Imagem: reprodução / Centro Cultural UFMG",
-    "alt": "Obra de Yurika Morais na mostra Práticas Investigativas em Arte"
-   }
-  },
-  {
-   "tag": "Rio de Janeiro",
-   "titulo": "Plataforma Afrikanizm estreia no Brasil com arte angolana e brasileira no Centro do Rio",
-   "texto": "A plataforma de arte africana Afrikanizm, fundada por João Boavida, inaugurou sua primeira mostra no país no Consulado-Geral de Angola, na avenida Rio Branco. São cerca de 23 artistas de Angola, do Brasil e da diáspora, como Francisco Vidal, Robinho Santana e Adriano Chandama, em cartaz até 31 de março.",
-   "fontes": [
-    [
-     "Das Artes",
-     "https://dasartes.com.br/de-arte-a-z/plataforma-de-arte-africana-afrikanizm-chega-ao-brasil-com-exposicao-no-rio-de-janeiro/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://dasartes-media.storage.googleapis.com/dasartes.com.br/wp-content/uploads/2026/12/08103727/link-2-e1796737095285.jpeg",
-    "credito": "Foto: reprodução (via Das Artes)",
-    "alt": "Kaela, obra de Adriano Chandama"
+    "url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/comunicacao/atividademhab-ft-daniel-moreira-1-1.jpg",
+    "credito": "Foto: Daniel Moreira (via Prefeitura de Belo Horizonte)",
+    "alt": "Atividade educativa no Museu Histórico Abílio Barreto"
    }
   },
   {
@@ -142,25 +138,25 @@
   }
  ],
  "referencia": {
-  "k": "Referência do dia · Arquitetura",
-  "titulo": "Frederick Kiesler, Endless House",
-  "ano": "1947-1960",
-  "texto": "O prêmio dado à Forensic Architecture leva o nome do arquiteto, cenógrafo e artista austro-americano Frederick Kiesler (1890-1965), e a Endless House é a melhor porta de entrada para seu pensamento. Por mais de uma década ele desenhou uma casa sem ângulos retos nem divisões fixas, feita de cascas contínuas em que piso, parede e teto se fundem, ideia que chamou de arquitetura correalista, atenta ao corpo e ao movimento de quem habita. A casa nunca foi construída, mas maquetes e desenhos foram mostrados pelo MoMA em 1960 e hoje fazem parte de seu acervo, como esta perspectiva preliminar a nanquim. Para arquitetos e designers de interiores, segue como referência de espaço pensado como fluxo, e não como soma de cômodos.",
+  "k": "Referência do dia · Pintura",
+  "titulo": "Vincent van Gogh, Campo de trigo sob nuvens de tempestade",
+  "ano": "1890",
+  "texto": "Pintada em Auvers-sur-Oise em julho de 1890, semanas antes da morte do artista e do enterro registrado na foto agora identificada, esta tela pertence à série de campos de trigo em formato alongado que Van Gogh fez nos arredores da vila. Uma faixa de verde e uma de céu carregado bastam para a composição. A obra está no Museu Van Gogh, em Amsterdã. Para fotógrafos de paisagem, é uma aula de horizonte baixo, formato panorâmico e economia de elementos.",
   "fontes": [
    [
-    "MoMA",
-    "https://www.moma.org/collection/works/192892"
+    "Van Gogh Museum",
+    "https://vangoghmuseum.nl/en/collection/s0106v1962"
    ]
   ],
   "imagem": {
-   "url": "https://www.moma.org/media/W1siZiIsIjU2Mzg4OSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=b48e7e47856661b4",
-   "credito": "Imagem: reprodução / The Museum of Modern Art, Nova York",
-   "alt": "Endless House Project, perspectiva preliminar de Frederick Kiesler, nanquim sobre papel"
+   "url": "https://iiif.micr.io/fhXoU/full/1280%2C/0/default.jpg",
+   "credito": "Imagem: reprodução / Van Gogh Museum, Amsterdã",
+   "alt": "Campo de trigo sob nuvens de tempestade, de Vincent van Gogh, 1890"
   }
  },
  "fotografia": {
-  "titulo": "Rudi Meisel leva a vida cotidiana das duas Alemanhas ao Fotomuseum de Maastricht",
-  "texto": "O Fotomuseum aan het Vrijthof, em Maastricht, apresenta de 10 de fevereiro a 5 de setembro de 2027 ALLTAG, primeira exposição na Holanda do fotógrafo documental alemão Rudi Meisel, nascido em 1949. São 75 fotografias em preto e branco feitas entre 1977 e 1987 nas ruas, lojas, cafés, estações e mercados da Alemanha Oriental e Ocidental, ainda divididas. As imagens são compostas, mas não encenadas, e se detêm em pequenos momentos do dia a dia. A curadoria é da galerista Bene Taschen, de Colônia. Cofundador da agência VISUM em 1975, Meisel terá a obra completa preservada pela Deutsche Fotothek, em Dresden.",
+  "titulo": "Josias Teófilo leva Recife, o barroco e a fé ao MIS em São Paulo",
+  "texto": "Sexta mostra do programa Nova Fotografia 2026 do Museu da Imagem e do Som, em São Paulo, Tudo que paira reúne imagens que o escritor, fotógrafo e cineasta pernambucano Josias Teófilo faz desde 2010, em digital e em filme, em formatos pequenos e médios. O museu descreve o conjunto como uma arqueologia íntima, que aproxima gestos, materiais e silêncios. Voltam ao longo da série o Recife natal, a arquitetura barroca, a religiosidade católica e o espaço urbano das cidades brasileiras. Fica até 31 de janeiro, com entrada gratuita, de terça a sexta das 10h às 19h, aos sábados até 20h e aos domingos e feriados até 18h.",
   "prazos": [
    [
     "Oppo Photography Awards",
@@ -185,14 +181,14 @@
   ],
   "fontes": [
    [
-    "Artdaily",
-    "https://artdaily.com/news/204222/Fotomuseum-in-Maastricht-presents-ALLTAG-by-Rudi-Meisel-"
+    "MIS São Paulo",
+    "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/"
    ]
   ],
   "imagem": {
-   "url": "https://artdaily.cc/imagenes/2026/12/19/foto-2.jpg",
-   "credito": "Foto: Rudi Meisel (via Artdaily)",
-   "alt": "Zollikoferstraße, Volkmarsdorf, Leipzig, 1984, de Rudi Meisel"
+   "url": "https://mis-sp.org.br/wp-content/uploads/2026/11/7082211463_5f0c6e16e8_o.jpg",
+   "credito": "Imagem: reprodução / MIS São Paulo",
+   "alt": "Fotografia de Josias Teófilo na mostra Tudo que paira"
   }
  },
  "agenda": [
@@ -227,10 +223,22 @@
    "https://www.ufmg.br/centrocultural/praticas-investigativas-em-arte-apresenta-a-producao-artistica-como-campo-de-conhecimento/"
   ],
   [
+   "2027-01-24",
+   "Arte em Grandes Formatos",
+   "Último dia no Museu Inimá de Paula, BH",
+   "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+  ],
+  [
    "2027-01-31",
    "A construção da forma",
    "Último dia na Casa Fiat de Cultura, BH",
    "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
+  ],
+  [
+   "2027-01-31",
+   "Tudo que paira · Josias Teófilo",
+   "Último dia no MIS, São Paulo",
+   "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/"
   ],
   [
    "2027-02-05",
@@ -243,18 +251,6 @@
    "ALLTAG · Rudi Meisel",
    "Abertura no Fotomuseum aan het Vrijthof, Maastricht",
    "https://artdaily.com/news/204222/Fotomuseum-in-Maastricht-presents-ALLTAG-by-Rudi-Meisel-"
-  ],
-  [
-   "2027-02-14",
-   "FotoRio 2026",
-   "Último dia no Centro Cultural Justiça Federal, Rio",
-   "https://dasartes.com.br/de-arte-a-z/fotorio-2026-reune-15-exposicoes-dedicadas-a-fotografia-contemporanea/"
-  ],
-  [
-   "2027-03-03",
-   "ARCOmadrid 2027",
-   "Abertura da feira no IFEMA, Madri",
-   "https://www.ifema.es/en/arco/press-releases/general-program-selected-galleries-2027"
   ]
  ]
 }
