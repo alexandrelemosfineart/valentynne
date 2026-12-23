@@ -1,107 +1,123 @@
 {
- "data": "2026-12-22",
- "numero": 22,
+ "data": "2026-12-23",
+ "numero": 23,
  "destaque": {
-  "kicker": "Arquitetura e design · Balanço do ano",
-  "titulo": "Dezeen elege as dez melhores exposições de arquitetura e design de 2026",
-  "texto": "Em lista publicada no dia 21, a revista britânica Dezeen reuniu as dez exposições de arquitetura e design que mais marcaram 2026. A seleção vai da pesquisa aplicada, com os 29 projetos sobre habitação sustentável, conservação e ofícios tradicionais da Academia Real Dinamarquesa, em Copenhague, e a investigação do escritório dRMM sobre construção com madeira de florestas britânicas, no V&A, em Londres, até a arquitetura de cuidado dos centros Maggie's, no V&A Dundee. Há espaço para monografias, como a retrospectiva de Denise Scott Brown na Espanha, com mais de cem objetos, e a mostra de Aino e Alvar Aalto no museu Vandalorum, na Suécia, com mais de 300 peças feitas entre o fim dos anos 1920 e meados dos 1960, vindas da coleção de Pertti Männistö. Completam a lista Simone Brewster no Design Museum, Personal Structures na Bienal de Veneza, Ai Weiwei em Manchester, Architects of Liberation, sobre a arquitetura da África Ocidental entre os anos 1950 e 1980, no MoMA, e Inner Child, sobre o lúdico no design, no Artipelag, perto de Estocolmo.",
-  "leitura": "Para quem projeta, a lista vale como roteiro de viagem: quatro mostras seguem abertas, a do MoMA até 2 de janeiro, Aalto até 24 de janeiro, Simone Brewster até 25 de janeiro e Inner Child até 11 de abril. O fio comum é a arquitetura como pesquisa e responsabilidade, mais do que como vitrine de formas.",
+  "kicker": "Mercado · Autenticidade",
+  "titulo": "Polícia apreende obras de mostra de Picasso na Bretanha em investigação europeia sobre falsificações",
+  "texto": "A exposição Pablo Picasso-Destins croisés, aberta de 13 de maio a 23 de novembro no castelo de Kérouzéré, em Sibiril, na Bretanha, teve suas peças recolhidas pela polícia. Segundo a Justiça belga, quase todas as 70 obras, entre elas 30 cerâmicas, seriam falsas. A mostra seguiria em fevereiro para o Museu de História e Arte de Durbuy, na Bélgica. Em 11 de dezembro, cerâmicas, desenhos, aquarelas e gravuras atribuídos a Joan Miró já haviam sido apreendidos no ArtHouse de Chaudfontaine, perto de Liège, e a mostra foi encerrada antes do previsto. No dia 18, a promotoria de Liège informou que entre 5.500 e 6.500 obras foram recolhidas em buscas feitas no início do mês em casas e depósitos na Bélgica. A investigação começou na Itália, em Reggio Calabria, onde os carabinieri apreenderam 133 obras atribuídas a Warhol, Haring e Banksy numa mostra de 2024, e hoje alcança Bélgica, França, Turquia e Espanha. O organizador apontado como principal suspeito morreu no oeste da França no início de dezembro; o castelo diz ter registrado queixa e colaborar com as autoridades.",
+  "leitura": "O caso é um alerta para quem compra e para quem expõe: exposições itinerantes em espaços sem tradição museológica, com obras de nomes muito conhecidos e sem procedência documentada, são o terreno preferido desse tipo de esquema. Para o colecionador, catálogo raisonné, certificado do comitê do artista e histórico de propriedade continuam sendo a única defesa séria.",
   "fontes": [
    [
-    "Dezeen",
-    "https://dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026"
+    "The Art Newspaper",
+    "https://www.theartnewspaper.com/2026/12/22/works-seized-from-picasso-exhibition-in-european-forgery-probe"
    ]
   ],
   "imagem": {
-   "url": "https://static-2026.dezeen.com/uploads/2026/07/Aino-Alvar-Aalto_dezeen_2364_col_0.jpg",
-   "credito": "Foto: Patrik Lindell (via Dezeen)",
-   "alt": "Cadeiras de Aino e Alvar Aalto na mostra do museu Vandalorum, na Suécia"
+   "url": "https://cdn.sanity.io/images/cxgd3urn/production/afda0f991ecf0315e614e4562cdc807d5bcdefa6-2968x1972.jpg?rect=0,96,2968,1781&w=1200&h=720&q=85&fit=crop&auto=format",
+   "credito": "© Rolf Krahl / CC BY 4.0 (via Wikimedia Commons / The Art Newspaper)",
+   "alt": "Castelo de Kérouzéré, em Sibiril, na Bretanha, sede da mostra de Picasso"
   }
  },
  "leiloes": [
   {
-   "valor": "7,2",
+   "valor": "9,82",
    "un": "mi",
-   "titulo": "Vestido preto de Diana sai por US$ 7,2 milhões na Sotheby's, 24 vezes a estimativa máxima",
-   "texto": "O vestido de seda preta que a princesa Diana usou em 1994, criado pela estilista grega Christina Stambolian e conhecido como revenge dress, foi vendido pela Sotheby's em Nova York por quase US$ 7,2 milhões com taxas, a partir de um lance de US$ 5,8 milhões. A estimativa era de US$ 150 mil a US$ 300 mil. Diana havia leiloado a peça em 1997, com outras roupas, para financiar instituições de combate à aids. A casa não divulgou o comprador.",
+   "titulo": "Estegossauro Rocky sai por US$ 9,82 milhões em leilão online da Joopiter",
+   "texto": "Rocky, esqueleto de estegossauro de cerca de 150 milhões de anos, 65% completo em volume de ossos, foi vendido em 16 de dezembro na plataforma online Joopiter. O último lance foi de US$ 8 milhões, que chega a US$ 9,82 milhões com a comissão do comprador. Escavado entre 2023 e 2025 na pedreira Bone Cabin, perto de Medicine Bow, no Wyoming, o fóssil havia sido avaliado em US$ 13,75 milhões em 2025. O comprador não foi divulgado.",
    "fontes": [
     [
-     "WBUR / AP",
-     "https://www.wbur.org/news/2026/12/09/princess-diana-revenge-dress-sold-auction"
+     "Cowboy State Daily",
+     "https://cowboystatedaily.com/2026/12/16/fever-pitch-bidding-for-wyoming-stegosaurus-ends-with-8-million-sale-at-auction/"
     ]
    ],
    "imagem": {
-    "url": "https://media.wbur.org/wp/2026/12/AP26336631364505-2048x1365.jpg",
-    "credito": "Seth Wenig/AP (via WBUR)",
-    "alt": "Vestido preto da princesa Diana exposto na Sotheby's, em Nova York"
+    "url": "https://cowboystatedaily.imgix.net/Stegosaurus-Rocky-updated-1x1-12.16.26.jpg?w=1200&q=75&auto=format%2Ccompress",
+    "credito": "Foto: Joopiter (via Cowboy State Daily)",
+    "alt": "Esqueleto do estegossauro Rocky"
    }
   },
   {
-   "valor": "128,9",
+   "valor": "3,55",
    "un": "mi",
-   "titulo": "Pequena abstração de Hilma af Klint faz 128,9 milhões de coroas, recorde nórdico",
-   "texto": "Ser III No. 5, óleo e grafite de 1920 com apenas 38,5 por 29 centímetros, foi arrematado na Bukowskis, em Estocolmo, por 128,9 milhões de coroas suecas, cerca de 11,5 milhões de euros. A estimativa era de 6 a 8 milhões de coroas, ou seja, o preço final superou em mais de 16 vezes o teto. É a obra de arte mais cara já vendida em leilão nos países nórdicos e o novo recorde da artista, de quem só duas abstrações haviam ido a pregão, há mais de 30 anos.",
+   "titulo": "Oppenheimer faz € 3,55 milhões e lidera o inverno de leilões na Europa Central",
+   "texto": "Levantamento da revista alemã Monopol sobre os leilões de fim de ano na Alemanha, Áustria e Suíça aponta O Quarteto Hess, de Max Oppenheimer, de 1914, como o destaque: € 3,55 milhões no Dorotheum, em Viena, recorde do artista e o maior preço da Áustria em 2026. Gerhard Richter fez € 2,27 milhões na Grisebach, Peter Doig € 1,94 milhão na Ketterer, Kandinsky € 1,58 milhão na Karl & Faber e Personnages dans un escalier, de Léger, € 1,08 milhão na Lempertz, em Colônia. Já uma Antropometria de Yves Klein ficou abaixo da estimativa, com € 1,9 milhão.",
    "fontes": [
     [
-     "Finestre sull'Arte",
-     "https://www.finestresullarte.info/en/market/a-small-painting-by-hilma-af-klint-sold-for-11-5-million-euros-a-record-in-the-nordic-countries"
+     "Monopol",
+     "https://www.monopol-magazin.de/en/million-euro-paintings-auction-germany-austria-switzerland"
     ]
    ],
    "imagem": {
-    "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/hilma-af-klint-ser-iii-no-5-bukowskis-2.jpg",
-    "credito": "Moderna Museet, Estocolmo / Fundação Hilma af Klint (via Finestre sull'Arte)",
-    "alt": "Ser III No. 5, de Hilma af Klint, 1920"
+    "url": "https://www.monopol-magazin.de/sites/default/files/2026-11/Leger.jpg",
+    "credito": "Courtesy Lempertz, VG Bild-Kunst, Bonn 2026 (via Monopol)",
+    "alt": "Personnages dans un escalier, de Fernand Léger, 1914"
    }
   },
   {
-   "valor": "370,9",
+   "valor": "24,6",
    "un": "mi",
-   "titulo": "Cerâmicas de Rosanjin somam 370,9 milhões de ienes em leilão da Shinwa, em Tóquio",
-   "texto": "O leilão especial dedicado a Kitaoji Rosanjin, ceramista, calígrafo e gastrônomo japonês, realizado pela Shinwa Auction em Tóquio em 12 de dezembro, vendeu 362 lotes e somou 370,9 milhões de ienes, cerca de US$ 2,3 milhões. O lote mais caro foi uma tigela do tipo Unkin por 33,35 milhões de ienes, seguida por um conjunto de mukozuke em esmalte vermelho com as quatro estações, por 12,1 milhões.",
+   "titulo": "Rembrandt, a outra grande história do mercado em 2026",
+   "texto": "Balanço da Artprice mostra que Rembrandt teve um ano excepcional. Em dezembro, o Estudo de homem com cabelos desgrenhados fez £ 18,91 milhões, cerca de US$ 24,6 milhões, mais que o triplo da estimativa baixa, na Sotheby's de Londres. Em fevereiro, o desenho Jovem leão em repouso chegou a US$ 17,86 milhões em Nova York, recorde para um desenho do artista, cujo teto anterior era de US$ 3,7 milhões, de 2000. O recorde para uma pintura, de US$ 33,2 milhões, resiste desde 2009.",
    "fontes": [
     [
-     "FindArtInfo",
-     "https://findartinfo.com/news/shinwa-auction-kitaoji-rosanjin-special-auction-december-2026-results"
+     "Artprice",
+     "https://news.artprice.com/en/17879/rembrandt-the-other-big-story-of-2026"
     ]
    ],
    "imagem": {
-    "url": "https://cdn.findartinfo.net/uploads/artImage/202612/179654518553783755.jpg",
-    "credito": "Photo: Shinwa Auction (via FindArtInfo)",
-    "alt": "Tigela Unkin de Kitaoji Rosanjin"
+    "url": "https://imgprivate2.artprice.com/imgs/news/82347/1600",
+    "credito": "Imagem: reprodução / Artprice",
+    "alt": "Autorretrato com olhos assustados, gravura de Rembrandt, 1630"
    }
   }
  ],
  "brasil": [
   {
-   "tag": "Rio de Janeiro",
-   "titulo": "Picasso abre hoje no Centro do Rio com 80 obras originais e entrada gratuita",
-   "texto": "Depois de passar por Vitória e Belo Horizonte, Picasso, a construção de um gênio chega nesta terça, 22, à Galeria VÃO do Centro de Ciências e Culturas Sesc RJ, na avenida Presidente Vargas, 62. São 120 obras e documentos, 80 deles de Picasso, entre gravuras, litografias, águas-tintas e cerâmicas, incluindo as séries completas Suite des Saltimbanques e Tauromaquia, além de 40 trabalhos de Robert Capa, Dora Maar e Françoise Gilot. Fica até 14 de fevereiro, de terça a domingo, das 10h às 17h, com ingresso gratuito.",
+   "tag": "Belo Horizonte",
+   "titulo": "Casa Fiat de Cultura bate recorde com 500 mil visitantes em 2026",
+   "texto": "No ano de seus 20 anos, a Casa Fiat de Cultura, na Praça da Liberdade, recebeu cerca de 500 mil pessoas, o maior público de sua história, que chega a 5,5 milhões de visitantes. O ano teve Renoir em parceria com o MASP e levou esculturas de Aleijadinho restauradas pela instituição aos Museus Vaticanos. Nas férias seguem A construção da forma, até 31 de janeiro, Elogio ao amor, de Marilá Dardot, até 24 de janeiro, e o Presépio Colaborativo, até 10 de janeiro. Em março chega Fábrica de Maravilhas, com Botticelli, Veronese, Modigliani, De Chirico e Pistoletto. Entrada gratuita.",
    "fontes": [
     [
-     "Jornal do Brasil",
-     "https://www.jb.com.br/caderno-b/artes/2026/11/1061703-exposicao-picasso-chega-ao-rio-com-120-obras-e-entrada-gratuita.html"
+     "Diário do Comércio",
+     "https://diariodocomercio.com.br/variedades/casa-fiat-cultura-recorde-500-mil-visitantes-2026/"
     ]
    ],
    "imagem": {
-    "url": "https://midias.jb.com.br/_midias/jpg/2026/11/30/606x403/1_exposicao_picasso___credito_rira_filmes__23_-1190996.jpg",
-    "credito": "Foto: Rira Filmes (via Jornal do Brasil)",
-    "alt": "Visitantes na exposição Picasso, a construção de um gênio"
+    "url": "https://diariodocomercio.com.br/wp-content/uploads/2026/12/casa-fiat-cultura-1200x628-1.jpg",
+    "credito": "Divulgação Leo Lara (via Diário do Comércio)",
+    "alt": "Casa Fiat de Cultura, em Belo Horizonte"
    }
   },
   {
-   "tag": "Brasília",
-   "titulo": "Mamáfrica reúne 68 artistas do Brasil e de Cuba no Museu de Arte de Brasília",
-   "texto": "Em cartaz até 10 de janeiro no MAB, Mamáfrica junta 45 artistas brasileiros e 23 cubanos em torno da ancestralidade africana nos dois países, com obras sobre identidade, memória e pertencimento. A mostra inclui pela primeira vez na história do museu um núcleo de arte naïf e homenageia nomes como Sanagê Cardoso, Isa do Rosário e Josafá Neves. Antes de Brasília, passou por Salvador, São Paulo e Santos. Entrada gratuita, das 10h às 19h.",
+   "tag": "Rio de Janeiro",
+   "titulo": "O Papo é Pop reúne 50 artistas, de Warhol a Wanda Pimentel, no Centro do Rio",
+   "texto": "Com curadoria de Alexandre Murucci, a coletiva ocupa o Espaço Cultural IBLHA, na rua do Carmo, 62, até 6 de fevereiro. Põe lado a lado nomes internacionais da pop, como Andy Warhol, Roy Lichtenstein, Richard Hamilton, Claes Oldenburg, Jeff Koons, Takashi Murakami e Yayoi Kusama, e a vertente brasileira, com Wanda Pimentel, Rubens Gerchman, Antônio Henrique do Amaral, Cláudio Tozzi, Nelson Leirner, Wesley Duke Lee e Beatriz Milhazes. Entrada gratuita, de quinta a sábado, das 15h às 19h.",
    "fontes": [
     [
-     "Brasil de Fato",
-     "https://www.brasildefato.com.br/2026/12/04/exposicao-mamafrica-reune-artistas-do-brasil-e-de-cuba-no-museu-de-arte-de-brasilia/"
+     "Artrianon",
+     "https://artrianon.com/2026/12/14/exposicao-sobre-pop-art-no-rio-de-janeiro/"
     ]
    ],
    "imagem": {
-    "url": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/bruna-quevedo-45cb0d11.webp",
-    "credito": "Crédito: Bruna Quevedo (via Brasil de Fato)",
-    "alt": "Obras da exposição Mamáfrica no Museu de Arte de Brasília"
+    "url": "https://artrianon.com/wp-content/uploads/2026/12/capa-pop.jpg",
+    "credito": "Imagem: reprodução / Artrianon",
+    "alt": "Divulgação da mostra O Papo é Pop"
+   }
+  },
+  {
+   "tag": "Calendário 2027",
+   "titulo": "Flávio de Carvalho, Lorenzato e a 37ª Bienal marcam o ano que vem",
+   "texto": "O MASP abre em 5 de março Flávio de Carvalho: o espetáculo do inconsciente e, em 2 de julho, Van Gogh delirante; Ernesto Neto ocupa o vão livre a partir de maio. A Pinacoteca dedica a Amadeo Lorenzato a Pina Luz a partir de 6 de março e encerra o ano com Keith Haring, em novembro. O IMS Paulista mostra as Fotoformas de Geraldo de Barros de abril a agosto, o Inhotim reabre a Galeria Cildo Meireles em abril e a 37ª Bienal de São Paulo ocupa o Pavilhão Ciccillo Matarazzo de setembro a janeiro de 2028.",
+   "fontes": [
+    [
+     "Artsoul",
+     "https://blog.artsoul.com.br/o-que-acompanhar-no-circuito-de-artes-visuais-em-2027/"
+    ]
+   ],
+   "imagem": {
+    "url": "https://blog.artsoul.com.br/wp-content/uploads/2026/12/6.-Cartaz-da-37a-Bienal-de-Sao-Paulo.png",
+    "credito": "Campo / Namibia Chroma / Fundação Bienal de São Paulo (via Artsoul)",
+    "alt": "Cartaz da 37ª Bienal de São Paulo"
    }
   },
   {
@@ -119,44 +135,32 @@
     "credito": "Foto: Yuji Kodato",
     "alt": "Jardins e obras do Inhotim, em Brumadinho"
    }
-  },
-  {
-   "tag": "Belo Horizonte",
-   "titulo": "Museu Inimá de Paula reúne Tomie Ohtake e Luiz Zerbini em grandes formatos",
-   "texto": "Em cartaz até 24 de janeiro no Museu Inimá de Paula, na rua da Bahia, Arte em Grandes Formatos junta telas de escala monumental de Tomie Ohtake, Luiz Zerbini, Lauren Quin e Aislan Pankararu, com destaque para uma pintura de 2,80 metros de Tomie. A coordenação é de Vitor Camarano. O museu mantém ainda as mostras de José Adario e Aldir Mendes. Entrada gratuita, de terça a sábado das 10h às 18h30 (quinta das 12h às 20h30) e aos domingos das 10h às 16h30.",
-   "fontes": [
-    [
-     "Itatiaia",
-     "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-    "credito": "Foto: Vitor Camarano/Museu Inimá de Paula (via Itatiaia)",
-    "alt": "Sala da mostra Arte em Grandes Formatos no Museu Inimá de Paula"
-   }
   }
  ],
  "referencia": {
   "k": "Referência do dia · Pintura",
-  "titulo": "Dieric Bouts, Cristo coroado de espinhos",
-  "ano": "c. 1460-1470",
-  "texto": "Pequeno óleo sobre madeira de 39,4 por 24,4 centímetros, este Cristo do mestre flamengo Dieric Bouts passou quase 70 anos fora da vista do público, em coleções particulares do norte da Itália, conhecido apenas por fotografias em preto e branco. Reapareceu em 2025 na mostra de Beato Angelico em Florença e acaba de entrar para o acervo do Minneapolis Institute of Art, comprado de um antiquário de Munique por valor não revelado. O formato pequeno e o enquadramento fechado lembram como a pintura flamenga do século 15 levava a imagem devocional para perto do olhar, como um close fotográfico.",
+  "titulo": "Yves Klein, Blue Monochrome",
+  "ano": "1961",
+  "texto": "Com 195 por 140 centímetros, este monocromo da coleção do MoMA é feito de pigmento seco fixado em acetato de polivinila sobre algodão e compensado. Klein aplicou com rolo o International Klein Blue, o azul que desenvolveu com um químico para preservar a intensidade do pigmento puro, e arredondou de propósito os cantos do suporte. O resultado é uma superfície fosca, sem gesto nem figura, que o artista de Nice tratava como passagem para o imaterial. Na semana em que o museu de arte moderna de sua cidade natal reabre, depois de quase três anos fechado, reativando a sua Pluie bleue, o quadro lembra quanto uma única cor pode sustentar uma parede inteira.",
   "fontes": [
    [
-    "Finestre sull'Arte",
-    "https://www.finestresullarte.info/en/ancient-art/the-minneapolis-institute-of-art-acquires-a-striking-and-rare-christ-by-dieric-bouts"
+    "MoMA",
+    "https://www.moma.org/collection/works/80103"
+   ],
+   [
+    "The Art Newspaper",
+    "https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment"
    ]
   ],
   "imagem": {
-   "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/dieric-bouts-cristo-coronato-di-spine-mia-1.jpg",
-   "credito": "Minneapolis Institute of Art (via Finestre sull'Arte)",
-   "alt": "Cristo coroado de espinhos, de Dieric Bouts"
+   "url": "https://www.moma.org/media/W1siZiIsIjUxOTc3MyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=ccfaad528f536b7f",
+   "credito": "© 2026 Artists Rights Society (ARS), New York / ADAGP, Paris (via MoMA)",
+   "alt": "Blue Monochrome, de Yves Klein, 1961"
   }
  },
  "fotografia": {
-  "titulo": "Gabriel Wickbold celebra 20 anos da série Brasileiros com mostra em Trancoso",
-  "texto": "O fotógrafo e artista visual carioca Gabriel Wickbold abre em 29 de dezembro, em Trancoso, no sul da Bahia, Imersão e Origem, quinto ato das comemorações pelos 20 anos da série Brasileiros. Parte das imagens foi feita em 2006 na própria Trancoso e em Caraíva, onde a série começou. A mostra ocupa o hotel Vila Figo, com retratos nos quartos, e as paredes do restaurante Flô, no Quadrado, e terá projeções noturnas na fachada da igreja de São João Batista, além de uma instalação inédita. Fica em cartaz durante a temporada de verão de 2027.",
+  "titulo": "Os autorretratos de Vivian Maier ganham mostra em Berlim até fevereiro",
+  "texto": "O espaço f³ – freiraum für fotografie, em Berlim, apresenta até 28 de fevereiro The Self-Portrait and Its Double, com curadoria de Anne Morin. A mostra reúne os autorretratos da babá de Chicago que fotografou as ruas americanas por décadas sem mostrar o trabalho a ninguém: o próprio rosto e a silhueta aparecem em espelhos, vitrines, sombras e reflexos, quase sempre como um detalhe dentro da cena. Na mesma temporada, a cidade tem os primeiros livros de Helmut Newton na fundação do fotógrafo e Echt Foto!, sobre autenticidade da fotografia na era da imagem digital, no Museum für Fotografie.",
   "prazos": [
    [
     "Oppo Photography Awards",
@@ -181,23 +185,17 @@
   ],
   "fontes": [
    [
-    "Semana Pop",
-    "https://www.semanapop.com.br/trancoso-recebe-exposicao-que-celebra-20-anos-de-fotografia/"
+    "Berlin Photography Guide",
+    "https://photoartgalleriesberlin.substack.com/p/berlin-photography-guide-december"
    ]
   ],
   "imagem": {
-   "url": "https://www.semanapop.com.br/wp-content/uploads/2026/12/Creditos-Vila-Figo-Nico-Ferri.jpeg",
-   "credito": "Créditos: Vila Figo - Nico Ferri (via Semana Pop)",
-   "alt": "Hotel Vila Figo, em Trancoso, sede da mostra de Gabriel Wickbold"
+   "url": "https://substackcdn.com/image/fetch/$s_!zFIV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4389!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d76f04b-5a0c-4660-94a7-032fb14b1a94_3543x3543.jpeg",
+   "credito": "New York, October 18, 1953 © Estate of Vivian Maier, Courtesy of Maloof Collection and Howard Greenberg Gallery, New York",
+   "alt": "Autorretrato de Vivian Maier, Nova York, 1953"
   }
  },
  "agenda": [
-  [
-   "2026-12-22",
-   "Picasso, a construção de um gênio",
-   "Abertura na Galeria VÃO, Sesc, av. Presidente Vargas, Rio",
-   "https://www.jb.com.br/caderno-b/artes/2026/11/1061703-exposicao-picasso-chega-ao-rio-com-120-obras-e-entrada-gratuita.html"
-  ],
   [
    "2026-12-27",
    "Inhotim · entrada gratuita",
@@ -230,12 +228,6 @@
   ],
   [
    "2027-01-24",
-   "Práticas Investigativas em Arte",
-   "Último dia no Centro Cultural UFMG, BH",
-   "https://www.ufmg.br/centrocultural/praticas-investigativas-em-arte-apresenta-a-producao-artistica-como-campo-de-conhecimento/"
-  ],
-  [
-   "2027-01-24",
    "Arte em Grandes Formatos",
    "Último dia no Museu Inimá de Paula, BH",
    "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
@@ -247,10 +239,22 @@
    "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
   ],
   [
+   "2027-02-06",
+   "O Papo é Pop",
+   "Último dia no Espaço Cultural IBLHA, Rio",
+   "https://artrianon.com/2026/12/14/exposicao-sobre-pop-art-no-rio-de-janeiro/"
+  ],
+  [
    "2027-02-10",
    "ALLTAG · Rudi Meisel",
    "Abertura no Fotomuseum aan het Vrijthof, Maastricht",
    "https://artdaily.com/news/204222/Fotomuseum-in-Maastricht-presents-ALLTAG-by-Rudi-Meisel-"
+  ],
+  [
+   "2027-02-28",
+   "Vivian Maier · The Self-Portrait and Its Double",
+   "Último dia no f³, Berlim",
+   "https://photoartgalleriesberlin.substack.com/p/berlin-photography-guide-december"
   ]
  ]
 }
