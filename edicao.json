@@ -1,260 +1,288 @@
 {
- "data": "2026-12-24",
- "numero": 24,
- "destaque": {
-  "kicker": "Arte pública · Arquitetura",
-  "titulo": "Kruger, Haegue Yang e Teresita Fernández ocupam o novo Terminal 6 do aeroporto JFK",
-  "texto": "Aberto ao público no início de dezembro, o Terminal 6 do aeroporto John F. Kennedy, em Nova York, chega com um programa de arte que poucos museus montariam num ano. A obra custa US$ 4,2 bilhões e terá 1,2 milhão de pés quadrados, cerca de 111 mil metros quadrados, quando for concluída, em 2028. Mais de um terço dos trabalhos foi encomendado pela organização sem fins lucrativos Public Art Fund, dirigida por Nicholas Baume. Barbara Kruger assina Untitled (HELLO/GOODBYE), mural com mais de 55 metros de extensão; Nina Chanel Abney instalou no teto, perto das esteiras de bagagem, o vitral NYC LOVES NYC; Teresita Fernández cobre o piso inferior com a marquise metálica Blue Skies; Laure Prouvost pousou pássaros de vidro soprado em galhos de bronze; e Haegue Yang ocupa o check-in com Kaleidoscopic Voyager, feita de persianas e mais de 80 mil sinos metálicos. Dez encomendas são medalhões de mosaico no piso, entre eles os de Eddie Martinez, Kambui Olujimi e Uman. A Autoridade Portuária de Nova York e Nova Jersey, que administra os três grandes aeroportos da cidade, apresenta o conjunto como parte da experiência de quem chega.",
-  "leitura": "Para arquitetos e designers, o terminal confirma uma mudança de escala: a arte deixa de ser peça pendurada no fim da obra e passa a ser desenhada junto com piso, teto e circulação. É um modelo que interessa a qualquer projeto de grande fluxo, de hotéis a sedes corporativas, e que depende de curadoria contratada desde o início.",
-  "fontes": [
-   [
-    "The Art Newspaper",
-    "https://www.theartnewspaper.com/2026/12/23/big-name-art-projects-land-at-new-yorks-new-42bn-airport-terminal"
-   ]
-  ],
-  "imagem": {
-   "url": "https://cdn.sanity.io/images/cxgd3urn/production/d4fa834be9efc25151166e2437cfc522fc545bca-576x384.jpg?rect=0,19,576,346&w=1200&h=720&q=85&fit=crop&auto=format",
-   "credito": "Photo: Nicholas Knight; courtesy of JFK Millennium Partners in partnership with Public Art Fund (via The Art Newspaper)",
-   "alt": "Vitral NYC LOVES NYC, de Nina Chanel Abney, no teto do Terminal 6 do JFK"
-  }
- },
- "leiloes": [
-  {
-   "valor": "9,7",
-   "un": "bi",
-   "titulo": "Sotheby's projeta US$ 9,7 bilhões e tem o melhor ano de sua história",
-   "texto": "A casa estima vendas de US$ 9,7 bilhões em 2026, alta de 36% e US$ 1,7 bilhão acima do recorde anterior, de 2022. Foram US$ 7,9 bilhões em leilões, US$ 4,9 bilhões deles em arte, e US$ 1,8 bilhão em vendas privadas, com 89% de lotes vendidos. Sete obras passaram de US$ 100 milhões; a principal foi Châtaigniers en fleurs, de Van Gogh, a US$ 190,4 milhões com taxas. Sem a imobiliária Concierge Auctions, o total cai para US$ 8,8 bilhões.",
-   "fontes": [
-    [
-     "The Art Newspaper",
-     "https://www.theartnewspaper.com/2026/12/17/sothebys-posts-best-ever-sales-total-of-97bn-for-2026"
-    ]
-   ],
-   "imagem": {
-    "url": "https://cdn.sanity.io/images/cxgd3urn/production/9d58e40d8eac2fbed3639b5e6fb06dfe52a68e08-1364x910.jpg?rect=0,46,1364,818&w=1200&h=720&q=85&fit=crop&auto=format",
-    "credito": "© Sotheby's (via The Art Newspaper)",
-    "alt": "Leiloeiro Alex Branczik conduz pregão da Sotheby's em Abu Dhabi"
-   }
+  "data": "2026-12-25",
+  "numero": 25,
+  "destaque": {
+    "kicker": "Arquitetura · Exposição",
+    "titulo": "Shigeru Ban monta a própria retrospectiva no museu que projetou em Metz",
+    "texto": "O Centre Pompidou-Metz, na França, dedica até 30 de agosto de 2027 uma retrospectiva ao arquiteto japonês Shigeru Ban, autor do próprio edifício, projetado com Jean de Gastines e inaugurado em 2010. Aberta em 5 de dezembro, Building a Better World cobre mais de quatro décadas de trabalho e foi concebida e curada pelo próprio Ban. O percurso começa com a reconstrução de dois arcos de bambu e linha que ele construiu em 1976, ainda no colégio, e passa por uma parede com centenas de folhas de croquis feitos de 1985 até hoje. No térreo estão modelos em escala real dos abrigos de tubos de papelão erguidos depois de desastres, como a Paper Log House, com a rede de voluntários VAN. Há ainda o mobiliário modular L-Unit System, de 1993, a maquete da Wall-Less House, de 1997, o papel higiênico de miolo quadrado, de 2000, as maquetes estruturais da cobertura do próprio museu e uma versão em papelão de uma luminária de Frank Lloyd Wright. Em conversa com a Dezeen, Ban disse que a tecnologia facilita projetar e construir, mas não melhora a qualidade dos edifícios.",
+    "leitura": "Para arquitetos e designers, a mostra é uma aula sobre material e processo: croquis à mão, maquetes estruturais e soluções baratas que resolvem problemas reais. Ver a exposição dentro do edifício que ela explica, com a cobertura de madeira tramada sobre a cabeça, é parte do argumento.",
+    "fontes": [
+      [
+        "Dezeen",
+        "https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world/"
+      ],
+      [
+        "The Brief",
+        "https://www.thebrief.news/en/standard/article/51393/shigeru-ban-curates-his-own-four-decade-retrospective-in-metz"
+      ]
+    ],
+    "imagem": {
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/sceneography-shigeru-ban-pompidou-metz-exhibition_dezeen_2364_hero.jpg",
+      "credito": "Foto: Lizzie Crook / Dezeen",
+      "alt": "Vista da retrospectiva de Shigeru Ban no Centre Pompidou-Metz"
+    }
   },
-  {
-   "valor": "8,5",
-   "un": "bi",
-   "titulo": "Christie's chega a US$ 8,5 bilhões no ano dos seus 260 anos",
-   "texto": "A Christie's projeta US$ 8,5 bilhões em vendas globais em 2026, alta de 38% e o melhor resultado de sua história. Os leilões somaram US$ 6,5 bilhões, com 90% de lotes vendidos, e as vendas privadas bateram recorde, com US$ 1,9 bilhão. O topo foi Number 7A, de Jackson Pollock, de 1948, vendido em maio por US$ 181,2 milhões, recorde do artista; Danaïde, de Brancusi, fez US$ 107,6 milhões, e a coleção S.I. Newhouse, com 16 pinturas, US$ 631 milhões.",
-   "fontes": [
-    [
-     "Ocula",
-     "https://ocula.com/magazine/art-news/christies-global-sales-results-2026-record/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://files.ocula.com/ri/b5/b58aea6b-6570-405a-9654-d8f571672567/1200/800/christies-reports-record-8.jpg",
-    "credito": "Courtesy Christie's (via Ocula)",
-    "alt": "Number 7A, de Jackson Pollock, 1948"
-   }
+  "leiloes": [
+    {
+      "valor": "56,2",
+      "un": "mi",
+      "titulo": "Íris de Monet faz o maior preço já pago num leilão na França",
+      "texto": "Vendida em 22 de outubro na Sotheby's Paris por 50 milhões de euros com taxas, cerca de US$ 56 milhões, a maior tela da série Íris, de 1924-25, nunca tinha sido exposta. A estimativa era de 22 a 30 milhões de euros. Fazia parte da coleção de Jeanne Schlumberger, de onde saíram 27 obras na mesma noite. Corrigido pela inflação, o recorde francês segue com Les Noces de Pierrette, de Picasso, vendida em 1989.",
+      "fontes": [
+        [
+          "The Art Newspaper",
+          "https://www.theartnewspaper.com/2026/10/23/monets-monumental-iris-makes-56m-in-paris"
+        ],
+        [
+          "Smithsonian Magazine",
+          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://cdn.sanity.io/images/cxgd3urn/production/438a4ca1259afb01a0289b93732fd9c4c0a1a194-1701x1134.jpg?rect=0,57,1701,1021&w=1200&h=720&q=85&fit=crop&auto=format",
+        "credito": "© Micha Patault / Sotheby's (via The Art Newspaper)",
+        "alt": "Íris, de Claude Monet, no leilão da Sotheby's Paris"
+      }
+    },
+    {
+      "valor": "16",
+      "un": "mi",
+      "titulo": "Sopeira de Meissonnier vira a prata mais cara já leiloada",
+      "texto": "Encomendada em Paris entre 1734 e 1736 pelo duque de Kingston, a sopeira rococó de Juste-Aurèle Meissonnier saiu por 12,1 milhões de libras com taxas, quase US$ 16 milhões, na Christie's de Londres, em 1º de dezembro. A estimativa era de 4 a 6 milhões de libras. A peça passou por J.P. Morgan e pelo barão Thyssen-Bornemisza antes da coleção Blaquier-Arrieta; o par está no Cleveland Museum of Art.",
+      "fontes": [
+        [
+          "The Art Newspaper",
+          "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-£121m"
+        ],
+        [
+          "Smithsonian Magazine",
+          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://cdn.sanity.io/images/cxgd3urn/production/258c18f84aac3bdffe4dc4bb8c2a224c988a449e-4000x3081.jpg?rect=0,341,4000,2400&w=1200&h=720&q=85&fit=crop&auto=format",
+        "credito": "Courtesy Christie's (via The Art Newspaper)",
+        "alt": "Sopeira de prata de Meissonnier, com caranguejo e legumes na tampa"
+      }
+    },
+    {
+      "valor": "12,7",
+      "un": "mi",
+      "titulo": "Pequena tela de Hilma af Klint é a obra mais cara já vendida nos países nórdicos",
+      "texto": "Ser III No. 5, óleo e grafite de 1920 com 38,5 por 29 centímetros, alcançou 128,9 milhões de coroas suecas, cerca de US$ 12,7 milhões, na Bukowskis, em Estocolmo, em 19 de novembro. A estimativa era de 6 a 8 milhões de coroas, e o preço ficou mais de 16 vezes acima dela. Antes, só duas pinturas abstratas da artista tinham ido a leilão, há mais de 30 anos.",
+      "fontes": [
+        [
+          "Finestre sull'Arte",
+          "https://www.finestresullarte.info/en/market/a-small-painting-by-hilma-af-klint-sold-for-11-5-million-euros-a-record-in-the-nordic-countries"
+        ],
+        [
+          "Smithsonian Magazine",
+          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/hilma-af-klint-ser-iii-no-5-bukowskis-2.jpg",
+        "credito": "Photo: Moderna Museet, Stockholm / Hilma af Klint Foundation (via Finestre sull'Arte)",
+        "alt": "Ser III No. 5, pintura abstrata de Hilma af Klint, 1920"
+      }
+    }
+  ],
+  "brasil": [
+    {
+      "tag": "Belo Horizonte",
+      "titulo": "Marilá Dardot faz na Casa Fiat sua primeira individual em BH",
+      "texto": "De volta à cidade natal depois de cerca de uma década fora, Marilá Dardot ocupa a Casa Fiat de Cultura até 24 de janeiro com Elogio ao amor, título emprestado do livro de Alain Badiou, sob curadoria de Cristiana Tejo. Além do antigo O Banquete, há obras novas, como a série Zoom, em guache sobre papel milimetrado, e o políptico Qualquer maneira, com 12 painéis. A instalação que dá nome à mostra põe o visitante numa sala escura, com lanternas, a mover trechos de mais de 60 autores. Entrada gratuita.",
+      "fontes": [
+        [
+          "Casa Fiat de Cultura",
+          "https://casafiatdecultura.com.br/evento/elogio-ao-amor-na-casa-fiat-de-cultura/"
+        ],
+        [
+          "SouBH",
+          "https://soubh.uai.com.br/noticias/listas/exposicoes-bh-2026-7-mostras-para-visitar-antes-do-ano-acabar/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://casafiatdecultura.com.br/wp-content/uploads/2026/11/23112026_Foto_Leo_Lara_0M1A0376-scaled.jpg",
+        "credito": "Imagem: reprodução / Casa Fiat de Cultura",
+        "alt": "Exposição Elogio ao amor, de Marilá Dardot, na Casa Fiat de Cultura"
+      }
+    },
+    {
+      "tag": "São Paulo",
+      "titulo": "Instituto Tomie Ohtake faz 25 anos com retrospectiva da artista",
+      "texto": "Em cartaz até 21 de fevereiro, Tomie Ohtake: O sol daqui reúne cerca de 150 itens, entre eles uns 100 quadros, em percurso cronológico por mais de seis décadas, da figuração inicial à abstração, às gravuras e às obras públicas, como as esculturas da avenida 23 de Maio. Cartas, fotos, estudos e recortes de jornal saídos da casa-ateliê mostram o processo. A curadoria é de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo. O instituto abre também um espaço permanente dedicado à artista. Entrada gratuita.",
+      "fontes": [
+        [
+          "Jornal Americanense",
+          "https://jornalamericanense.com.br/cultura/exposicao-reune-150-obras-de-tomie-ohtake-e-revela-detalhes-ineditos-de-sua-trajetoria-artistica/"
+        ],
+        [
+          "Tribuna do Sertão",
+          "https://www.tribunadosertao.com.br/variedades/2026/11/16/1022723-mostra-gratuita-reune-trajetoria-de-tomie-ohtake-nos-25-anos-do-instituto"
+        ]
+      ],
+      "imagem": {
+        "url": "https://jornalamericanense.com.br/wp-content/uploads/2026/11/Tomie-Ohtake-recebe-retrospectiva-que-revisita-sua-trajetoria-da-Mooca-as-obras-publicas-1-1525x1536-1.webp",
+        "credito": "Imagem: reprodução / Jornal Americanense",
+        "alt": "Retrospectiva Tomie Ohtake: O sol daqui, no Instituto Tomie Ohtake"
+      }
+    },
+    {
+      "tag": "Minas Gerais",
+      "titulo": "Inhotim fecha o ano dos 20 anos com entrada gratuita no domingo, 27",
+      "texto": "O Inhotim encerra a programação de seus 20 anos com oficinas do Ateliê Circulante e conversas sobre o acervo ao longo de dezembro. A entrada é gratuita às quartas e no último domingo do mês, 27, com retirada antecipada de ingresso. Estão em cartaz Contraplano, de Lais Myrrha, Tororoma, de davi de jesus do nascimento, Esconjuro, de Paulo Nazareth, e Dupla Cura, de Dalton Paula. O instituto fecha nos dias 24, 25 e 31 de dezembro e em 1º de janeiro.",
+      "fontes": [
+        [
+          "Inhotim",
+          "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.inhotim.org.br/wp-content/uploads/2026/11/Dezembro-no-Inhotim_PAGINA_YujiKodato-32.jpg-1024x1024.png",
+        "credito": "Foto: Yuji Kodato",
+        "alt": "Jardins e obras do Inhotim, em Brumadinho"
+      }
+    },
+    {
+      "tag": "São Paulo",
+      "titulo": "Museu da Língua Portuguesa reúne arte de nove países lusófonos",
+      "texto": "Com curadoria de Keyna Eleison, Tomar a Palavra/Reescrever o Mapa reúne mais de 60 obras de Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, Guiné Equatorial, São Tomé e Príncipe e Timor-Leste. Estão lá o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, de Vik Muniz. Fica na Estação da Luz até 13 de junho; ingresso a R$ 25, grátis às terças e domingos. O museu fecha nos dias 24, 25 e 31 e em 1º de janeiro.",
+      "fontes": [
+        [
+          "Correio da Manhã",
+          "https://www.correiodamanha.com.br/nacional/sao-paulo/cultura-sp/2026/12/345291-mostra-em-sp-reune-a-arte-de-nove-paises-lusofonos.html"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/21/lingua_portuguesa-781130.jpg",
+        "credito": "Divulgação/Museu da Língua Portuguesa (via Correio da Manhã)",
+        "alt": "Exposição Tomar a Palavra/Reescrever o Mapa"
+      }
+    }
+  ],
+  "referencia": {
+    "k": "Referência do dia · Arquitetura",
+    "titulo": "Shigeru Ban, Paper Log House",
+    "ano": "1995",
+    "texto": "Depois do terremoto de Kobe, em 1995, Shigeru Ban desenhou casas provisórias para quem tinha perdido tudo. A fundação é feita de engradados de cerveja doados, cheios de sacos de areia; as paredes, de tubos de papelão com 106 milímetros de diâmetro e 4 de espessura, vedados entre si com fita de espuma impermeável; a cobertura, de lona de barraca. Cada unidade tem cerca de 52 metros quadrados, e o material custou menos de US$ 2 mil por casa. Tudo se desmonta e se recicla. Um modelo em escala real está agora no térreo da retrospectiva de Metz, lembrando que a obra que levou Ban ao Pritzker começou com papel e boa vontade.",
+    "fontes": [
+      [
+        "Architect Magazine",
+        "https://www.architectmagazine.com/?p=177524"
+      ],
+      [
+        "Shigeru Ban Architects",
+        "https://shigerubanarchitects.com/old/works/1995_paper_log_house_kobe/index.html"
+      ]
+    ],
+    "imagem": {
+      "url": "https://www.architectmagazine.com/wp-content/uploads/sites/5/2014/e1f9d5e9-16f8-422b-9946-393235aeede9.jpg",
+      "credito": "Fotos: Takanobu Sakuma e Hiroyuki Hirai (via Architect Magazine)",
+      "alt": "Paper Log House, de Shigeru Ban, em Kobe"
+    }
   },
-  {
-   "valor": "1,3",
-   "un": "bi",
-   "titulo": "Phillips cresce 40% e fotografia de Tina Modotti faz recorde",
-   "texto": "A Phillips encerrou 2026 com US$ 1,3 bilhão em vendas globais, alta de 40%, sendo mais de US$ 1 bilhão em leilões e US$ 219 milhões em vendas privadas. O lote mais caro foi Tête, de Modigliani, a US$ 44,6 milhões, acima da estimativa de US$ 28 a 35 milhões. Na fotografia, Bandolier, Corn, Sickle, de Tina Modotti, saiu por US$ 645 mil, o maior preço já pago por uma única foto num leilão dedicado ao meio na casa.",
-   "fontes": [
-    [
-     "Phillips",
-     "https://www.phillips.com/article/phillips-2026-the-best-year-yet-auction-results"
-    ]
-   ],
-   "imagem": {
-    "url": "https://dist.phillips.com/website/uploads/articles/EOY-LEAD-0ab523c3-c871-4575-b61f-11de180ec7c2.jpg",
-    "credito": "Photo by On White Wall Studio (via Phillips)",
-    "alt": "Destaques de 2026 da Phillips"
-   }
-  }
- ],
- "brasil": [
-  {
-   "tag": "São Paulo",
-   "titulo": "Museu da Língua Portuguesa reúne arte de nove países lusófonos",
-   "texto": "Com curadoria de Keyna Eleison, Tomar a Palavra/Reescrever o Mapa reúne mais de 60 obras de Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, Guiné Equatorial, São Tomé e Príncipe e Timor-Leste. Estão lá o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, de Vik Muniz. Fica na Estação da Luz até 13 de junho; ingresso a R$ 25, grátis às terças e domingos. O museu fecha nos dias 24, 25 e 31 e em 1º de janeiro.",
-   "fontes": [
-    [
-     "Correio da Manhã",
-     "https://www.correiodamanha.com.br/nacional/sao-paulo/cultura-sp/2026/12/345291-mostra-em-sp-reune-a-arte-de-nove-paises-lusofonos.html"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/21/lingua_portuguesa-781130.jpg",
-    "credito": "Divulgação/Museu da Língua Portuguesa (via Correio da Manhã)",
-    "alt": "Exposição Tomar a Palavra/Reescrever o Mapa"
-   }
+  "fotografia": {
+    "titulo": "Eggleston, das cores do Mississippi aos primeiros preto e branco, em Londres",
+    "texto": "A Photographers' Gallery mantém até 21 de fevereiro William Eggleston: All that goes unnoticed, que junta as fotos coloridas que tornaram o americano uma referência a cópias em preto e branco anteriores, menos conhecidas. Estão lá as séries Dust Bells (c. 1970-74), Chromes (c. 1970-73) e Los Alamos (1971-74), além da conhecida imagem do triciclo de Memphis, de 1969. Foi John Szarkowski quem levou Eggleston ao MoMA, numa individual em 1976 recebida com desconfiança pela crítica; meio século depois, seu olhar sobre o banal virou vocabulário comum da fotografia e do cinema.",
+    "prazos": [
+      [
+        "Oppo Photography Awards",
+        "31 dez 2026"
+      ],
+      [
+        "Sony World Photography Awards · Single Image e Youth",
+        "05 jan 2027"
+      ],
+      [
+        "Sony World Photography Awards · Series",
+        "12 jan 2027"
+      ],
+      [
+        "World Press Photo Contest",
+        "13 jan 2027"
+      ],
+      [
+        "World Food Photography Awards",
+        "07 fev 2027"
+      ]
+    ],
+    "fontes": [
+      [
+        "AnOther Magazine",
+        "https://www.anothermag.com/art-photography/17565/william-eggleston-the-photographers-gallery-all-that-goes-unnoticed"
+      ],
+      [
+        "Amateur Photographer",
+        "https://amateurphotographer.com/latest/articles/best-photography-exhibitions-to-see/"
+      ]
+    ],
+    "imagem": {
+      "url": "https://images-prod.anothermag.com/1200/0-0-2923-1949/azure/another-prod/470/9/479582.jpg",
+      "credito": "William Eggleston, Untitled (Woman and Children in Car), da série Dust Bells, c. 1970-74. Wilson Centre for Photography; © Eggleston Artistic Trust, cortesia do Trust e David Zwirner (via AnOther Magazine)",
+      "alt": "Mulher e crianças num carro, fotografia de William Eggleston"
+    }
   },
-  {
-   "tag": "Rio de Janeiro",
-   "titulo": "Forte de Copacabana recebe sua primeira mostra de arte contemporânea",
-   "texto": "Vestígios da Paisagem, com curadoria de Isabel Sanson Portella, reúne 21 artistas no Salão Exército Brasileiro, no Posto 6, entre eles Raul Mourão, Gabriela Machado, Jeane Terra, Walter Carvalho e Roberta Carvalho. A mostra segue até 31 de janeiro, de terça a domingo, das 10h às 19h, com acesso pelo ingresso do Forte, a R$ 10, pago em dinheiro ou Pix.",
-   "fontes": [
+  "agenda": [
     [
-     "Diário do Rio",
-     "https://diariodorio.com/agenda/2026/12/11/forte-de-copacabana-recebe-primeira-exposicao-de-arte-contemporanea-com-obras-de-21-artistas.html"
-    ]
-   ],
-   "imagem": {
-    "url": "https://diariodorio.com/_midias/jpg/2026/12/11/1200x675/1_dani_justus-624297.jpg",
-    "credito": "Foto: Divulgação (via Diário do Rio)",
-    "alt": "Obra Rio de Janeiro, de Dani Justus"
-   }
-  },
-  {
-   "tag": "Fortaleza",
-   "titulo": "Pinacoteca do Ceará faz quatro anos com a maior mostra de sua história",
-   "texto": "Ovações, murmúrios e silêncios, com curadoria de Rosângela Rennó, reúne 137 artistas brasileiros, 41 deles cearenses, no Pavilhão Expositivo 1, com entrada gratuita. Aberta em 3 de dezembro de 2022, a Pinacoteca soma mais de 345 mil visitantes, 21 exposições e um acervo de mais de 2.400 obras, 326 delas doadas desde a inauguração.",
-   "fontes": [
+      "2026-12-27",
+      "Inhotim · entrada gratuita",
+      "Último domingo do mês, com ingresso antecipado",
+      "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
+    ],
     [
-     "Portal IN",
-     "https://www.portalin.com.br/cena/pinacoteca-do-ceara-celebra-quatro-anos-com-a-maior-exposicao-de-sua-historia/"
-    ]
-   ],
-   "imagem": {
-    "url": "https://www.portalin.com.br/wp-content/uploads/2026/12/visitantes-exposicao-corpos-explicitos_corpos-ocultos_jan20026_foto-marilia-camelo-1024x683.jpeg",
-    "credito": "Foto: Marília Camelo",
-    "alt": "Visitantes na Pinacoteca do Ceará"
-   }
-  },
-  {
-   "tag": "Minas Gerais",
-   "titulo": "Inhotim fecha o ano dos 20 anos com entrada gratuita no domingo, 27",
-   "texto": "O Inhotim encerra a programação de seus 20 anos com oficinas do Ateliê Circulante e conversas sobre o acervo ao longo de dezembro. A entrada é gratuita às quartas e no último domingo do mês, 27, com retirada antecipada de ingresso. Estão em cartaz Contraplano, de Lais Myrrha, Tororoma, de davi de jesus do nascimento, Esconjuro, de Paulo Nazareth, e Dupla Cura, de Dalton Paula. O instituto fecha nos dias 24, 25 e 31 de dezembro e em 1º de janeiro.",
-   "fontes": [
+      "2026-12-29",
+      "Imersão e Origem · Gabriel Wickbold",
+      "Abertura no Vila Figo, Trancoso",
+      "https://www.semanapop.com.br/trancoso-recebe-exposicao-que-celebra-20-anos-de-fotografia/"
+    ],
     [
-     "Inhotim",
-     "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
+      "2027-01-10",
+      "39º Panorama da Arte Brasileira",
+      "Último dia no MAM São Paulo",
+      "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
+    ],
+    [
+      "2027-01-21",
+      "In a Modernist Light",
+      "Leilão de fotografia na Christie's, Nova York",
+      "https://artdaily.com/news/204169/Christie-s-New-York-presents-In-a-Modernist-Light--Masterworks-of-Photography"
+    ],
+    [
+      "2027-01-24",
+      "Arte em Grandes Formatos",
+      "Último dia no Museu Inimá de Paula, BH",
+      "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+    ],
+    [
+      "2027-01-24",
+      "Elogio ao amor · Marilá Dardot",
+      "Último dia na Casa Fiat de Cultura, BH",
+      "https://casafiatdecultura.com.br/evento/elogio-ao-amor-na-casa-fiat-de-cultura/"
+    ],
+    [
+      "2027-01-31",
+      "A construção da forma",
+      "Último dia na Casa Fiat de Cultura, BH",
+      "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
+    ],
+    [
+      "2027-02-21",
+      "Tomie Ohtake: O sol daqui",
+      "Último dia no Instituto Tomie Ohtake, São Paulo",
+      "https://jornalamericanense.com.br/cultura/exposicao-reune-150-obras-de-tomie-ohtake-e-revela-detalhes-ineditos-de-sua-trajetoria-artistica/"
+    ],
+    [
+      "2027-02-21",
+      "William Eggleston · All that goes unnoticed",
+      "Último dia na Photographers' Gallery, Londres",
+      "https://www.anothermag.com/art-photography/17565/william-eggleston-the-photographers-gallery-all-that-goes-unnoticed"
+    ],
+    [
+      "2027-03-28",
+      "6º Prêmio Décio Noviello",
+      "Último dia no Palácio das Artes, BH",
+      "https://www.agenciaminas.mg.gov.br/evento/exposicoes-do-6-premio-decio-noviello-de-artes-visuais-discutem-a-relacao-com-o-sagrado-e-a-construcao-de-identidades"
     ]
-   ],
-   "imagem": {
-    "url": "https://www.inhotim.org.br/wp-content/uploads/2026/11/Dezembro-no-Inhotim_PAGINA_YujiKodato-32.jpg-1024x1024.png",
-    "credito": "Foto: Yuji Kodato",
-    "alt": "Jardins e obras do Inhotim, em Brumadinho"
-   }
-  }
- ],
- "referencia": {
-  "k": "Referência do dia · Arquitetura",
-  "titulo": "Eero Saarinen, TWA Flight Center",
-  "ano": "1962",
-  "texto": "Encomendado em 1955 e aberto em 28 de maio de 1962, o terminal da TWA no aeroporto JFK é feito de quatro abóbadas de concreto que se cruzam sobre quatro apoios em forma de Y, separadas por faixas de claraboia. As curvas da fachada continuam por dentro, ligando teto, paredes e piso num único espaço contínuo. Saarinen morreu antes da conclusão, levada adiante por Kevin Roche e John Dinkeloo. Tombado em 1994, por fora e por dentro, foi desocupado em 2002 e voltou a funcionar em 2019 como saguão do TWA Hotel. Na semana em que o novo Terminal 6 aposta em arte para receber o viajante, vale lembrar o edifício que fez da própria arquitetura o gesto de chegada.",
-  "fontes": [
-   [
-    "Docomomo US",
-    "https://www.docomomo-us.org/register/twa-terminal"
-   ],
-   [
-    "RIBA Journal",
-    "https://www.ribaj.com/intelligence/eero-saarinen-twa-terminal-jfk-airport-new-york-1962-photograph-heritage/"
-   ]
-  ],
-  "imagem": {
-   "url": "https://docomomo-us.org/resource/tablet/medias/image/image_147sff17jizeqqpp1.jpg",
-   "credito": "Imagem: reprodução / Docomomo US",
-   "alt": "TWA Flight Center, de Eero Saarinen, no aeroporto JFK"
-  }
- },
- "fotografia": {
-  "titulo": "A noite de Nova York é o tema da trienal de fotografia do Museum of the City of New York",
-  "texto": "Em cartaz desde 20 de novembro, The Photography Triennial: After Dark é a segunda edição da trienal do museu, iniciada em 2023 com New York Now: Home. Com curadoria de Marina Chao, do CPW de Kingston, e Sean Corcoran, curador de gravuras e fotografia do museu, a mostra reúne mais de 30 fotógrafos, consagrados e em início de carreira, entre eles Liz Deschenes, Ashley Gilbertson, Tommy Kha, Kia LaBeija, Adam Pape e Reuben Radding. O recorte é a cidade depois que escurece: trabalho, comércio, lazer e vida social sob luz artificial.",
-  "prazos": [
-   [
-    "Oppo Photography Awards",
-    "31 dez 2026"
-   ],
-   [
-    "Sony World Photography Awards · Single Image e Youth",
-    "05 jan 2027"
-   ],
-   [
-    "Sony World Photography Awards · Series",
-    "12 jan 2027"
-   ],
-   [
-    "World Press Photo Contest",
-    "13 jan 2027"
-   ],
-   [
-    "World Food Photography Awards",
-    "07 fev 2027"
-   ]
-  ],
-  "fontes": [
-   [
-    "Artdaily",
-    "https://artdaily.com/story/31239"
-   ]
-  ],
-  "imagem": {
-   "url": "https://artdaily.com/uploads/format-2/mcny%201%20y-2-2.jpg",
-   "credito": "Golden Festival, Reuben Radding, 2020 (via Artdaily)",
-   "alt": "Golden Festival, fotografia de Reuben Radding, 2020"
-  }
- },
- "agenda": [
-  [
-   "2026-12-27",
-   "Inhotim · entrada gratuita",
-   "Último domingo do mês, com ingresso antecipado",
-   "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
-  ],
-  [
-   "2026-12-29",
-   "Imersão e Origem · Gabriel Wickbold",
-   "Abertura no Vila Figo, Trancoso",
-   "https://www.semanapop.com.br/trancoso-recebe-exposicao-que-celebra-20-anos-de-fotografia/"
-  ],
-  [
-   "2027-01-10",
-   "39º Panorama da Arte Brasileira",
-   "Último dia no MAM São Paulo",
-   "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
-  ],
-  [
-   "2027-01-21",
-   "In a Modernist Light",
-   "Leilão de fotografia na Christie's, Nova York",
-   "https://artdaily.com/news/204169/Christie-s-New-York-presents-In-a-Modernist-Light--Masterworks-of-Photography"
-  ],
-  [
-   "2027-01-24",
-   "Arte em Grandes Formatos",
-   "Último dia no Museu Inimá de Paula, BH",
-   "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
-  ],
-  [
-   "2027-01-31",
-   "A construção da forma",
-   "Último dia na Casa Fiat de Cultura, BH",
-   "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
-  ],
-  [
-   "2027-01-31",
-   "Vestígios da Paisagem",
-   "Último dia no Forte de Copacabana, Rio",
-   "https://diariodorio.com/agenda/2026/12/11/forte-de-copacabana-recebe-primeira-exposicao-de-arte-contemporanea-com-obras-de-21-artistas.html"
-  ],
-  [
-   "2027-02-06",
-   "O Papo é Pop",
-   "Último dia no Espaço Cultural IBLHA, Rio",
-   "https://artrianon.com/2026/12/14/exposicao-sobre-pop-art-no-rio-de-janeiro/"
-  ],
-  [
-   "2027-02-28",
-   "Vivian Maier · The Self-Portrait and Its Double",
-   "Último dia no f³, Berlim",
-   "https://photoartgalleriesberlin.substack.com/p/berlin-photography-guide-december"
-  ],
-  [
-   "2027-03-28",
-   "6º Prêmio Décio Noviello",
-   "Último dia no Palácio das Artes, BH",
-   "https://www.agenciaminas.mg.gov.br/evento/exposicoes-do-6-premio-decio-noviello-de-artes-visuais-discutem-a-relacao-com-o-sagrado-e-a-construcao-de-identidades"
   ]
- ]
 }
