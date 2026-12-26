@@ -1,83 +1,79 @@
 {
-  "data": "2026-12-25",
-  "numero": 25,
+  "data": "2026-12-26",
+  "numero": 26,
   "destaque": {
-    "kicker": "Arquitetura · Exposição",
-    "titulo": "Shigeru Ban monta a própria retrospectiva no museu que projetou em Metz",
-    "texto": "O Centre Pompidou-Metz, na França, dedica até 30 de agosto de 2027 uma retrospectiva ao arquiteto japonês Shigeru Ban, autor do próprio edifício, projetado com Jean de Gastines e inaugurado em 2010. Aberta em 5 de dezembro, Building a Better World cobre mais de quatro décadas de trabalho e foi concebida e curada pelo próprio Ban. O percurso começa com a reconstrução de dois arcos de bambu e linha que ele construiu em 1976, ainda no colégio, e passa por uma parede com centenas de folhas de croquis feitos de 1985 até hoje. No térreo estão modelos em escala real dos abrigos de tubos de papelão erguidos depois de desastres, como a Paper Log House, com a rede de voluntários VAN. Há ainda o mobiliário modular L-Unit System, de 1993, a maquete da Wall-Less House, de 1997, o papel higiênico de miolo quadrado, de 2000, as maquetes estruturais da cobertura do próprio museu e uma versão em papelão de uma luminária de Frank Lloyd Wright. Em conversa com a Dezeen, Ban disse que a tecnologia facilita projetar e construir, mas não melhora a qualidade dos edifícios.",
-    "leitura": "Para arquitetos e designers, a mostra é uma aula sobre material e processo: croquis à mão, maquetes estruturais e soluções baratas que resolvem problemas reais. Ver a exposição dentro do edifício que ela explica, com a cobertura de madeira tramada sobre a cabeça, é parte do argumento.",
+    "kicker": "Arquitetura · Museu",
+    "titulo": "Herzog & de Meuron entregam o novo Memphis Art Museum, de madeira e tijolo, à beira do Mississippi",
+    "texto": "O museu de arte mais antigo e maior do Tennessee, fundado em 1916, ganhou sede nova no centro de Memphis, de frente para o rio Mississippi. Aberto ao público em 6 de dezembro com uma festa gratuita, o edifício dos suíços Herzog & de Meuron tem cerca de 11,5 mil metros quadrados num terreno de dois acres, com o escritório local archimania como arquiteto responsável e paisagismo do OLIN. É um pavilhão baixo: estrutura de madeira laminada de pinho-amarelo do sul dos Estados Unidos, aparente por dentro e revestida de alvenaria por fora, com as galerias distribuídas num único pavimento em anel, em volta de um pátio central. Há ainda teatro de 175 lugares, salas de aula, ateliês, loja e café. Do lado de fora, a Hyde Square, praça de uso público de cerca de 930 metros quadrados, e o Skyline Park, cobertura-jardim de uns 4,6 mil metros quadrados com um percurso de 400 metros, além de um anfiteatro voltado para o rio e uma praça de pedestres ligada à histórica Cossitt Library. A abertura traz Making Beauty, panorama do estúdio fotográfico Hooks Brothers (1907-1984), que registrou a vida negra no Sul americano, 15 recortes temáticos do acervo e quatro obras encomendadas a Jordan Ann Craig, Yunhee Min, Carlos Rosales-Silva e Eso Tolson. O museu prevê mais de 400 atividades por ano.",
+    "leitura": "Para arquitetos, o projeto mostra outra face de Herzog & de Meuron: em vez do gesto escultórico, um museu horizontal, de madeira e tijolo, pensado para ser atravessado a pé e usado pela cidade, com a cobertura transformada em parque. Para colecionadores e fotógrafos, a escolha de abrir com um estúdio de retratos local diz muito sobre o lugar que a fotografia ocupa hoje nos museus.",
     "fontes": [
       [
-        "Dezeen",
-        "https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world/"
-      ],
-      [
-        "The Brief",
-        "https://www.thebrief.news/en/standard/article/51393/shigeru-ban-curates-his-own-four-decade-retrospective-in-metz"
+        "ArchDaily",
+        "https://www.archdaily.com/1189702/herzog-and-de-meurons-memphis-art-museum-opens-to-the-public-on-december-6-2026"
       ]
     ],
     "imagem": {
-      "url": "https://static-2026.dezeen.com/uploads/2026/12/sceneography-shigeru-ban-pompidou-metz-exhibition_dezeen_2364_hero.jpg",
-      "credito": "Foto: Lizzie Crook / Dezeen",
-      "alt": "Vista da retrospectiva de Shigeru Ban no Centre Pompidou-Metz"
+      "url": "https://images.adsttc.com/media/images/6b11/78fb/1c72/c901/8964/4945/large_jpg/herzog-and-de-meurons-memphis-art-museum-opens-to-the-public-on-december-6-2026_5.jpg?1796307205",
+      "credito": "Foto: © Iwan Baan (via ArchDaily)",
+      "alt": "Memphis Art Museum, de Herzog & de Meuron, à beira do rio Mississippi"
     }
   },
   "leiloes": [
     {
-      "valor": "56,2",
+      "valor": "190,4",
       "un": "mi",
-      "titulo": "Íris de Monet faz o maior preço já pago num leilão na França",
-      "texto": "Vendida em 22 de outubro na Sotheby's Paris por 50 milhões de euros com taxas, cerca de US$ 56 milhões, a maior tela da série Íris, de 1924-25, nunca tinha sido exposta. A estimativa era de 22 a 30 milhões de euros. Fazia parte da coleção de Jeanne Schlumberger, de onde saíram 27 obras na mesma noite. Corrigido pela inflação, o recorde francês segue com Les Noces de Pierrette, de Picasso, vendida em 1989.",
+      "titulo": "Castanheiras de Van Gogh fecham 2026 como o lote mais caro do ano",
+      "texto": "Vendida na Sotheby's de Nova York em 18 de novembro, Castanheiras em flor, de 1890, saiu por US$ 165 milhões no martelo, US$ 190,4 milhões com taxas, recorde para o artista; o anterior, de US$ 117 milhões, era de 2022. A venda só foi possível depois de um acordo, anunciado na véspera, entre os herdeiros Blaquier e os de Hedwig e Samuel Fischer, antigos donos da tela. Nas listas de fim de ano, ela aparece à frente do Number 7A, de Pollock, vendido por US$ 181,2 milhões na Christie's em maio.",
       "fontes": [
         [
           "The Art Newspaper",
-          "https://www.theartnewspaper.com/2026/10/23/monets-monumental-iris-makes-56m-in-paris"
+          "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims"
         ],
         [
-          "Smithsonian Magazine",
-          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+          "Qazinform",
+          "https://qazinform.com/news/top-10-most-expensive-paintings-of-2026-d9d39b"
         ]
       ],
       "imagem": {
-        "url": "https://cdn.sanity.io/images/cxgd3urn/production/438a4ca1259afb01a0289b93732fd9c4c0a1a194-1701x1134.jpg?rect=0,57,1701,1021&w=1200&h=720&q=85&fit=crop&auto=format",
-        "credito": "© Micha Patault / Sotheby's (via The Art Newspaper)",
-        "alt": "Íris, de Claude Monet, no leilão da Sotheby's Paris"
+        "url": "https://cdn.sanity.io/images/cxgd3urn/production/94e8cbb85fb045a7ce74ebb8c7bd1519a8c199ad-1920x2012.jpg?rect=18,328,1664,998&w=1200&h=720&q=85&fit=crop&auto=format",
+        "credito": "Courtesy Sotheby's (via The Art Newspaper)",
+        "alt": "O leiloeiro Oliver Barker vende Castanheiras em flor, de Van Gogh, na Sotheby's"
       }
     },
     {
-      "valor": "16",
+      "valor": "160",
       "un": "mi",
-      "titulo": "Sopeira de Meissonnier vira a prata mais cara já leiloada",
-      "texto": "Encomendada em Paris entre 1734 e 1736 pelo duque de Kingston, a sopeira rococó de Juste-Aurèle Meissonnier saiu por 12,1 milhões de libras com taxas, quase US$ 16 milhões, na Christie's de Londres, em 1º de dezembro. A estimativa era de 4 a 6 milhões de libras. A peça passou por J.P. Morgan e pelo barão Thyssen-Bornemisza antes da coleção Blaquier-Arrieta; o par está no Cleveland Museum of Art.",
+      "titulo": "Rago Wright tem o melhor ano da história, puxado pela brasileira Maria Martins",
+      "texto": "A casa americana somou US$ 160 milhões em 2026, alta de 22% e o maior total de sua trajetória, com 91% dos lotes vendidos e uma segunda galeria aberta em Chelsea, Nova York. O lote mais caro do ano foi Impossible, bronze de 1946 da escultora mineira Maria Martins, vendido em maio por US$ 3,17 milhões, mais de 15 vezes a estimativa máxima e quase dez vezes o recorde anterior da artista, de US$ 329 mil.",
       "fontes": [
         [
-          "The Art Newspaper",
-          "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-£121m"
+          "ARTnews (via MENAFN)",
+          "https://menafn.com/1112159169/Bonhams-Reaches-1-Billion-In-Sales-Amid-Global-Auction-Growth"
         ],
         [
-          "Smithsonian Magazine",
-          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+          "HENI News",
+          "https://heni.com/news/article/maria-martins-impossible-2026-05-14"
         ]
       ],
       "imagem": {
-        "url": "https://cdn.sanity.io/images/cxgd3urn/production/258c18f84aac3bdffe4dc4bb8c2a224c988a449e-4000x3081.jpg?rect=0,341,4000,2400&w=1200&h=720&q=85&fit=crop&auto=format",
-        "credito": "Courtesy Christie's (via The Art Newspaper)",
-        "alt": "Sopeira de prata de Meissonnier, com caranguejo e legumes na tampa"
+        "url": "https://resources.heni.com/32c891e3-8402-4342-9f08-93f4cb6eece2.jpg?width=1024&format=jpeg",
+        "credito": "Image courtesy of Rago (via HENI News)",
+        "alt": "Impossible, escultura em bronze de Maria Martins, 1946"
       }
     },
     {
-      "valor": "12,7",
-      "un": "mi",
-      "titulo": "Pequena tela de Hilma af Klint é a obra mais cara já vendida nos países nórdicos",
-      "texto": "Ser III No. 5, óleo e grafite de 1920 com 38,5 por 29 centímetros, alcançou 128,9 milhões de coroas suecas, cerca de US$ 12,7 milhões, na Bukowskis, em Estocolmo, em 19 de novembro. A estimativa era de 6 a 8 milhões de coroas, e o preço ficou mais de 16 vezes acima dela. Antes, só duas pinturas abstratas da artista tinham ido a leilão, há mais de 30 anos.",
+      "valor": "1",
+      "un": "bi",
+      "titulo": "Bonhams chega a US$ 1 bilhão e as casas médias também crescem",
+      "texto": "A Bonhams projeta US$ 1 bilhão em leilões e vendas privadas em 2026, 3% acima de 2025, com o segmento de luxo em alta de 23%. No grupo, o destaque em arte foi Ser III No. 5, de Hilma af Klint, vendida por US$ 12,7 milhões em Estocolmo, recorde da artista. Entre as casas médias, a Freeman's fechou o ano com US$ 125 milhões, alta de 5%, liderada por Europa, de Josef Šíma, a US$ 1,52 milhão. Millennials e geração Z foram 24% dos compradores da Bonhams.",
       "fontes": [
+        [
+          "ARTnews (via MENAFN)",
+          "https://menafn.com/1112159169/Bonhams-Reaches-1-Billion-In-Sales-Amid-Global-Auction-Growth"
+        ],
         [
           "Finestre sull'Arte",
           "https://www.finestresullarte.info/en/market/a-small-painting-by-hilma-af-klint-sold-for-11-5-million-euros-a-record-in-the-nordic-countries"
-        ],
-        [
-          "Smithsonian Magazine",
-          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
         ]
       ],
       "imagem": {
@@ -88,6 +84,42 @@
     }
   ],
   "brasil": [
+    {
+      "tag": "Rio de Janeiro",
+      "titulo": "MAR reúne 115 obras de 28 países da coleção do BID",
+      "texto": "Em cartaz no Museu de Arte do Rio até fevereiro, Pluralidades Insulares traz pela primeira vez para fora da sede do Banco Interamericano de Desenvolvimento, em Washington, parte de sua coleção de quase 2 mil obras. São 115 trabalhos de artistas da América Latina e do Caribe, de nomes históricos como Victor Brecheret, Diego Rivera, Olga de Amaral e Fernando de Szyszlo a contemporâneos como Kika Carvalho, Ad Minoliti e Sheena Rose. Depois do Rio, a mostra segue para São Paulo. Entrada gratuita às terças.",
+      "fontes": [
+        [
+          "Acessa.com / Agência Brasil",
+          "https://www.acessa.com/noticias/2026/11/344770-exposicao-no-rio-mostra-obras-de-arte-de-28-paises-das-americas.html"
+        ],
+        [
+          "Brasil em Folhas",
+          "https://brasilemfolhas.com.br/2026/11/museu-de-arte-do-rio-expoe-obras-de-28-paises/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.acessa.com/_midias/jpg/2026/11/24/1050x700/1__dsc3498-1054969.jpg",
+        "credito": "Imagem: reprodução / Acessa.com (Agência Brasil)",
+        "alt": "Exposição Pluralidades Insulares no Museu de Arte do Rio"
+      }
+    },
+    {
+      "tag": "Minas Gerais",
+      "titulo": "Inhotim tem entrada gratuita amanhã, último domingo do ano",
+      "texto": "O Inhotim fecha a programação de seus 20 anos com entrada gratuita neste domingo, 27, último do mês, com retirada antecipada de ingresso; às quartas a entrada também é livre. Estão em cartaz Contraplano, de Lais Myrrha, Tororoma, de davi de jesus do nascimento, Esconjuro, de Paulo Nazareth, e Dupla Cura, de Dalton Paula. O instituto fecha em 31 de dezembro e 1º de janeiro.",
+      "fontes": [
+        [
+          "Inhotim",
+          "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.inhotim.org.br/wp-content/uploads/2026/11/Dezembro-no-Inhotim_PAGINA_YujiKodato-32.jpg-1024x1024.png",
+        "credito": "Foto: Yuji Kodato",
+        "alt": "Jardins e obras do Inhotim, em Brumadinho"
+      }
+    },
     {
       "tag": "Belo Horizonte",
       "titulo": "Marilá Dardot faz na Casa Fiat sua primeira individual em BH",
@@ -127,64 +159,32 @@
         "credito": "Imagem: reprodução / Jornal Americanense",
         "alt": "Retrospectiva Tomie Ohtake: O sol daqui, no Instituto Tomie Ohtake"
       }
-    },
-    {
-      "tag": "Minas Gerais",
-      "titulo": "Inhotim fecha o ano dos 20 anos com entrada gratuita no domingo, 27",
-      "texto": "O Inhotim encerra a programação de seus 20 anos com oficinas do Ateliê Circulante e conversas sobre o acervo ao longo de dezembro. A entrada é gratuita às quartas e no último domingo do mês, 27, com retirada antecipada de ingresso. Estão em cartaz Contraplano, de Lais Myrrha, Tororoma, de davi de jesus do nascimento, Esconjuro, de Paulo Nazareth, e Dupla Cura, de Dalton Paula. O instituto fecha nos dias 24, 25 e 31 de dezembro e em 1º de janeiro.",
-      "fontes": [
-        [
-          "Inhotim",
-          "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
-        ]
-      ],
-      "imagem": {
-        "url": "https://www.inhotim.org.br/wp-content/uploads/2026/11/Dezembro-no-Inhotim_PAGINA_YujiKodato-32.jpg-1024x1024.png",
-        "credito": "Foto: Yuji Kodato",
-        "alt": "Jardins e obras do Inhotim, em Brumadinho"
-      }
-    },
-    {
-      "tag": "São Paulo",
-      "titulo": "Museu da Língua Portuguesa reúne arte de nove países lusófonos",
-      "texto": "Com curadoria de Keyna Eleison, Tomar a Palavra/Reescrever o Mapa reúne mais de 60 obras de Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, Guiné Equatorial, São Tomé e Príncipe e Timor-Leste. Estão lá o estandarte Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, de Vik Muniz. Fica na Estação da Luz até 13 de junho; ingresso a R$ 25, grátis às terças e domingos. O museu fecha nos dias 24, 25 e 31 e em 1º de janeiro.",
-      "fontes": [
-        [
-          "Correio da Manhã",
-          "https://www.correiodamanha.com.br/nacional/sao-paulo/cultura-sp/2026/12/345291-mostra-em-sp-reune-a-arte-de-nove-paises-lusofonos.html"
-        ]
-      ],
-      "imagem": {
-        "url": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/21/lingua_portuguesa-781130.jpg",
-        "credito": "Divulgação/Museu da Língua Portuguesa (via Correio da Manhã)",
-        "alt": "Exposição Tomar a Palavra/Reescrever o Mapa"
-      }
     }
   ],
   "referencia": {
-    "k": "Referência do dia · Arquitetura",
-    "titulo": "Shigeru Ban, Paper Log House",
-    "ano": "1995",
-    "texto": "Depois do terremoto de Kobe, em 1995, Shigeru Ban desenhou casas provisórias para quem tinha perdido tudo. A fundação é feita de engradados de cerveja doados, cheios de sacos de areia; as paredes, de tubos de papelão com 106 milímetros de diâmetro e 4 de espessura, vedados entre si com fita de espuma impermeável; a cobertura, de lona de barraca. Cada unidade tem cerca de 52 metros quadrados, e o material custou menos de US$ 2 mil por casa. Tudo se desmonta e se recicla. Um modelo em escala real está agora no térreo da retrospectiva de Metz, lembrando que a obra que levou Ban ao Pritzker começou com papel e boa vontade.",
+    "k": "Referência do dia · Pintura",
+    "titulo": "Pablo Picasso, Guernica",
+    "ano": "1937",
+    "texto": "Pintado em Paris entre 1º de maio e 4 de junho de 1937 para o pavilhão da República Espanhola na Exposição Internacional, o óleo de 3,49 por 7,77 metros responde ao bombardeio da cidade basca pela aviação alemã e italiana. Com a guerra, Picasso deixou a tela sob a guarda do MoMA, em Nova York, e em 1958 estendeu o empréstimo até que a democracia voltasse à Espanha; ela chegou a Madri em 1981 e está no Reina Sofía desde 1992. A obra volta ao noticiário por um detalhe contábil: no inventário que o museu enviou ao Congresso espanhol, Guernica aparece avaliada em zero euro, porque seu valor é considerado incalculável. O resto do acervo recebeu valores.",
     "fontes": [
       [
-        "Architect Magazine",
-        "https://www.architectmagazine.com/?p=177524"
+        "Museo Reina Sofía",
+        "https://museoreinasofia.es/en/collections/artwork/guernica-0"
       ],
       [
-        "Shigeru Ban Architects",
-        "https://shigerubanarchitects.com/old/works/1995_paper_log_house_kobe/index.html"
+        "Merca2",
+        "https://www.merca2.es/2026/12/22/guernica-valoracion-cero-arte-activo-2587237/"
       ]
     ],
     "imagem": {
-      "url": "https://www.architectmagazine.com/wp-content/uploads/sites/5/2014/e1f9d5e9-16f8-422b-9946-393235aeede9.jpg",
-      "credito": "Fotos: Takanobu Sakuma e Hiroyuki Hirai (via Architect Magazine)",
-      "alt": "Paper Log House, de Shigeru Ban, em Kobe"
+      "url": "https://recursos.museoreinasofia.es/styles/large_landscape/public/Obra/DE00050_2.jpg.webp",
+      "credito": "Imagem: reprodução / Museo Nacional Centro de Arte Reina Sofía",
+      "alt": "Guernica, de Pablo Picasso, 1937"
     }
   },
   "fotografia": {
-    "titulo": "Eggleston, das cores do Mississippi aos primeiros preto e branco, em Londres",
-    "texto": "A Photographers' Gallery mantém até 21 de fevereiro William Eggleston: All that goes unnoticed, que junta as fotos coloridas que tornaram o americano uma referência a cópias em preto e branco anteriores, menos conhecidas. Estão lá as séries Dust Bells (c. 1970-74), Chromes (c. 1970-73) e Los Alamos (1971-74), além da conhecida imagem do triciclo de Memphis, de 1969. Foi John Szarkowski quem levou Eggleston ao MoMA, numa individual em 1976 recebida com desconfiança pela crítica; meio século depois, seu olhar sobre o banal virou vocabulário comum da fotografia e do cinema.",
+    "titulo": "Tate Modern conta como a fotografia quis ser arte, do pictorialismo ao pós-guerra",
+    "texto": "Até 21 de fevereiro, Light and Magic: The Birth of Art Photography reúne na Tate Modern cerca de 200 cópias de época de mais de 80 fotógrafos, em quatro capítulos, na primeira grande mostra do museu dedicada ao pictorialismo, movimento que, a partir do fim do século 19, usou foco suave, papéis e processos artesanais para aproximar a fotografia da pintura. Há Peter Henry Emerson, Alfred Stieglitz, Robert Demachy, Edward Steichen e Paul Strand, mas também nomes fora do eixo euro-americano, como o chinês Luo Bonian, o cingalês Lionel Wendt, o japonês Shigeru Onishi e Ho Fan, de Hong Kong. Para a curadora Charmaine Toh, o pictorialismo foi, no fundo, o desejo de ver a fotografia aceita como arte.",
     "prazos": [
       [
         "Oppo Photography Awards",
@@ -209,18 +209,18 @@
     ],
     "fontes": [
       [
-        "AnOther Magazine",
-        "https://www.anothermag.com/art-photography/17565/william-eggleston-the-photographers-gallery-all-that-goes-unnoticed"
+        "Tate",
+        "https://www.tate.org.uk/press/press-releases/light-and-magic-october-press-release"
       ],
       [
-        "Amateur Photographer",
-        "https://amateurphotographer.com/latest/articles/best-photography-exhibitions-to-see/"
+        "The Art Newspaper",
+        "https://www.theartnewspaper.com/2026/10/16/tate-modern-exhibitions-explores-pictorialism-and-the-birth-of-soft-focus-photography"
       ]
     ],
     "imagem": {
-      "url": "https://images-prod.anothermag.com/1200/0-0-2923-1949/azure/another-prod/470/9/479582.jpg",
-      "credito": "William Eggleston, Untitled (Woman and Children in Car), da série Dust Bells, c. 1970-74. Wilson Centre for Photography; © Eggleston Artistic Trust, cortesia do Trust e David Zwirner (via AnOther Magazine)",
-      "alt": "Mulher e crianças num carro, fotografia de William Eggleston"
+      "url": "https://cdn.sanity.io/images/cxgd3urn/production/f50009878932d05a34c6e6fd9ba3a43133501eab-2489x3254.jpg",
+      "credito": "Luo Bonian, Drawing Water from a Well (1932). Courtesy Luo Bonian Art Foundation and Three Shadows +3 Gallery (via The Art Newspaper)",
+      "alt": "Fotografia pictorialista de Luo Bonian, 1932"
     }
   },
   "agenda": [
@@ -274,9 +274,9 @@
     ],
     [
       "2027-02-21",
-      "William Eggleston · All that goes unnoticed",
-      "Último dia na Photographers' Gallery, Londres",
-      "https://www.anothermag.com/art-photography/17565/william-eggleston-the-photographers-gallery-all-that-goes-unnoticed"
+      "Light and Magic · The Birth of Art Photography",
+      "Último dia na Tate Modern, Londres",
+      "https://www.tate.org.uk/press/press-releases/light-and-magic-october-press-release"
     ],
     [
       "2027-03-28",
