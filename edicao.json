@@ -1,113 +1,89 @@
 {
-  "data": "2026-12-26",
-  "numero": 26,
+  "data": "2026-12-27",
+  "numero": 27,
   "destaque": {
-    "kicker": "Arquitetura · Museu",
-    "titulo": "Herzog & de Meuron entregam o novo Memphis Art Museum, de madeira e tijolo, à beira do Mississippi",
-    "texto": "O museu de arte mais antigo e maior do Tennessee, fundado em 1916, ganhou sede nova no centro de Memphis, de frente para o rio Mississippi. Aberto ao público em 6 de dezembro com uma festa gratuita, o edifício dos suíços Herzog & de Meuron tem cerca de 11,5 mil metros quadrados num terreno de dois acres, com o escritório local archimania como arquiteto responsável e paisagismo do OLIN. É um pavilhão baixo: estrutura de madeira laminada de pinho-amarelo do sul dos Estados Unidos, aparente por dentro e revestida de alvenaria por fora, com as galerias distribuídas num único pavimento em anel, em volta de um pátio central. Há ainda teatro de 175 lugares, salas de aula, ateliês, loja e café. Do lado de fora, a Hyde Square, praça de uso público de cerca de 930 metros quadrados, e o Skyline Park, cobertura-jardim de uns 4,6 mil metros quadrados com um percurso de 400 metros, além de um anfiteatro voltado para o rio e uma praça de pedestres ligada à histórica Cossitt Library. A abertura traz Making Beauty, panorama do estúdio fotográfico Hooks Brothers (1907-1984), que registrou a vida negra no Sul americano, 15 recortes temáticos do acervo e quatro obras encomendadas a Jordan Ann Craig, Yunhee Min, Carlos Rosales-Silva e Eso Tolson. O museu prevê mais de 400 atividades por ano.",
-    "leitura": "Para arquitetos, o projeto mostra outra face de Herzog & de Meuron: em vez do gesto escultórico, um museu horizontal, de madeira e tijolo, pensado para ser atravessado a pé e usado pela cidade, com a cobertura transformada em parque. Para colecionadores e fotógrafos, a escolha de abrir com um estúdio de retratos local diz muito sobre o lugar que a fotografia ocupa hoje nos museus.",
+    "kicker": "Museus · Acervo",
+    "titulo": "Brooklyn Museum soma mais de 300 obras ao acervo em 2026, de Modigliani a Wangechi Mutu",
+    "texto": "O Brooklyn Museum, em Nova York, divulgou o balanço de aquisições do ano: mais de 300 obras incorporadas entre dezembro de 2025 e outubro de 2026, distribuídas pelos 12 departamentos curatoriais, quase todas vindas de doações e não de compras no mercado. O conjunto mais vistoso é o da Henry and Rose Pearlman Foundation, somado ao espólio de Marge Scheuer: 31 obras europeias, entre elas os retratos de Jean Cocteau, de 1916, e de Léon Indenbaum pintados por Modigliani, uma cabeça esculpida em pedra pelo artista por volta de 1910-11, além de trabalhos de Degas, Dürer, Gauguin, Toulouse-Lautrec e Soutine. Na fotografia, a doação de Anne Hoy trouxe mais de 70 imagens, das quais 53 pequenas cópias do peruano Martín Chambi feitas em Machu Picchu nos anos 1930. Entram ainda a primeira pintura de Wangechi Mutu na coleção, La Petite Mort, o primeiro artista contemporâneo ruandês do museu, Serge Alain Nitegeka, dois trabalhos da série Phenomenological New York, de Bettina Grossman, Untitled (Exaltation), de Norman Lewis, um Frank Stella dos anos 1980, a escultura Directed (West), de Rose B. Simpson, e o primeiro rolo do monge zen Sengai Gibon no departamento de arte asiática. Nomes como Rachel Harrison, Mohau Modisakeng, Lakin Ogunbanwo e Tesfaye Urgessa completam a lista. Parte do presente Pearlman já está em cartaz em Cézanne to Modigliani; uma mostra de aquisições contemporâneas abre em 19 de fevereiro, e a ala de arte africana, redesenhada, reabre em setembro de 2027.",
+    "leitura": "Para colecionadores, o balanço mostra que um grande museu ainda se faz sobretudo de doações, e que o destino de uma coleção particular pode ser tão decisivo quanto o leilão. Para fotógrafos, chama atenção o peso dado a Martín Chambi, autor quéchua que documentou os Andes de dentro, num ano em que o acervo também abriu espaço para artistas africanos e indígenas contemporâneos.",
     "fontes": [
       [
-        "ArchDaily",
-        "https://www.archdaily.com/1189702/herzog-and-de-meurons-memphis-art-museum-opens-to-the-public-on-december-6-2026"
+        "ARTCENTRON",
+        "https://artcentron.com/2026/12/23/brooklyn-museum-acquisitions-300-artworks/"
+      ],
+      [
+        "Art Insider",
+        "https://www.art-insider.com/brooklyn-museum-added-more-than-300-works-in-2026-these-are-the-ones-to-look-for/9703"
       ]
     ],
     "imagem": {
-      "url": "https://images.adsttc.com/media/images/6b11/78fb/1c72/c901/8964/4945/large_jpg/herzog-and-de-meurons-memphis-art-museum-opens-to-the-public-on-december-6-2026_5.jpg?1796307205",
-      "credito": "Foto: © Iwan Baan (via ArchDaily)",
-      "alt": "Memphis Art Museum, de Herzog & de Meuron, à beira do rio Mississippi"
+      "url": "https://www.art-insider.com/wp-content/uploads/2026/12/modigliani-jean-cocteau-brooklyn-museum-artwork.jpg",
+      "credito": "Amedeo Modigliani, Jean Cocteau, 1916. Domínio público, via Wikimedia Commons (via Art Insider)",
+      "alt": "Retrato de Jean Cocteau pintado por Amedeo Modigliani em 1916"
     }
   },
   "leiloes": [
     {
-      "valor": "190,4",
+      "valor": "2,7",
       "un": "mi",
-      "titulo": "Castanheiras de Van Gogh fecham 2026 como o lote mais caro do ano",
-      "texto": "Vendida na Sotheby's de Nova York em 18 de novembro, Castanheiras em flor, de 1890, saiu por US$ 165 milhões no martelo, US$ 190,4 milhões com taxas, recorde para o artista; o anterior, de US$ 117 milhões, era de 2022. A venda só foi possível depois de um acordo, anunciado na véspera, entre os herdeiros Blaquier e os de Hedwig e Samuel Fischer, antigos donos da tela. Nas listas de fim de ano, ela aparece à frente do Number 7A, de Pollock, vendido por US$ 181,2 milhões na Christie's em maio.",
+      "titulo": "Grande Onda de Hokusai faz 2,7 milhões de euros e recorde para gravura japonesa",
+      "texto": "Uma prova de A Grande Onda de Kanagawa, da série Trinta e seis vistas do monte Fuji, foi vendida por 2,7 milhões de euros, cerca de R$ 16,7 milhões, pela Audap & Associés no Hôtel Drouot, em Paris, resultado anunciado em 11 de dezembro. A estimativa era de 500 mil a 600 mil euros. Guardada por décadas numa coleção particular francesa, a folha da década de 1830 seria uma das primeiras tiragens, com o azul da Prússia combinado ao índigo. O preço é apontado como recorde para uma gravura japonesa em leilão; o comprador não foi revelado.",
       "fontes": [
         [
-          "The Art Newspaper",
-          "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims"
-        ],
-        [
-          "Qazinform",
-          "https://qazinform.com/news/top-10-most-expensive-paintings-of-2026-d9d39b"
+          "Times Brasil",
+          "https://timesbrasil.com.br/entretenimento/artes/a-grande-onda-de-hokusai-e-leiloada-por-r-167-milhoes-em-paris/"
         ]
       ],
       "imagem": {
-        "url": "https://cdn.sanity.io/images/cxgd3urn/production/94e8cbb85fb045a7ce74ebb8c7bd1519a8c199ad-1920x2012.jpg?rect=18,328,1664,998&w=1200&h=720&q=85&fit=crop&auto=format",
-        "credito": "Courtesy Sotheby's (via The Art Newspaper)",
-        "alt": "O leiloeiro Oliver Barker vende Castanheiras em flor, de Van Gogh, na Sotheby's"
+        "url": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/12/8e75f156-kanagawa-hokusai.webp",
+        "credito": "Imagem: reprodução / Times Brasil",
+        "alt": "A Grande Onda de Kanagawa, xilogravura de Katsushika Hokusai"
       }
     },
     {
-      "valor": "160",
-      "un": "mi",
-      "titulo": "Rago Wright tem o melhor ano da história, puxado pela brasileira Maria Martins",
-      "texto": "A casa americana somou US$ 160 milhões em 2026, alta de 22% e o maior total de sua trajetória, com 91% dos lotes vendidos e uma segunda galeria aberta em Chelsea, Nova York. O lote mais caro do ano foi Impossible, bronze de 1946 da escultora mineira Maria Martins, vendido em maio por US$ 3,17 milhões, mais de 15 vezes a estimativa máxima e quase dez vezes o recorde anterior da artista, de US$ 329 mil.",
-      "fontes": [
-        [
-          "ARTnews (via MENAFN)",
-          "https://menafn.com/1112159169/Bonhams-Reaches-1-Billion-In-Sales-Amid-Global-Auction-Growth"
-        ],
-        [
-          "HENI News",
-          "https://heni.com/news/article/maria-martins-impossible-2026-05-14"
-        ]
-      ],
-      "imagem": {
-        "url": "https://resources.heni.com/32c891e3-8402-4342-9f08-93f4cb6eece2.jpg?width=1024&format=jpeg",
-        "credito": "Image courtesy of Rago (via HENI News)",
-        "alt": "Impossible, escultura em bronze de Maria Martins, 1946"
-      }
-    },
-    {
-      "valor": "1",
+      "valor": "20",
       "un": "bi",
-      "titulo": "Bonhams chega a US$ 1 bilhão e as casas médias também crescem",
-      "texto": "A Bonhams projeta US$ 1 bilhão em leilões e vendas privadas em 2026, 3% acima de 2025, com o segmento de luxo em alta de 23%. No grupo, o destaque em arte foi Ser III No. 5, de Hilma af Klint, vendida por US$ 12,7 milhões em Estocolmo, recorde da artista. Entre as casas médias, a Freeman's fechou o ano com US$ 125 milhões, alta de 5%, liderada por Europa, de Josef Šíma, a US$ 1,52 milhão. Millennials e geração Z foram 24% dos compradores da Bonhams.",
+      "titulo": "Leilões passam de US$ 20 bilhões no ano pela primeira vez",
+      "texto": "Somadas Sotheby's (US$ 9,7 bilhões) e Christie's (US$ 8,5 bilhões) a Phillips, Bonhams e às casas de carros clássicos, o setor de leilões ultrapassou pela primeira vez US$ 20 bilhões em 2026. Os carros clássicos sozinhos fizeram US$ 6,7 bilhões, alta de 46%, com um Shelby Cobra Daytona Coupe de 1964 a US$ 42,9 milhões; o tiranossauro Gus saiu por US$ 50,1 milhões. Na lista de recordes do ano da Smithsonian, ao lado do Van Gogh de US$ 190,4 milhões e do Íris de Monet a US$ 56,2 milhões, aparecem os 15 espelhos de Claude Lalanne que pertenceram a Yves Saint Laurent e até um atum-azul de 243 quilos vendido por US$ 3,2 milhões em Tóquio.",
       "fontes": [
         [
-          "ARTnews (via MENAFN)",
-          "https://menafn.com/1112159169/Bonhams-Reaches-1-Billion-In-Sales-Amid-Global-Auction-Growth"
+          "Space Money",
+          "https://www.spacemoney.com.br/economia/leiloes-de-arte-batem-recorde-2026/"
         ],
         [
-          "Finestre sull'Arte",
-          "https://www.finestresullarte.info/en/market/a-small-painting-by-hilma-af-klint-sold-for-11-5-million-euros-a-record-in-the-nordic-countries"
+          "Smithsonian Magazine",
+          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
         ]
       ],
       "imagem": {
-        "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/hilma-af-klint-ser-iii-no-5-bukowskis-2.jpg",
-        "credito": "Photo: Moderna Museet, Stockholm / Hilma af Klint Foundation (via Finestre sull'Arte)",
-        "alt": "Ser III No. 5, pintura abstrata de Hilma af Klint, 1920"
+        "url": "https://th-thumbnailer.cdn-si-edu.com/0Y51EYff9TqevWVK_B3oNZ5ALpk=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/50/d0/50d066cd-9a36-46a1-bf9e-f758033c80a2/auctions2.png",
+        "credito": "Ilustração de Meilan Solly; imagens via Christie's, Sotheby's e Heritage Auctions (via Smithsonian Magazine)",
+        "alt": "Montagem com lotes recordistas de 2026, entre eles o vestido de Diana e a guitarra de David Gilmour"
+      }
+    },
+    {
+      "valor": "26,6",
+      "un": "mi",
+      "titulo": "Aos 86 anos, K. Laxma Goud bate o próprio recorde com tela pintada este ano",
+      "texto": "Uma obra sem título de 2026, acrílica sobre o verso de uma chapa de acrílico, do indiano K. Laxma Goud foi arrematada por 2,66 crore de rúpias, ou 26,6 milhões de rúpias, cerca de US$ 295,8 mil, no leilão Historic Masterpieces da AstaGuru, em Mumbai, em 21 de dezembro. O valor ficou acima da estimativa mínima e superou o recorde anterior do artista, de US$ 231,4 mil, alcançado em 2021 por uma tela de 1980. É raro um trabalho recém-saído do ateliê liderar o mercado de um veterano.",
+      "fontes": [
+        [
+          "Stupid Dope",
+          "https://stupiddope.com/2026/12/record-no-6-of-2027-a-painting-finished-this-year-just-reset-an-86-year-old-artists-ceiling-in-mumbai/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://stupiddope.com/wp-content/uploads/2026/12/k-laxma-goud-auction-record-untitled-2026.jpg",
+        "credito": "Image courtesy of Astaguru (via Stupid Dope)",
+        "alt": "Pintura sem título de K. Laxma Goud, 2026"
       }
     }
   ],
   "brasil": [
     {
-      "tag": "Rio de Janeiro",
-      "titulo": "MAR reúne 115 obras de 28 países da coleção do BID",
-      "texto": "Em cartaz no Museu de Arte do Rio até fevereiro, Pluralidades Insulares traz pela primeira vez para fora da sede do Banco Interamericano de Desenvolvimento, em Washington, parte de sua coleção de quase 2 mil obras. São 115 trabalhos de artistas da América Latina e do Caribe, de nomes históricos como Victor Brecheret, Diego Rivera, Olga de Amaral e Fernando de Szyszlo a contemporâneos como Kika Carvalho, Ad Minoliti e Sheena Rose. Depois do Rio, a mostra segue para São Paulo. Entrada gratuita às terças.",
-      "fontes": [
-        [
-          "Acessa.com / Agência Brasil",
-          "https://www.acessa.com/noticias/2026/11/344770-exposicao-no-rio-mostra-obras-de-arte-de-28-paises-das-americas.html"
-        ],
-        [
-          "Brasil em Folhas",
-          "https://brasilemfolhas.com.br/2026/11/museu-de-arte-do-rio-expoe-obras-de-28-paises/"
-        ]
-      ],
-      "imagem": {
-        "url": "https://www.acessa.com/_midias/jpg/2026/11/24/1050x700/1__dsc3498-1054969.jpg",
-        "credito": "Imagem: reprodução / Acessa.com (Agência Brasil)",
-        "alt": "Exposição Pluralidades Insulares no Museu de Arte do Rio"
-      }
-    },
-    {
       "tag": "Minas Gerais",
-      "titulo": "Inhotim tem entrada gratuita amanhã, último domingo do ano",
-      "texto": "O Inhotim fecha a programação de seus 20 anos com entrada gratuita neste domingo, 27, último do mês, com retirada antecipada de ingresso; às quartas a entrada também é livre. Estão em cartaz Contraplano, de Lais Myrrha, Tororoma, de davi de jesus do nascimento, Esconjuro, de Paulo Nazareth, e Dupla Cura, de Dalton Paula. O instituto fecha em 31 de dezembro e 1º de janeiro.",
+      "titulo": "Inhotim tem entrada gratuita hoje, último domingo do ano",
+      "texto": "O Inhotim encerra a programação de seus 20 anos com entrada gratuita neste domingo, 27, último do mês, mediante retirada antecipada do ingresso; às quartas a entrada também é livre. Estão em cartaz Contraplano, de Lais Myrrha, Tororoma, de davi de jesus do nascimento, Esconjuro, de Paulo Nazareth, e Dupla Cura, de Dalton Paula. O instituto fecha nos dias 31 de dezembro e 1º de janeiro.",
       "fontes": [
         [
           "Inhotim",
@@ -142,6 +118,46 @@
     },
     {
       "tag": "São Paulo",
+      "titulo": "Acervo de Emanoel Araujo fica no Museu Afro Brasil até janeiro",
+      "texto": "Prorrogada até 31 de janeiro, Afríquia: o artista como colecionador reúne no Pavilhão Padre Manoel da Nóbrega, no Ibirapuera, mais de 200 peças da coleção pessoal de Emanoel Araujo (1940-2022), fundador do museu, sob curadoria de Gabrielle Nascimento. Há esculturas, pinturas, fotografias históricas, livros, discos e tecidos, com destaque para máscaras Gelede e Egungun de origem iorubá e obras contemporâneas da Nigéria e do Benin. O título vem da Suíte Afríquia, série de xilogravuras que o artista fez em 1977, depois de ir à Nigéria para o festival Festac 77. Entrada gratuita às quartas.",
+      "fontes": [
+        [
+          "Catraca Livre",
+          "https://catracalivre.com.br/gira/exposicao-afriquia-o-artista-como-colecionador-museu-afro-brasil-emanoel-araujo-sp/"
+        ],
+        [
+          "BRA1 Notícias / Agência SP",
+          "https://www.bra1.com.br/geral/id-758858/ultimos_dias_museus_de_sp_tem_exposicoes_e_oficinas_para_fechar_o_ano"
+        ]
+      ],
+      "imagem": {
+        "url": "https://catracalivre.com.br/i/y8JfPMDvemqmvMtMR1X2UPWpBwo01iVqIEfEDMTymkc/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8wNi9veGUtZGUteGFuZ28taW5zaWduaWEtZGUteGFuZ28tc2VjdWxvLXh4LWUxNzgyMzE2MzM5MTIzLmpwZw",
+        "credito": "Divulgação 4FCOM Assessoria / Acervo do Museu Afro Brasil (via Catraca Livre)",
+        "alt": "Peça da coleção de Emanoel Araujo na mostra Afríquia, no Museu Afro Brasil"
+      }
+    },
+    {
+      "tag": "Rio de Janeiro",
+      "titulo": "MAR reúne 115 obras de 28 países da coleção do BID",
+      "texto": "Em cartaz no Museu de Arte do Rio até fevereiro, Pluralidades Insulares traz pela primeira vez para fora da sede do Banco Interamericano de Desenvolvimento, em Washington, parte de sua coleção de quase 2 mil obras. São 115 trabalhos de artistas da América Latina e do Caribe, de nomes históricos como Victor Brecheret, Diego Rivera, Olga de Amaral e Fernando de Szyszlo a contemporâneos como Kika Carvalho, Ad Minoliti e Sheena Rose. Depois do Rio, a mostra segue para São Paulo. Entrada gratuita às terças.",
+      "fontes": [
+        [
+          "Acessa.com / Agência Brasil",
+          "https://www.acessa.com/noticias/2026/11/344770-exposicao-no-rio-mostra-obras-de-arte-de-28-paises-das-americas.html"
+        ],
+        [
+          "Brasil em Folhas",
+          "https://brasilemfolhas.com.br/2026/11/museu-de-arte-do-rio-expoe-obras-de-28-paises/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.acessa.com/_midias/jpg/2026/11/24/1050x700/1__dsc3498-1054969.jpg",
+        "credito": "Imagem: reprodução / Acessa.com (Agência Brasil)",
+        "alt": "Exposição Pluralidades Insulares no Museu de Arte do Rio"
+      }
+    },
+    {
+      "tag": "São Paulo",
       "titulo": "Instituto Tomie Ohtake faz 25 anos com retrospectiva da artista",
       "texto": "Em cartaz até 21 de fevereiro, Tomie Ohtake: O sol daqui reúne cerca de 150 itens, entre eles uns 100 quadros, em percurso cronológico por mais de seis décadas, da figuração inicial à abstração, às gravuras e às obras públicas, como as esculturas da avenida 23 de Maio. Cartas, fotos, estudos e recortes de jornal saídos da casa-ateliê mostram o processo. A curadoria é de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo. O instituto abre também um espaço permanente dedicado à artista. Entrada gratuita.",
       "fontes": [
@@ -162,29 +178,29 @@
     }
   ],
   "referencia": {
-    "k": "Referência do dia · Pintura",
-    "titulo": "Pablo Picasso, Guernica",
-    "ano": "1937",
-    "texto": "Pintado em Paris entre 1º de maio e 4 de junho de 1937 para o pavilhão da República Espanhola na Exposição Internacional, o óleo de 3,49 por 7,77 metros responde ao bombardeio da cidade basca pela aviação alemã e italiana. Com a guerra, Picasso deixou a tela sob a guarda do MoMA, em Nova York, e em 1958 estendeu o empréstimo até que a democracia voltasse à Espanha; ela chegou a Madri em 1981 e está no Reina Sofía desde 1992. A obra volta ao noticiário por um detalhe contábil: no inventário que o museu enviou ao Congresso espanhol, Guernica aparece avaliada em zero euro, porque seu valor é considerado incalculável. O resto do acervo recebeu valores.",
+    "k": "Referência do dia · Instalação",
+    "titulo": "Tracey Emin, My Bed",
+    "ano": "1998",
+    "texto": "A cama desfeita, com lençóis manchados, garrafas, embalagens, chinelos e objetos íntimos espalhados no chão, foi montada por Tracey Emin a partir do quarto onde passou dias deprimida depois de um rompimento. Exposta na Tate em 1999, quando a artista concorreu ao Turner Prize, virou um dos símbolos da geração dos Young British Artists e da discussão sobre o que pode ser arte. Em 2014 foi vendida na Christie's de Londres para o colecionador alemão Christian Duerckheim, que a emprestou à Tate. Volta à lista dos destaques de 2026: a retrospectiva A Second Life, que a Tate Modern dedicou a Emin, foi escolhida pelo crítico Andrew Russeth, da Artnet, entre as dez melhores mostras do ano.",
     "fontes": [
       [
-        "Museo Reina Sofía",
-        "https://museoreinasofia.es/en/collections/artwork/guernica-0"
+        "Tate",
+        "https://tate.org.uk/whats-on/tate-modern/tracey-emin"
       ],
       [
-        "Merca2",
-        "https://www.merca2.es/2026/12/22/guernica-valoracion-cero-arte-activo-2587237/"
+        "Artnet News",
+        "https://news.artnet.com/art-world/2026-best-art-shows-2851609"
       ]
     ],
     "imagem": {
-      "url": "https://recursos.museoreinasofia.es/styles/large_landscape/public/Obra/DE00050_2.jpg.webp",
-      "credito": "Imagem: reprodução / Museo Nacional Centro de Arte Reina Sofía",
-      "alt": "Guernica, de Pablo Picasso, 1937"
+      "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/eminmybed.width-600.jpg",
+      "credito": "Courtesy The Saatchi Gallery, London / Photograph by Prudence Cuming Associates Ltd. Lent by The Duerckheim Collection (via Tate)",
+      "alt": "My Bed, instalação de Tracey Emin, 1998"
     }
   },
   "fotografia": {
-    "titulo": "Tate Modern conta como a fotografia quis ser arte, do pictorialismo ao pós-guerra",
-    "texto": "Até 21 de fevereiro, Light and Magic: The Birth of Art Photography reúne na Tate Modern cerca de 200 cópias de época de mais de 80 fotógrafos, em quatro capítulos, na primeira grande mostra do museu dedicada ao pictorialismo, movimento que, a partir do fim do século 19, usou foco suave, papéis e processos artesanais para aproximar a fotografia da pintura. Há Peter Henry Emerson, Alfred Stieglitz, Robert Demachy, Edward Steichen e Paul Strand, mas também nomes fora do eixo euro-americano, como o chinês Luo Bonian, o cingalês Lionel Wendt, o japonês Shigeru Onishi e Ho Fan, de Hong Kong. Para a curadora Charmaine Toh, o pictorialismo foi, no fundo, o desejo de ver a fotografia aceita como arte.",
+    "titulo": "Duzentos anos depois de Niépce, Paris celebra a fotografia em nove mostras",
+    "texto": "O inverno parisiense virou uma comemoração dos 200 anos da fotografia. O Louvre reúne até 3 de maio mais de 300 imagens sobre o museu e a câmera, dos anos 1820 a hoje; a Bourse de Commerce mostra até 18 de janeiro Remember Me, com cerca de 700 obras da Coleção Pinault e uma sala com quase 450 fotos de Irving Penn, que também está na MEP, com Penn & Fashion, até 17 de janeiro. A BnF dedica uma mostra à fotografia japonesa do pós-guerra, com uns 100 autores, as Catacumbas recebem Nadar, e o Hangar Y, em Meudon, a Paris noturna de Brassaï, até 21 de fevereiro. Fora da capital, o Museu Nicéphore Niépce, em Chalon-sur-Saône, exibe até junho Vista da janela em Le Gras, a fotografia mais antiga que se conhece, cuja placa normalmente fica na Universidade do Texas, em Austin.",
     "prazos": [
       [
         "Oppo Photography Awards",
@@ -209,18 +225,14 @@
     ],
     "fontes": [
       [
-        "Tate",
-        "https://www.tate.org.uk/press/press-releases/light-and-magic-october-press-release"
-      ],
-      [
-        "The Art Newspaper",
-        "https://www.theartnewspaper.com/2026/10/16/tate-modern-exhibitions-explores-pictorialism-and-the-birth-of-soft-focus-photography"
+        "DailyArt Magazine",
+        "https://www.dailyartmagazine.com/200-years-after-niepce-what-we-saw-at-paris-photo-2026/"
       ]
     ],
     "imagem": {
-      "url": "https://cdn.sanity.io/images/cxgd3urn/production/f50009878932d05a34c6e6fd9ba3a43133501eab-2489x3254.jpg",
-      "credito": "Luo Bonian, Drawing Water from a Well (1932). Courtesy Luo Bonian Art Foundation and Three Shadows +3 Gallery (via The Art Newspaper)",
-      "alt": "Fotografia pictorialista de Luo Bonian, 1932"
+      "url": "https://www.dailyartmagazine.com/wp-content/uploads/2026/11/x-2026_12_11_PARIS_PHOTO_03-1024x675.jpg",
+      "credito": "Foto: Maciej Jędrzejewski (via DailyArt Magazine)",
+      "alt": "Visitantes na Paris Photo 2026, no Grand Palais"
     }
   },
   "agenda": [
@@ -243,16 +255,16 @@
       "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
     ],
     [
+      "2027-01-18",
+      "Remember Me · Coleção Pinault",
+      "Último dia na Bourse de Commerce, Paris, com sala de Irving Penn",
+      "https://www.dailyartmagazine.com/200-years-after-niepce-what-we-saw-at-paris-photo-2026/"
+    ],
+    [
       "2027-01-21",
       "In a Modernist Light",
       "Leilão de fotografia na Christie's, Nova York",
       "https://artdaily.com/news/204169/Christie-s-New-York-presents-In-a-Modernist-Light--Masterworks-of-Photography"
-    ],
-    [
-      "2027-01-24",
-      "Arte em Grandes Formatos",
-      "Último dia no Museu Inimá de Paula, BH",
-      "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
     ],
     [
       "2027-01-24",
@@ -262,27 +274,27 @@
     ],
     [
       "2027-01-31",
+      "Afríquia: o artista como colecionador",
+      "Último dia no Museu Afro Brasil, São Paulo",
+      "https://www.bra1.com.br/geral/id-758858/ultimos_dias_museus_de_sp_tem_exposicoes_e_oficinas_para_fechar_o_ano"
+    ],
+    [
+      "2027-01-31",
       "A construção da forma",
       "Último dia na Casa Fiat de Cultura, BH",
       "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
+    ],
+    [
+      "2027-02-19",
+      "Recent Acquisitions of Contemporary Art",
+      "Abertura no Brooklyn Museum, Nova York",
+      "https://artcentron.com/2026/12/23/brooklyn-museum-acquisitions-300-artworks/"
     ],
     [
       "2027-02-21",
       "Tomie Ohtake: O sol daqui",
       "Último dia no Instituto Tomie Ohtake, São Paulo",
       "https://jornalamericanense.com.br/cultura/exposicao-reune-150-obras-de-tomie-ohtake-e-revela-detalhes-ineditos-de-sua-trajetoria-artistica/"
-    ],
-    [
-      "2027-02-21",
-      "Light and Magic · The Birth of Art Photography",
-      "Último dia na Tate Modern, Londres",
-      "https://www.tate.org.uk/press/press-releases/light-and-magic-october-press-release"
-    ],
-    [
-      "2027-03-28",
-      "6º Prêmio Décio Noviello",
-      "Último dia no Palácio das Artes, BH",
-      "https://www.agenciaminas.mg.gov.br/evento/exposicoes-do-6-premio-decio-noviello-de-artes-visuais-discutem-a-relacao-com-o-sagrado-e-a-construcao-de-identidades"
     ]
   ]
 }
