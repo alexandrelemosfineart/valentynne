@@ -1,206 +1,162 @@
 {
-  "data": "2026-12-27",
-  "numero": 27,
+  "data": "2026-12-28",
+  "numero": 28,
   "destaque": {
-    "kicker": "Museus · Acervo",
-    "titulo": "Brooklyn Museum soma mais de 300 obras ao acervo em 2026, de Modigliani a Wangechi Mutu",
-    "texto": "O Brooklyn Museum, em Nova York, divulgou o balanço de aquisições do ano: mais de 300 obras incorporadas entre dezembro de 2025 e outubro de 2026, distribuídas pelos 12 departamentos curatoriais, quase todas vindas de doações e não de compras no mercado. O conjunto mais vistoso é o da Henry and Rose Pearlman Foundation, somado ao espólio de Marge Scheuer: 31 obras europeias, entre elas os retratos de Jean Cocteau, de 1916, e de Léon Indenbaum pintados por Modigliani, uma cabeça esculpida em pedra pelo artista por volta de 1910-11, além de trabalhos de Degas, Dürer, Gauguin, Toulouse-Lautrec e Soutine. Na fotografia, a doação de Anne Hoy trouxe mais de 70 imagens, das quais 53 pequenas cópias do peruano Martín Chambi feitas em Machu Picchu nos anos 1930. Entram ainda a primeira pintura de Wangechi Mutu na coleção, La Petite Mort, o primeiro artista contemporâneo ruandês do museu, Serge Alain Nitegeka, dois trabalhos da série Phenomenological New York, de Bettina Grossman, Untitled (Exaltation), de Norman Lewis, um Frank Stella dos anos 1980, a escultura Directed (West), de Rose B. Simpson, e o primeiro rolo do monge zen Sengai Gibon no departamento de arte asiática. Nomes como Rachel Harrison, Mohau Modisakeng, Lakin Ogunbanwo e Tesfaye Urgessa completam a lista. Parte do presente Pearlman já está em cartaz em Cézanne to Modigliani; uma mostra de aquisições contemporâneas abre em 19 de fevereiro, e a ala de arte africana, redesenhada, reabre em setembro de 2027.",
-    "leitura": "Para colecionadores, o balanço mostra que um grande museu ainda se faz sobretudo de doações, e que o destino de uma coleção particular pode ser tão decisivo quanto o leilão. Para fotógrafos, chama atenção o peso dado a Martín Chambi, autor quéchua que documentou os Andes de dentro, num ano em que o acervo também abriu espaço para artistas africanos e indígenas contemporâneos.",
+    "kicker": "Museus · Descoberta",
+    "titulo": "Crucifixo de 200 anos aparece escondido atrás de retrato de Hernán Cortés no Gilcrease Museum",
+    "texto": "Ao revisar o acervo para a reabertura, marcada para 6 de março de 2027, conservadores do Gilcrease Museum, em Tulsa, no estado americano de Oklahoma, encontraram uma pintura inteira colada no verso de outra. O retrato a óleo do conquistador Hernán Cortés, provavelmente mexicano e do século 19, doado ao museu por William S. Bailey em 1960, tinha duas camadas de tela grudadas nas costas, operação que os registros indicam ter sido feita antes da aquisição. Os exames mostraram, sob uma grossa camada de adesivo, um crucifixo quase intacto. A equipe da conservadora-chefe Jacinta Noble removeu a cola com solventes, hidrogéis e cotonetes. A obra, sem autor, título ou data conhecidos, foi situada entre o fim do século 18 e meados do 19 por comparação com pinturas do LACMA e do Denver Art Museum, e também deve ser mexicana. Mostra o Cristo cercado de milagres, pequenos ex-votos e oferendas, na tradição das imagens do Cristo de Ixmiquilpan, crucifixo de pasta de milho que, segundo a devoção, teria ganhado vida no século 17. Para o curador-assistente de arte latino-americana, Alejandro Garay Celeita, as duas pinturas são quase certamente de artistas diferentes, e o crucifixo era peça de devoção doméstica. O museu lembra que restauradores antigos às vezes usavam obras consideradas menores como reforço de outras mais valiosas. A pintura recuperada será exposta numa moldura de época quando o Gilcrease reabrir.",
+    "leitura": "Para colecionadores, o caso é um lembrete de que o verso de uma tela também é documento: forros, reentelamentos e camadas antigas podem esconder outra obra, e a inspeção técnica antes de expor ou vender vale o custo. Para quem trabalha com arte sacra latino-americana, o achado reforça o interesse crescente dos museus americanos por essa produção devocional, muitas vezes anônima.",
     "fontes": [
       [
-        "ARTCENTRON",
-        "https://artcentron.com/2026/12/23/brooklyn-museum-acquisitions-300-artworks/"
-      ],
-      [
-        "Art Insider",
-        "https://www.art-insider.com/brooklyn-museum-added-more-than-300-works-in-2026-these-are-the-ones-to-look-for/9703"
+        "Artnet News",
+        "https://news.artnet.com/art-world/gilcrease-museum-discovered-painting-2851359"
       ]
     ],
     "imagem": {
-      "url": "https://www.art-insider.com/wp-content/uploads/2026/12/modigliani-jean-cocteau-brooklyn-museum-artwork.jpg",
-      "credito": "Amedeo Modigliani, Jean Cocteau, 1916. Domínio público, via Wikimedia Commons (via Art Insider)",
-      "alt": "Retrato de Jean Cocteau pintado por Amedeo Modigliani em 1916"
+      "url": "https://p-news-upload.storage.googleapis.com/2026/12/gilcreae-museum-christ-conservation-scaled.jpg",
+      "credito": "Photo: courtesy of Gilcrease Museum (via Artnet News)",
+      "alt": "Conservadora remove adesivo da pintura do crucifixo com hidrogel no Gilcrease Museum"
     }
   },
   "leiloes": [
     {
-      "valor": "2,7",
+      "valor": "35",
       "un": "mi",
-      "titulo": "Grande Onda de Hokusai faz 2,7 milhões de euros e recorde para gravura japonesa",
-      "texto": "Uma prova de A Grande Onda de Kanagawa, da série Trinta e seis vistas do monte Fuji, foi vendida por 2,7 milhões de euros, cerca de R$ 16,7 milhões, pela Audap & Associés no Hôtel Drouot, em Paris, resultado anunciado em 11 de dezembro. A estimativa era de 500 mil a 600 mil euros. Guardada por décadas numa coleção particular francesa, a folha da década de 1830 seria uma das primeiras tiragens, com o azul da Prússia combinado ao índigo. O preço é apontado como recorde para uma gravura japonesa em leilão; o comprador não foi revelado.",
+      "titulo": "Roma de Turner faz 35 milhões de libras e lidera a semana de Old Masters em Londres",
+      "texto": "Rome, from Mount Aventine, pintada por J.M.W. Turner por volta de 1836, foi arrematada por 33 milhões de libras, 35 milhões com as taxas, no leilão noturno de Old Masters e pintura do século 19 da Sotheby's em Londres, em 9 de dezembro, aparentemente para um único licitante. A casa falava em até 50 milhões de libras. É o maior valor em libras para a obra, que em 2014 havia feito 30,3 milhões; em dólares, cerca de US$ 45,5 milhões, fica abaixo dos US$ 47,4 milhões daquela venda por causa do câmbio. O pregão somou 77,9 milhões de libras, e o da Christie's, na véspera, quase 44,4 milhões.",
       "fontes": [
         [
-          "Times Brasil",
-          "https://timesbrasil.com.br/entretenimento/artes/a-grande-onda-de-hokusai-e-leiloada-por-r-167-milhoes-em-paris/"
-        ]
-      ],
-      "imagem": {
-        "url": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/12/8e75f156-kanagawa-hokusai.webp",
-        "credito": "Imagem: reprodução / Times Brasil",
-        "alt": "A Grande Onda de Kanagawa, xilogravura de Katsushika Hokusai"
-      }
-    },
-    {
-      "valor": "20",
-      "un": "bi",
-      "titulo": "Leilões passam de US$ 20 bilhões no ano pela primeira vez",
-      "texto": "Somadas Sotheby's (US$ 9,7 bilhões) e Christie's (US$ 8,5 bilhões) a Phillips, Bonhams e às casas de carros clássicos, o setor de leilões ultrapassou pela primeira vez US$ 20 bilhões em 2026. Os carros clássicos sozinhos fizeram US$ 6,7 bilhões, alta de 46%, com um Shelby Cobra Daytona Coupe de 1964 a US$ 42,9 milhões; o tiranossauro Gus saiu por US$ 50,1 milhões. Na lista de recordes do ano da Smithsonian, ao lado do Van Gogh de US$ 190,4 milhões e do Íris de Monet a US$ 56,2 milhões, aparecem os 15 espelhos de Claude Lalanne que pertenceram a Yves Saint Laurent e até um atum-azul de 243 quilos vendido por US$ 3,2 milhões em Tóquio.",
-      "fontes": [
-        [
-          "Space Money",
-          "https://www.spacemoney.com.br/economia/leiloes-de-arte-batem-recorde-2026/"
+          "The Art Newspaper",
+          "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
         ],
         [
-          "Smithsonian Magazine",
-          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+          "Artnet News",
+          "https://news.artnet.com/market/jmw-turner-auction-record-2847316"
+        ],
+        [
+          "Artlyst",
+          "https://artlyst.com/?p=163996"
         ]
       ],
       "imagem": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/0Y51EYff9TqevWVK_B3oNZ5ALpk=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/50/d0/50d066cd-9a36-46a1-bf9e-f758033c80a2/auctions2.png",
-        "credito": "Ilustração de Meilan Solly; imagens via Christie's, Sotheby's e Heritage Auctions (via Smithsonian Magazine)",
-        "alt": "Montagem com lotes recordistas de 2026, entre eles o vestido de Diana e a guitarra de David Gilmour"
+        "url": "https://cdn.sanity.io/images/cxgd3urn/production/d88c571aca36f2c4a69e0b3acf55a637cb77bdcc-3000x2000.jpg?rect=0,100,3000,1800&w=1200&h=720&q=85&fit=crop&auto=format",
+        "credito": "Courtesy of Sotheby's (via The Art Newspaper)",
+        "alt": "Rome, from Mount Aventine, de J.M.W. Turner, no leilão da Sotheby's em Londres"
       }
     },
     {
-      "valor": "26,6",
+      "valor": "1,07",
       "un": "mi",
-      "titulo": "Aos 86 anos, K. Laxma Goud bate o próprio recorde com tela pintada este ano",
-      "texto": "Uma obra sem título de 2026, acrílica sobre o verso de uma chapa de acrílico, do indiano K. Laxma Goud foi arrematada por 2,66 crore de rúpias, ou 26,6 milhões de rúpias, cerca de US$ 295,8 mil, no leilão Historic Masterpieces da AstaGuru, em Mumbai, em 21 de dezembro. O valor ficou acima da estimativa mínima e superou o recorde anterior do artista, de US$ 231,4 mil, alcançado em 2021 por uma tela de 1980. É raro um trabalho recém-saído do ateliê liderar o mercado de um veterano.",
+      "titulo": "Paisagem achada atrás de um armário dobra o recorde de leilão da Romênia",
+      "texto": "Floresta de faias, pintada por Ioan Andreescu em 1880, foi arrematada por 900 mil euros no martelo, cerca de 1 milhão de euros ou US$ 1,07 milhão com taxas, na Artmark, em Bucareste, em 15 de dezembro. O lance inicial foi de 300 mil euros, e a estimativa máxima, de 500 mil. O valor mais que dobra o recorde anterior do país, de 365 mil euros, pago há dois anos por uma camponesa de Nicolae Grigorescu. A tela, comprada do artista pelo futuro primeiro-ministro Take Ionescu, ficou anos escondida atrás de um armário e nunca havia sido vendida; um herdeiro contesta o direito de quem a pôs à venda.",
       "fontes": [
         [
           "Stupid Dope",
-          "https://stupiddope.com/2026/12/record-no-6-of-2027-a-painting-finished-this-year-just-reset-an-86-year-old-artists-ceiling-in-mumbai/"
+          "https://stupiddope.com/2026/12/record-of-the-day-no-33-a-landscape-hidden-behind-a-wardrobe-just-doubled-a-whole-countrys-auction-record/"
         ]
       ],
       "imagem": {
-        "url": "https://stupiddope.com/wp-content/uploads/2026/12/k-laxma-goud-auction-record-untitled-2026.jpg",
-        "credito": "Image courtesy of Astaguru (via Stupid Dope)",
-        "alt": "Pintura sem título de K. Laxma Goud, 2026"
+        "url": "https://stupiddope.com/wp-content/uploads/2026/12/ioan-andreescu-beech-forest-romania-auction-record.jpg",
+        "credito": "Imagem: reprodução / Stupid Dope",
+        "alt": "Floresta de faias, pintura de Ioan Andreescu, 1880"
+      }
+    },
+    {
+      "valor": "1,0",
+      "un": "bi",
+      "titulo": "As dez pinturas mais caras de 2026 somam cerca de US$ 1 bilhão",
+      "texto": "Somados, os dez quadros mais caros vendidos em leilão no ano chegam a cerca de US$ 1 bilhão. Depois das Castanheiras em flor de Van Gogh (US$ 190,4 milhões) e do Number 7A de Pollock (US$ 181,2 milhões), aparecem o Arlequim de Cézanne (US$ 111 milhões), dois Rothko (US$ 98,4 milhões e US$ 85,8 milhões), Kandinsky (US$ 85,8 milhões), a paisagem Litzlbergkeller de Klimt (US$ 82,3 milhões), um nu de Modigliani e dois Monet. Nova York concentra sete dos dez lotes, todos divididos entre Sotheby's e Christie's.",
+      "fontes": [
+        [
+          "Qazinform",
+          "https://qazinform.com/news/top-10-most-expensive-paintings-of-2026-d9d39b"
+        ]
+      ],
+      "imagem": {
+        "url": "https://img.inform.kz/kazinform-photobank/media/2026-12-07/a9fa3665-2fb5-4125-9849-56b2c8beaff0.jpeg",
+        "credito": "Imagem: reprodução / Qazinform",
+        "alt": "Pinturas mais caras vendidas em leilão em 2026"
       }
     }
   ],
   "brasil": [
     {
-      "tag": "Minas Gerais",
-      "titulo": "Inhotim tem entrada gratuita hoje, último domingo do ano",
-      "texto": "O Inhotim encerra a programação de seus 20 anos com entrada gratuita neste domingo, 27, último do mês, mediante retirada antecipada do ingresso; às quartas a entrada também é livre. Estão em cartaz Contraplano, de Lais Myrrha, Tororoma, de davi de jesus do nascimento, Esconjuro, de Paulo Nazareth, e Dupla Cura, de Dalton Paula. O instituto fecha nos dias 31 de dezembro e 1º de janeiro.",
-      "fontes": [
-        [
-          "Inhotim",
-          "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
-        ]
-      ],
-      "imagem": {
-        "url": "https://www.inhotim.org.br/wp-content/uploads/2026/11/Dezembro-no-Inhotim_PAGINA_YujiKodato-32.jpg-1024x1024.png",
-        "credito": "Foto: Yuji Kodato",
-        "alt": "Jardins e obras do Inhotim, em Brumadinho"
-      }
-    },
-    {
       "tag": "Belo Horizonte",
-      "titulo": "Marilá Dardot faz na Casa Fiat sua primeira individual em BH",
-      "texto": "De volta à cidade natal depois de cerca de uma década fora, Marilá Dardot ocupa a Casa Fiat de Cultura até 24 de janeiro com Elogio ao amor, título emprestado do livro de Alain Badiou, sob curadoria de Cristiana Tejo. Além do antigo O Banquete, há obras novas, como a série Zoom, em guache sobre papel milimetrado, e o políptico Qualquer maneira, com 12 painéis. A instalação que dá nome à mostra põe o visitante numa sala escura, com lanternas, a mover trechos de mais de 60 autores. Entrada gratuita.",
+      "titulo": "Palácio das Artes conta os 58 anos da Fundação de Arte de Ouro Preto",
+      "texto": "Aberta na Grande Galeria Alberto da Veiga Guignard até 14 de março, Caderno de Memórias – FAOP 58 anos reúne mais de 80 obras, documentos e registros em sete núcleos, do século 18 aos anos 2020: pinturas, gravuras, esculturas, cerâmicas, peças restauradas, tapetes devocionais e uma coleção de presépios. Há trabalhos de Di Cavalcanti, Guignard, Jorge dos Anjos, Annamélia e Nello Nuno, além das 96 máscaras de gesso de Fred Martin para Batismo de Terra. A curadoria é de Rodrigo Câmara, presidente da fundação. Entrada gratuita, de terça a sábado, das 9h30 às 21h, e aos domingos, das 17h às 21h.",
       "fontes": [
         [
-          "Casa Fiat de Cultura",
-          "https://casafiatdecultura.com.br/evento/elogio-ao-amor-na-casa-fiat-de-cultura/"
-        ],
-        [
-          "SouBH",
-          "https://soubh.uai.com.br/noticias/listas/exposicoes-bh-2026-7-mostras-para-visitar-antes-do-ano-acabar/"
+          "O Tempo",
+          "https://www.otempo.com.br/entretenimento/2026/12/17/exposicao-no-palacio-das-artes-celebra-os-58-anos-da-fundacao-de-arte-de-ouro-preto"
         ]
       ],
       "imagem": {
-        "url": "https://casafiatdecultura.com.br/wp-content/uploads/2026/11/23112026_Foto_Leo_Lara_0M1A0376-scaled.jpg",
-        "credito": "Imagem: reprodução / Casa Fiat de Cultura",
-        "alt": "Exposição Elogio ao amor, de Marilá Dardot, na Casa Fiat de Cultura"
+        "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/17/entretenimento-belo_horizonte-exposicao-ouro_preto-1797538591.jpeg",
+        "credito": "FAOP/divulgação (via O Tempo)",
+        "alt": "Maria Leoa com a mão nos cabelos, de Di Cavalcanti, na mostra da FAOP"
       }
     },
     {
-      "tag": "São Paulo",
-      "titulo": "Acervo de Emanoel Araujo fica no Museu Afro Brasil até janeiro",
-      "texto": "Prorrogada até 31 de janeiro, Afríquia: o artista como colecionador reúne no Pavilhão Padre Manoel da Nóbrega, no Ibirapuera, mais de 200 peças da coleção pessoal de Emanoel Araujo (1940-2022), fundador do museu, sob curadoria de Gabrielle Nascimento. Há esculturas, pinturas, fotografias históricas, livros, discos e tecidos, com destaque para máscaras Gelede e Egungun de origem iorubá e obras contemporâneas da Nigéria e do Benin. O título vem da Suíte Afríquia, série de xilogravuras que o artista fez em 1977, depois de ir à Nigéria para o festival Festac 77. Entrada gratuita às quartas.",
+      "tag": "Fortaleza",
+      "titulo": "MIS Ceará celebra os 200 anos da fotografia com 21 artistas",
+      "texto": "O Museu da Imagem e do Som do Ceará abriu O Feitiço das Imagens — 200 Anos da Fotografia, com curadoria de Ângela Berlinde e Rubens Fernandes Junior, que reúne 21 artistas brasileiros e estrangeiros, entre eles Claudia Andujar, Bernard Plossu, Joan Fontcuberta, Rinko Kawauchi, Rosângela Rennó e Mayara Ferrão. Na Galeria da Liberdade, Memórias na Jangada, com curadoria de Moacir dos Anjos, aproxima Marcelo Brodsky e Jonathas de Andrade. As duas mostras têm entrada gratuita.",
       "fontes": [
         [
-          "Catraca Livre",
-          "https://catracalivre.com.br/gira/exposicao-afriquia-o-artista-como-colecionador-museu-afro-brasil-emanoel-araujo-sp/"
-        ],
-        [
-          "BRA1 Notícias / Agência SP",
-          "https://www.bra1.com.br/geral/id-758858/ultimos_dias_museus_de_sp_tem_exposicoes_e_oficinas_para_fechar_o_ano"
+          "MIS Ceará",
+          "https://mis-ce.org.br/noticias/mis-ce-inaugura-duas-exposicoes-sobre-fotografia-memoria-e-liberdade/"
         ]
       ],
       "imagem": {
-        "url": "https://catracalivre.com.br/i/y8JfPMDvemqmvMtMR1X2UPWpBwo01iVqIEfEDMTymkc/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8wNi9veGUtZGUteGFuZ28taW5zaWduaWEtZGUteGFuZ28tc2VjdWxvLXh4LWUxNzgyMzE2MzM5MTIzLmpwZw",
-        "credito": "Divulgação 4FCOM Assessoria / Acervo do Museu Afro Brasil (via Catraca Livre)",
-        "alt": "Peça da coleção de Emanoel Araujo na mostra Afríquia, no Museu Afro Brasil"
+        "url": "https://mis-ce.org.br/wp-content/uploads/2026/12/claudia-jaguaribe-02.jpg",
+        "credito": "Imagem: Claudia Jaguaribe (via MIS Ceará)",
+        "alt": "Imagem de Claudia Jaguaribe na mostra O Feitiço das Imagens, no MIS Ceará"
       }
     },
     {
-      "tag": "Rio de Janeiro",
-      "titulo": "MAR reúne 115 obras de 28 países da coleção do BID",
-      "texto": "Em cartaz no Museu de Arte do Rio até fevereiro, Pluralidades Insulares traz pela primeira vez para fora da sede do Banco Interamericano de Desenvolvimento, em Washington, parte de sua coleção de quase 2 mil obras. São 115 trabalhos de artistas da América Latina e do Caribe, de nomes históricos como Victor Brecheret, Diego Rivera, Olga de Amaral e Fernando de Szyszlo a contemporâneos como Kika Carvalho, Ad Minoliti e Sheena Rose. Depois do Rio, a mostra segue para São Paulo. Entrada gratuita às terças.",
+      "tag": "Curitiba",
+      "titulo": "Museu Oscar Niemeyer revê Helena Wong em retrospectiva com cem obras",
+      "texto": "Nascida na China em 1938 e radicada em Curitiba desde os 12 anos, Helena Wong ganha no MON, na Sala 3, a mostra Revelações, com cerca de 100 pinturas e desenhos. A curadoria de Ivo Mesquita e Eliane Prolik, que também assina a pesquisa e a expografia, acompanha o percurso da artista: a influência da caligrafia oriental nos desenhos, a abstração dos anos 1960, ligada ao zen e ao informalismo gestual, e a volta à pintura figurativa, que acabou predominando.",
       "fontes": [
         [
-          "Acessa.com / Agência Brasil",
-          "https://www.acessa.com/noticias/2026/11/344770-exposicao-no-rio-mostra-obras-de-arte-de-28-paises-das-americas.html"
+          "Agência Estadual de Notícias do Paraná",
+          "https://www.parana.pr.gov.br/aen/Noticia/Com-100-obras-retrospectiva-da-artista-Helena-Wong-e-nova-realizacao-do-MON"
         ],
         [
-          "Brasil em Folhas",
-          "https://brasilemfolhas.com.br/2026/11/museu-de-arte-do-rio-expoe-obras-de-28-paises/"
+          "Correio da Manhã",
+          "https://www.correiodamanha.com.br/cultura/2026/12/340603-museu-reune-obras-de-helena-wong-em-retrospectiva.html"
         ]
       ],
       "imagem": {
-        "url": "https://www.acessa.com/_midias/jpg/2026/11/24/1050x700/1__dsc3498-1054969.jpg",
-        "credito": "Imagem: reprodução / Acessa.com (Agência Brasil)",
-        "alt": "Exposição Pluralidades Insulares no Museu de Arte do Rio"
-      }
-    },
-    {
-      "tag": "São Paulo",
-      "titulo": "Instituto Tomie Ohtake faz 25 anos com retrospectiva da artista",
-      "texto": "Em cartaz até 21 de fevereiro, Tomie Ohtake: O sol daqui reúne cerca de 150 itens, entre eles uns 100 quadros, em percurso cronológico por mais de seis décadas, da figuração inicial à abstração, às gravuras e às obras públicas, como as esculturas da avenida 23 de Maio. Cartas, fotos, estudos e recortes de jornal saídos da casa-ateliê mostram o processo. A curadoria é de Ana Roman, Ariana Nuala, Sabrina Fontenele e Tálisson Melo. O instituto abre também um espaço permanente dedicado à artista. Entrada gratuita.",
-      "fontes": [
-        [
-          "Jornal Americanense",
-          "https://jornalamericanense.com.br/cultura/exposicao-reune-150-obras-de-tomie-ohtake-e-revela-detalhes-ineditos-de-sua-trajetoria-artistica/"
-        ],
-        [
-          "Tribuna do Sertão",
-          "https://www.tribunadosertao.com.br/variedades/2026/11/16/1022723-mostra-gratuita-reune-trajetoria-de-tomie-ohtake-nos-25-anos-do-instituto"
-        ]
-      ],
-      "imagem": {
-        "url": "https://jornalamericanense.com.br/wp-content/uploads/2026/11/Tomie-Ohtake-recebe-retrospectiva-que-revisita-sua-trajetoria-da-Mooca-as-obras-publicas-1-1525x1536-1.webp",
-        "credito": "Imagem: reprodução / Jornal Americanense",
-        "alt": "Retrospectiva Tomie Ohtake: O sol daqui, no Instituto Tomie Ohtake"
+        "url": "https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/styles/share/public/imagem/2026-12/foto_divulgacao_mon2.jpg?itok=wkTCov-c",
+        "credito": "Foto: Divulgação (via Agência Estadual de Notícias do Paraná)",
+        "alt": "Retrospectiva Helena Wong: Revelações, no Museu Oscar Niemeyer"
       }
     }
   ],
   "referencia": {
-    "k": "Referência do dia · Instalação",
-    "titulo": "Tracey Emin, My Bed",
-    "ano": "1998",
-    "texto": "A cama desfeita, com lençóis manchados, garrafas, embalagens, chinelos e objetos íntimos espalhados no chão, foi montada por Tracey Emin a partir do quarto onde passou dias deprimida depois de um rompimento. Exposta na Tate em 1999, quando a artista concorreu ao Turner Prize, virou um dos símbolos da geração dos Young British Artists e da discussão sobre o que pode ser arte. Em 2014 foi vendida na Christie's de Londres para o colecionador alemão Christian Duerckheim, que a emprestou à Tate. Volta à lista dos destaques de 2026: a retrospectiva A Second Life, que a Tate Modern dedicou a Emin, foi escolhida pelo crítico Andrew Russeth, da Artnet, entre as dez melhores mostras do ano.",
+    "k": "Referência do dia · Arquitetura",
+    "titulo": "SANAA, Taichung Green Museumbrary",
+    "ano": "2025",
+    "texto": "Kazuyo Sejima e Ryue Nishizawa, dupla do escritório japonês SANAA e vencedora do Pritzker de 2010, juntaram num só conjunto o museu de arte e a biblioteca central de Taichung, em Taiwan, dentro de um parque de 67 hectares. Inaugurado em 13 de dezembro de 2025, o edifício se apresenta como um véu prateado: uma fachada em duas camadas, com vidro ou chapa metálica por dentro e uma malha de alumínio expandido por fora, que filtra a luz e dissolve o volume na paisagem. A abertura reuniu mais de 70 artistas e coletivos de 20 países, com 24 obras comissionadas para o lugar. Em 30 de janeiro, o prédio recebe a maior exposição já dedicada ao SANAA, com mais de 100 maquetes, fotografias e vídeos de três décadas de trabalho, até 9 de maio.",
     "fontes": [
       [
-        "Tate",
-        "https://tate.org.uk/whats-on/tate-modern/tracey-emin"
+        "designboom",
+        "https://www.designboom.com/architecture/sanaa-taichung-art-museum-taiwan-translucent-dual-layer-metal-facade-09-23-2025/"
       ],
       [
-        "Artnet News",
-        "https://news.artnet.com/art-world/2026-best-art-shows-2851609"
+        "Taiwan News",
+        "https://www.taiwannews.com.tw/en/news/6488237"
       ]
     ],
     "imagem": {
-      "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/eminmybed.width-600.jpg",
-      "credito": "Courtesy The Saatchi Gallery, London / Photograph by Prudence Cuming Associates Ltd. Lent by The Duerckheim Collection (via Tate)",
-      "alt": "My Bed, instalação de Tracey Emin, 1998"
+      "url": "https://www.designboom.com/twitterimages/uploads/2025/09/sanaa-taichung-art-museum-taiwan-designboom-1800-2-2.jpg",
+      "credito": "Foto: YHLAA – Yi Hsien Lee (via designboom)",
+      "alt": "Taichung Green Museumbrary, do SANAA, com fachada de malha metálica"
     }
   },
   "fotografia": {
-    "titulo": "Duzentos anos depois de Niépce, Paris celebra a fotografia em nove mostras",
-    "texto": "O inverno parisiense virou uma comemoração dos 200 anos da fotografia. O Louvre reúne até 3 de maio mais de 300 imagens sobre o museu e a câmera, dos anos 1820 a hoje; a Bourse de Commerce mostra até 18 de janeiro Remember Me, com cerca de 700 obras da Coleção Pinault e uma sala com quase 450 fotos de Irving Penn, que também está na MEP, com Penn & Fashion, até 17 de janeiro. A BnF dedica uma mostra à fotografia japonesa do pós-guerra, com uns 100 autores, as Catacumbas recebem Nadar, e o Hangar Y, em Meudon, a Paris noturna de Brassaï, até 21 de fevereiro. Fora da capital, o Museu Nicéphore Niépce, em Chalon-sur-Saône, exibe até junho Vista da janela em Le Gras, a fotografia mais antiga que se conhece, cuja placa normalmente fica na Universidade do Texas, em Austin.",
+    "titulo": "George Eastman Museum dedica mostra ao impressor de Mapplethorpe, Levitt e Weems",
+    "texto": "A fotografia também é feita no laboratório. O George Eastman Museum, em Rochester, nos Estados Unidos, abre em 16 de janeiro Salvatore Lopes: Master Printer, sobre o impressor que por décadas trabalhou para grandes nomes. O museu incorporou em 2026 mais de 500 itens do estúdio de Lopes: provas em platina e prata gelatina, negativos e as máscaras usadas para controlar a luz na ampliação. A lista de autores inclui Ruth Bernhard, Margaret Bourke-White, Helen Levitt, Peter Lindbergh, Robert Mapplethorpe, Lisette Model, Herb Ritts e Carrie Mae Weems, de quem Lopes imprimiu Untitled, de 1990. Também aparecem as séries do próprio Lopes, como The Wall e Living With AIDS. Fica em cartaz até 12 de setembro.",
     "prazos": [
       [
         "Oppo Photography Awards",
@@ -225,23 +181,17 @@
     ],
     "fontes": [
       [
-        "DailyArt Magazine",
-        "https://www.dailyartmagazine.com/200-years-after-niepce-what-we-saw-at-paris-photo-2026/"
+        "Resident",
+        "https://resident.com/art-and-culture/2026/12/12/george-eastman-museum-salvatore-lopes-master-printer"
       ]
     ],
     "imagem": {
-      "url": "https://www.dailyartmagazine.com/wp-content/uploads/2026/11/x-2026_12_11_PARIS_PHOTO_03-1024x675.jpg",
-      "credito": "Foto: Maciej Jędrzejewski (via DailyArt Magazine)",
-      "alt": "Visitantes na Paris Photo 2026, no Grand Palais"
+      "url": "https://media.assettype.com/resident%2F2026-12-11%2Fsfgca2cu%2FT2500590034.000120250520.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "credito": "Imagem: reprodução / Resident",
+      "alt": "Fotografia em preto e branco de um cipreste ao lado de um galpão de madeira"
     }
   },
   "agenda": [
-    [
-      "2026-12-27",
-      "Inhotim · entrada gratuita",
-      "Último domingo do mês, com ingresso antecipado",
-      "https://www.inhotim.org.br/eventos/dezembro-no-inhotim-3/"
-    ],
     [
       "2026-12-29",
       "Imersão e Origem · Gabriel Wickbold",
@@ -253,6 +203,12 @@
       "39º Panorama da Arte Brasileira",
       "Último dia no MAM São Paulo",
       "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
+    ],
+    [
+      "2027-01-16",
+      "Salvatore Lopes: Master Printer",
+      "Abertura no George Eastman Museum, Rochester",
+      "https://resident.com/art-and-culture/2026/12/12/george-eastman-museum-salvatore-lopes-master-printer"
     ],
     [
       "2027-01-18",
@@ -273,10 +229,10 @@
       "https://casafiatdecultura.com.br/evento/elogio-ao-amor-na-casa-fiat-de-cultura/"
     ],
     [
-      "2027-01-31",
-      "Afríquia: o artista como colecionador",
-      "Último dia no Museu Afro Brasil, São Paulo",
-      "https://www.bra1.com.br/geral/id-758858/ultimos_dias_museus_de_sp_tem_exposicoes_e_oficinas_para_fechar_o_ano"
+      "2027-01-30",
+      "SANAA: Architecture & Environment",
+      "Abertura no Taichung Art Museum, Taiwan",
+      "https://www.taiwannews.com.tw/en/news/6488237"
     ],
     [
       "2027-01-31",
@@ -285,16 +241,16 @@
       "https://www.otempo.com.br/entretenimento/2026/12/1/casa-fiat-encerra-ano-de-20-aniversario-com-mostra-sobre-a-geometria-na-arte-brasileira"
     ],
     [
-      "2027-02-19",
-      "Recent Acquisitions of Contemporary Art",
-      "Abertura no Brooklyn Museum, Nova York",
-      "https://artcentron.com/2026/12/23/brooklyn-museum-acquisitions-300-artworks/"
+      "2027-03-06",
+      "Reabertura do Gilcrease Museum",
+      "Tulsa, com o crucifixo recuperado em exposição",
+      "https://news.artnet.com/art-world/gilcrease-museum-discovered-painting-2851359"
     ],
     [
-      "2027-02-21",
-      "Tomie Ohtake: O sol daqui",
-      "Último dia no Instituto Tomie Ohtake, São Paulo",
-      "https://jornalamericanense.com.br/cultura/exposicao-reune-150-obras-de-tomie-ohtake-e-revela-detalhes-ineditos-de-sua-trajetoria-artistica/"
+      "2027-03-14",
+      "Caderno de Memórias · FAOP 58 anos",
+      "Último dia no Palácio das Artes, BH",
+      "https://www.otempo.com.br/entretenimento/2026/12/17/exposicao-no-palacio-das-artes-celebra-os-58-anos-da-fundacao-de-arte-de-ouro-preto"
     ]
   ]
 }
