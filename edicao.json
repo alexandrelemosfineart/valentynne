@@ -1,158 +1,146 @@
 {
-  "data": "2026-12-29",
-  "numero": 29,
+  "data": "2026-12-30",
+  "numero": 30,
   "destaque": {
-    "kicker": "Perfil · Despedida",
-    "titulo": "Morre David Manzur, aos 97 anos, mestre colombiano dos cavalos e das naturezas-mortas barrocas",
-    "texto": "O pintor David Manzur morreu em 24 de dezembro, aos 97 anos, em Barichara, no departamento colombiano de Santander, onde vivia e mantinha ateliê havia cerca de 15 anos. Segundo o Estudio David Manzur, a morte foi por causas naturais. Nascido em Neira, em Caldas, em 14 de dezembro de 1929, filho de pai libanês e mãe colombiana, passou a infância e a juventude entre a Guiné Equatorial, as Ilhas Canárias e a Espanha, e voltou à Colômbia em 1947. Estudou na Escola de Belas Artes de Bogotá e, em Nova York, na Art Students League e no Pratt Institute; foi assistente do escultor construtivista Naum Gabo. Fez a primeira individual em 1953, no Museu Nacional da Colômbia, e em 1962 recebeu um prêmio da Fundação Guggenheim. Depois de uma fase abstrata que durou até o fim dos anos 1960, voltou-se para o barroco espanhol, que conhecera diante dos originais de Velázquez e Zurbarán. Daí vieram os temas pelos quais ficou conhecido: naturezas-mortas, figuras religiosas, corpos e, sobretudo, cavalos, pintados com desenho rigoroso e luz dramática. Expôs em Nova York, Madri, Paris e Tóquio, recebeu em 2024 o doutorado honoris causa da Universidade de Antioquia e, em outubro deste ano, aos 96, abriu Evolución, sua primeira individual na França, no Hôtel de l'Industrie, em Paris, com 19 pinturas e desenhos. Trabalhou até as últimas semanas. A família pede que a melhor homenagem seja apoiar artistas emergentes.",
-    "leitura": "Manzur é um caso raro de artista latino-americano que atravessou a abstração e voltou ao ofício clássico sem perder atualidade; sua obra conversa diretamente com quem coleciona desenho e pintura de tradição técnica. Para galeristas e colecionadores, a morte de um nome consagrado costuma reacender a procura e reorganizar o mercado secundário: vale acompanhar as próximas vendas em Bogotá e Nova York e o destino do acervo do ateliê.",
+    "kicker": "Arquitetura · Museus",
+    "titulo": "Do Pompidou nos arredores de Paris ao Pergamon reaberto: os museus que chegam em 2027",
+    "texto": "O calendário de inaugurações do próximo ano, levantado pelo The Art Newspaper, mistura obras novas, reformas longas e uma reabertura histórica. Em março, abre em Massy, ao sul de Paris, o Centre Pompidou Francilien, projeto de Philippe Chiambaretta e do escritório PCA-Stream que custou 105 milhões de euros: são cerca de 2.200 metros quadrados para exposições, mas a maior parte do edifício abriga reserva técnica, conservação e restauro, áreas que o público não visita. No mesmo mês, o Gilcrease Museum, em Tulsa, Oklahoma, estreia sede de US$ 141 milhões e mais de 8.800 metros quadrados, desenhada pelo SmithGroup com consulta à Nação Osage, e o Museo Antropológico Reina Torres de Araúz, na Cidade do Panamá, volta a funcionar numa antiga estação ferroviária, fechado desde 2013. Em 4 de junho, Berlim reabre parcialmente o Pergamon Museum, com o Altar de Pérgamo de volta às salas, numa reforma de 1,5 bilhão de euros que só termina em 2037. No segundo semestre, Shenzhen ganha o Róng Museum of Art, de Ole Scheeren, com cerca de 4.000 metros quadrados; em outubro, Bayeux inaugura um museu de 38 milhões de euros para a tapeçaria, a tempo do milênio do nascimento de Guilherme, o Conquistador; e, no outono, a Tate Liverpool reabre com projeto do 6a architects, que devolve ao armazém vitoriano o pé-direito duplo do térreo, agora uma grande sala de arte.",
+    "leitura": "A lista mostra para onde vai o investimento em museus: menos ícones isolados e mais infraestrutura de acervo, reformas de prédios existentes e projetos feitos em diálogo com comunidades locais. Para arquitetos e designers, Massy e Liverpool são os casos a acompanhar; para quem planeja viagens de 2027, Berlim em junho e Bayeux em outubro entram no roteiro.",
     "fontes": [
       [
-        "El Tiempo",
-        "https://www.eltiempo.com/cultura/arte-y-teatro/david-manzur-referente-de-la-pintura-colombiana-murio-en-barichara-a-los-97-anos-3611702"
-      ],
-      [
-        "El Colombiano",
-        "https://www.elcolombiano.com/cultura/muere-david-manzur-pintor-colombiano-PH45249622"
+        "The Art Newspaper",
+        "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027"
       ]
     ],
     "imagem": {
-      "url": "https://estaticos.elcolombiano.com/binrepository/1280x867/0c0/1280d720/none/11101/MFTU/david-manzur-m-16_52458222_20261224081911.jpg",
-      "credito": "Foto: Manuel Saldarriaga Quintero (via El Colombiano)",
-      "alt": "O pintor colombiano David Manzur"
+      "url": "https://cdn.sanity.io/images/cxgd3urn/production/a3776d2db9d180f7907c490cb9f997bc83d0a4e3-3307x2269.jpg?rect=0,143,3307,1984&w=1200&h=720&q=85&fit=crop&auto=format",
+      "credito": "Image: Sergio Grazia (via The Art Newspaper)",
+      "alt": "Centre Pompidou Francilien, em Massy, aberto para o Parc de la Blanchette"
     }
   },
   "leiloes": [
     {
-      "valor": "12,1",
+      "valor": "9,7",
+      "un": "bi",
+      "titulo": "Sotheby's fecha 2026 com US$ 9,7 bilhões, o maior total de sua história",
+      "texto": "A casa anunciou vendas globais de US$ 9,7 bilhões no ano, alta de 36% sobre 2025 e US$ 1,7 bilhão acima do recorde anterior, de 2022. Os leilões somaram US$ 7,9 bilhões, dos quais US$ 4,9 bilhões em belas-artes, e as vendas privadas, US$ 1,8 bilhão. Sete obras passaram de US$ 100 milhões; a mais cara foi Châtaigniers en fleurs, de Van Gogh, de 1890, vendida por US$ 190,4 milhões com taxas.",
+      "fontes": [
+        [
+          "The Art Newspaper",
+          "https://www.theartnewspaper.com/2026/12/17/sothebys-posts-best-ever-sales-total-of-97bn-for-2026"
+        ]
+      ],
+      "imagem": {
+        "url": "https://cdn.sanity.io/images/cxgd3urn/production/9d58e40d8eac2fbed3639b5e6fb06dfe52a68e08-1364x910.jpg?rect=0,46,1364,818&w=1200&h=720&q=85&fit=crop&auto=format",
+        "credito": "© Sotheby's (via The Art Newspaper)",
+        "alt": "Leiloeiro da Sotheby's recebe lances na Abu Dhabi Collectors' Week"
+      }
+    },
+    {
+      "valor": "8,5",
+      "un": "bi",
+      "titulo": "Christie's projeta US$ 8,5 bilhões e supera seu melhor ano, 2022",
+      "texto": "No ano em que completou 260 anos, a Christie's estimou vendas globais de US$ 8,5 bilhões, pouco acima dos US$ 8,4 bilhões de 2022. A arte dos séculos 20 e 21 cresceu 43% sobre o ano passado, e os antigos mestres, 107%. Entre os destaques estão Venice, the Bucintoro at the Molo on Ascension Day, de Canaletto, vendido por US$ 30,5 milhões em fevereiro, e o recorde de Jackson Pollock em maio.",
+      "fontes": [
+        [
+          "The Art Newspaper",
+          "https://theartnewspaper.com/2026/12/11/christies-projects-85bn-in-global-sales-for-2026-its-highest-result-ever"
+        ]
+      ],
+      "imagem": {
+        "url": "https://cdn.sanity.io/images/cxgd3urn/production/cb3de6e2e7be7efb3ef2d2b0e7e1b3a2fb6e796d-7008x4672.jpg?rect=0,234,7008,4205&w=1200&h=720&q=85&fit=crop&auto=format",
+        "credito": "Courtesy Christie's Images Ltd (via The Art Newspaper)",
+        "alt": "Leilão na Christie's"
+      }
+    },
+    {
+      "valor": "181,2",
       "un": "mi",
-      "titulo": "Rolo datilografado de On the Road faz US$ 12,1 milhões e vira recorde para manuscrito literário",
-      "texto": "Na retrospectiva de recordes de 2026 publicada pela Smithsonian Magazine, um dos lotes mais comentados não é pintura: o rolo de papel de cerca de 36 metros em que Jack Kerouac datilografou a primeira versão de On the Road, em 1951. Vendido na Christie's de Nova York em 12 de março, dentro da coleção do ex-dono dos Indianapolis Colts Jim Irsay, saiu por US$ 12,1 milhões, cerca de cinco vezes os US$ 2,4 milhões que Irsay pagara em 2001. Segundo a Rolling Stone, o comprador foi o cantor Zach Bryan.",
+      "titulo": "Number 7A, 1948 triplica o recorde de Jackson Pollock",
+      "texto": "A tela de drip painting da coleção de S. I. Newhouse, ex-presidente da Condé Nast, foi arrematada por US$ 157 milhões no martelo, ou US$ 181,2 milhões com taxas, no leilão de maio da Christie's em Nova York. A estimativa era de US$ 100 milhões. O recorde anterior do artista, cerca de US$ 61 milhões por Number 17, 1951, vinha de 2021. Newhouse comprara a obra em 2000, por valor não divulgado.",
       "fontes": [
         [
           "Smithsonian Magazine",
-          "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
-        ],
-        [
-          "Artnet News",
-          "https://news.artnet.com/art-world/jack-kerouac-on-the-road-scroll-sale-2743031"
+          "https://www.smithsonianmag.com/smart-news/what-did-jackson-pollock-hope-to-accomplish-with-this-dizzying-drip-painting-which-just-sold-for-a-record-breaking-181-million-180988794/"
         ]
       ],
       "imagem": {
-        "url": "https://p-news-upload.storage.googleapis.com/2026/02/kerouac-on-the-road-scroll-christies-scaled.jpg",
-        "credito": "Photo: Christie's Images Ltd 2026 (via Artnet News)",
-        "alt": "Rolo datilografado de On the Road, de Jack Kerouac"
-      }
-    },
-    {
-      "valor": "3,7",
-      "un": "mi",
-      "titulo": "Vũ Cao Đàm leva a pintura vietnamita a novo recorde em Hong Kong",
-      "texto": "Conversation d'élégantes au jardin, guache e tinta sobre seda de 1939 assinada por Vũ Cao Đàm, foi vendida por HK$ 29 milhões, cerca de US$ 3,7 milhões, no leilão noturno de arte moderna e contemporânea da Sotheby's em Hong Kong, em 28 de setembro. A estimativa ia de HK$ 8 milhões a HK$ 19,6 milhões. O resultado superou o recorde anterior para um artista vietnamita, de HK$ 24,4 milhões, pago em 2021 por um retrato de Mai Trung Thu, e confirma o apetite asiático pela geração de Hanói formada na Escola de Belas Artes da Indochina.",
-      "fontes": [
-        [
-          "MutualArt",
-          "https://www.mutualart.com/Article/Vu-Cao-Dam-Sets-Vietnamese-Record-in-Hon/143CDF6576833816"
-        ]
-      ],
-      "imagem": {
-        "url": "https://media.mutualart.com/Images/2026_10/05/14/140140431/a1bbd123-29a1-48b1-985e-16e1fb5374ce_570.Jpeg",
-        "credito": "Adam Szymanski / MutualArt",
-        "alt": "Destaques de leilão com obra de Vũ Cao Đàm"
-      }
-    },
-    {
-      "valor": "0,9",
-      "un": "mi",
-      "titulo": "Obra de Spilimbergo sai por US$ 900 mil na arteba, em Buenos Aires",
-      "texto": "No balanço do ano publicado pelo La Nación, o mercado argentino aparece com um dado forte: uma pintura de Lino Enea Spilimbergo, um dos grandes nomes da modernidade argentina, foi vendida por US$ 900 mil na arteba, a principal feira de arte do país. O jornal também registra a compra, por um valor de sete dígitos, da série Diarios, de Guillermo Kuitca, pelo colecionador Andrés Buhar. São sinais de que o colecionismo latino-americano acompanhou, em escala própria, o ano de recordes de Nova York e Londres.",
-      "fontes": [
-        [
-          "La Nación",
-          "https://www.lanacion.com.ar/cultura/balance-2026-un-ano-de-records-y-celebraciones-en-el-mundo-del-arte-nid26122026/"
-        ]
-      ],
-      "imagem": {
-        "url": "https://www.lanacion.com.ar/resizer/v2/una-obra-de-spilimbergo-se-vendio-en-arteba-por-GQARLNW6RFFPTG4HYPZMXPW4TE.JPG?auth=26990761b559b5262c3d2fffb22b58d69d8c2d674e6e2e2b7512ad0cd35ccea4&width=1200&height=800&quality=70&smart=true",
-        "credito": "Foto: Soledad Aznarez (via La Nación)",
-        "alt": "Obra de Spilimbergo vendida na arteba"
+        "url": "https://th-thumbnailer.cdn-si-edu.com/D14TvG6HrMbNvXMkt_oDK7n0ooU=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b5/96/b596b1df-3c07-408d-9720-e2ca38b7df46/pollock-painting2.jpg",
+        "credito": "Christie's (via Smithsonian Magazine)",
+        "alt": "Number 7A, 1948, de Jackson Pollock"
       }
     }
   ],
   "brasil": [
     {
-      "tag": "Rio de Janeiro",
-      "titulo": "MIS de Copacabana, de Diller Scofidio + Renfro, terá inauguração completa em maio de 2027",
-      "texto": "Aberto ao público por etapas desde abril, o novo Museu da Imagem e do Som, na Avenida Atlântica, deve ser inaugurado definitivamente em maio de 2027. A estrutura está pronta; faltam as exposições permanentes, os equipamentos audiovisuais e os testes. O prédio de 9.800 metros quadrados e 36 metros de altura, escolhido em concurso internacional em 2009 e projetado pelo escritório americano com o brasileiro Índio da Costa, custou R$ 345 milhões. Até 31 de janeiro, a programação gratuita de verão ocupa o museu com música, oficinas de fotografia e atividades no terraço.",
-      "fontes": [
-        [
-          "Diário do Rio",
-          "https://diariodorio.com/cultura/2026/12/22/apos-mais-de-15-anos-de-obras-construcao-a-beira-mar-em-copacabana-deve-ser-inaugurada-em-2027.html"
-        ],
-        [
-          "Dezeen",
-          "https://www.dezeen.com/2025/12/17/diller-scofidio-renfro-rio-de-janeiro-museum-of-image-and-sound/"
-        ]
-      ],
-      "imagem": {
-        "url": "https://diariodorio.com/_midias/jpg/2026/12/21/1200x675/1_mis_copacabana_1-630772.jpeg",
-        "credito": "Secretaria de Estado de Cultura e Economia Criativa/Divulgação (via Diário do Rio)",
-        "alt": "Fachada do novo MIS, em Copacabana"
-      }
-    },
-    {
       "tag": "Belo Horizonte",
-      "titulo": "Palácio das Artes conta os 58 anos da Fundação de Arte de Ouro Preto",
-      "texto": "Aberta na Grande Galeria Alberto da Veiga Guignard até 14 de março, Caderno de Memórias – FAOP 58 anos reúne mais de 80 obras, documentos e registros em sete núcleos, do século 18 aos anos 2020: pinturas, gravuras, esculturas, cerâmicas, peças restauradas, tapetes devocionais e uma coleção de presépios. Há trabalhos de Di Cavalcanti, Guignard, Jorge dos Anjos, Annamélia e Nello Nuno, além das 96 máscaras de gesso de Fred Martin para Batismo de Terra. A curadoria é de Rodrigo Câmara, presidente da fundação. Entrada gratuita, de terça a sábado, das 9h30 às 21h, e aos domingos, das 17h às 21h.",
+      "titulo": "Museu Inimá de Paula reúne Tomie Ohtake, Zerbini e Lauren Quin em grande escala",
+      "texto": "Arte em Grandes Formatos ocupa o museu no centro de BH com obras de dimensões monumentais de Tomie Ohtake, Luiz Zerbini, da americana Lauren Quin e de Aislan Pankararu. No mesmo período, o espaço apresenta José Adario – Raiz de Ferro, com curadoria de Alana Silveira, e Aldir Mendes – Geometria do Olhar. Entrada gratuita, até 24 de janeiro; de terça a sábado, das 10h às 18h30 (às quintas, das 12h às 20h30), e aos domingos e feriados, das 10h às 16h30.",
       "fontes": [
         [
-          "O Tempo",
-          "https://www.otempo.com.br/entretenimento/2026/12/17/exposicao-no-palacio-das-artes-celebra-os-58-anos-da-fundacao-de-arte-de-ouro-preto"
+          "Itatiaia",
+          "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
         ]
       ],
       "imagem": {
-        "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/17/entretenimento-belo_horizonte-exposicao-ouro_preto-1797538591.jpeg",
-        "credito": "FAOP/divulgação (via O Tempo)",
-        "alt": "Maria Leoa com a mão nos cabelos, de Di Cavalcanti, na mostra da FAOP"
+        "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+        "credito": "Vitor Camarano/Museu Inimá de Paula (via Itatiaia)",
+        "alt": "Sala da exposição Arte em Grandes Formatos, no Museu Inimá de Paula"
       }
     },
     {
-      "tag": "Porto Alegre",
-      "titulo": "MAC RS fecha o ano com pintura gaúcha e os 25 anos da ONG Somos",
-      "texto": "O Museu de Arte Contemporânea do Rio Grande do Sul mantém duas mostras gratuitas abertas em 10 de dezembro. Na Casa de Cultura Mario Quintana, Pintura: Permeabilidades Imaginativas reúne 13 artistas de Porto Alegre, Pelotas e São Paulo, com curadoria de Marcelo Bordignon e Ricardo Perufo Mello, até 14 de fevereiro. Na sede do 4º Distrito, 25 Anos de Cultura Visual ONG Somos revê campanhas gráficas, fotografias e documentos da organização, até 28 de fevereiro.",
+      "tag": "Brumadinho",
+      "titulo": "Inhotim fecha os 20 anos com a história do museu e o retorno de The Murder of Crows",
+      "texto": "No Centro de Educação e Cultura Burle Marx, A Céu Aberto conta a trajetória do instituto com documentos, fotografias, obras e uma maquete de 15 metros quadrados. Na Galeria Galpão, volta a instalação sonora The Murder of Crows, de 2009, de Janet Cardiff e George Bures Miller, com 98 alto-falantes. Desde a abertura, em outubro de 2006, o museu recebeu 5 milhões de visitantes. Ingressos a R$ 65 (meia R$ 32,50); entrada gratuita às quartas e no último domingo do mês.",
       "fontes": [
         [
-          "Secretaria da Cultura do RS",
-          "https://cultura.rs.gov.br/mac-rs-encerra-2026-com-duas-exposicoes-em-porto-alegre"
+          "Hoje em Dia",
+          "https://www.hojeemdia.com.br/entretenimento/maquete-de-15-m-e-obras-ineditas-encerram-comemorac-es-dos-20-anos-do-inhotim-veja-fotos-e-video-1.1140797"
         ]
       ],
       "imagem": {
-        "url": "https://cultura.rs.gov.br/upload/recortes/202611/30164411_197706_GD.jpg",
-        "credito": "Foto: Divulgação ONG Somos (via Secretaria da Cultura do RS)",
-        "alt": "Material da exposição dos 25 anos da ONG Somos, no MAC RS"
+        "url": "https://www.hojeemdia.com.br/image/policy:1.1140823.1794602712:1794602712/image.jpg?w=1280&",
+        "credito": "Imagem: reprodução / Hoje em Dia",
+        "alt": "Exposição dos 20 anos do Inhotim"
+      }
+    },
+    {
+      "tag": "São Paulo",
+      "titulo": "Museu da Língua Portuguesa junta Bispo do Rosário e Vik Muniz em mostra lusófona",
+      "texto": "Com curadoria de Keyna Eleison, Tomar a Palavra/Reescrever o Mapa reúne artistas de países de língua portuguesa e discute linguagem, território e memória. Entre as obras estão a faixa Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, da série Dinheiro Vivo, de Vik Muniz. Até 13 de junho, na Estação da Luz; R$ 25, com gratuidade às terças e aos domingos. O museu fecha em 31 de dezembro e 1º de janeiro.",
+      "fontes": [
+        [
+          "Correio da Manhã",
+          "https://www.correiodamanha.com.br/nacional/sao-paulo/cultura-sp/2026/12/345291-mostra-em-sp-reune-a-arte-de-nove-paises-lusofonos.html"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/21/lingua_portuguesa-781130.jpg?20261221152910?20261221152910",
+        "credito": "Divulgação/Museu da Língua Portuguesa (via Correio da Manhã)",
+        "alt": "Exposição Tomar a Palavra/Reescrever o Mapa, no Museu da Língua Portuguesa"
       }
     }
   ],
   "referencia": {
     "k": "Referência do dia · Arquitetura",
-    "titulo": "Lina Bo Bardi, Casa de Vidro",
-    "ano": "1951",
-    "texto": "Primeira obra construída por Lina Bo Bardi no Brasil, a casa que ela fez para si e para o marido, Pietro Maria Bardi, no então quase vazio Morumbi, em São Paulo, é uma caixa de vidro suspensa por pilotis finos sobre a encosta. A sala, inteiramente envidraçada, parece flutuar entre as copas; nos fundos, apoiados no terreno, ficam corredores estreitos e quartos pequenos. A mata que hoje envolve a casa foi plantada pela própria arquiteta ao longo das décadas em que viveu ali, a ponto de a transparência inicial virar abrigo verde. Sede do Instituto Bardi, a casa reabriu à visitação em 2021 e segue como lição de como o modernismo europeu foi absorvido, e transformado, pelo clima e pela paisagem brasileira.",
+    "titulo": "Oscar Niemeyer, Igreja de São Francisco de Assis, Pampulha",
+    "ano": "1943",
+    "texto": "Encomendada por Juscelino Kubitschek, então prefeito de Belo Horizonte, para o conjunto às margens da lagoa da Pampulha, a igrejinha trocou a nave tradicional por uma sequência de abóbadas parabólicas de concreto que são, ao mesmo tempo, estrutura, parede e cobertura. Na fachada voltada para a lagoa, o painel de azulejos de Candido Portinari dedicado a São Francisco transforma o fundo do templo em sua face mais conhecida; os jardins são de Roberto Burle Marx. A forma livre chocou o clero, e a igreja só foi consagrada em 1959. Hoje é o símbolo do Conjunto Moderno da Pampulha, Patrimônio Mundial da Unesco desde 2016, e uma lição de como o concreto armado permitiu à arquitetura brasileira inventar uma linguagem própria.",
     "fontes": [
       [
-        "Domus",
-        "https://domusweb.it/en/architecture/2023/05/31/the-glass-house-is-still-contemporary.html"
+        "Arquitectura Viva",
+        "https://arquitecturaviva.com/obras/iglesia-de-san-francisco-de-asis-pampulha"
       ]
     ],
     "imagem": {
-      "url": "https://www.domusweb.it/content/dam/domusweb/it/architecture/2023/05/31/la-casa-de-vidro--ancora-attuale/1-domus-linabo-esterno.jpg.foto.rbig.jpg",
-      "credito": "Imagem: reprodução / Domus",
-      "alt": "Casa de Vidro, de Lina Bo Bardi, entre as árvores no Morumbi"
+      "url": "https://arquitecturaviva.com/assets/uploads/obras/51462/av_imagen.webp?h=9416af6b",
+      "credito": "Fotografia: Bernhard Moosbrugger (via Arquitectura Viva)",
+      "alt": "Igreja de São Francisco de Assis, na Pampulha, em Belo Horizonte"
     }
   },
   "fotografia": {
-    "titulo": "Últimos dias de Instante/revelación, o século da fotografia mexicana no Getty",
-    "texto": "Fica em cartaz até 3 de janeiro, no Getty Center, em Los Angeles, Instante/revelación: Moments in Mexican Photography, que acompanha 13 fotógrafos mexicanos e o papel de livros e revistas na circulação de suas imagens. Estão lá Manuel Álvarez Bravo e Lola Álvarez Bravo, Héctor García, Graciela Iturbide e Pablo Ortiz Monasterio, entre outros. A imagem que abre a mostra, En su propia cárcel, de 1950, é de Lola, retratista e fotojornalista que por muito tempo ficou à sombra do marido. Para quem estiver no Texas, o Kimbell Art Museum, em Fort Worth, mostra até 17 de janeiro mais de 170 imagens do primeiro século da fotografia vindas da Bibliothèque nationale de France, de Le Gray e Nadar a Atget, Kertész e Man Ray.",
+    "titulo": "Gordon Parks, com 200 fotografias, no CCBB Rio até março",
+    "texto": "Depois da temporada no IMS Paulista, Gordon Parks: a América sou eu chegou ao Centro Cultural Banco do Brasil do Rio, onde fica até 8 de março. É a maior mostra do fotógrafo americano na América Latina: cerca de 200 imagens, além de filmes, revistas e depoimentos, organizadas pelo Instituto Moreira Salles e pela Gordon Parks Foundation, com curadoria de Janaína Damasceno. Estão lá American Gothic, o retrato de Ella Watson, funcionária da Farm Security Administration, as reportagens sobre segregação no Sul dos Estados Unidos, retratos de Malcolm X, Martin Luther King Jr. e Muhammad Ali, e um núcleo dedicado à passagem de Parks pelo Rio em 1961, a serviço da revista Life. Entrada gratuita, de quarta a segunda, das 9h às 20h.",
     "prazos": [
       [
         "Oppo Photography Awards",
@@ -177,18 +165,18 @@
     ],
     "fontes": [
       [
-        "All About Photo · Getty",
-        "https://www.all-about-photo.com/photography-exhibition/4464/instante-revelacion-moments-in-mexican-photography"
+        "Sopa Cultural",
+        "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
       ],
       [
-        "All About Photo · Kimbell",
-        "https://www.all-about-photo.com/photography-exhibition/4581/photography-s-first-century-masterworks-from-the-bibliotheque-nationale-de-france"
+        "Correio da Manhã",
+        "https://www.correiodamanha.com.br/cultura/2026/12/341792-a-america-de-gordon-parks.html"
       ]
     ],
     "imagem": {
-      "url": "https://www.all-about-photo.com/images/events/EXHI-instante-revelacion-moments-in-mexican-photography.webp",
-      "credito": "Lola Álvarez Bravo, En su propia cárcel (detalhe), 1950. Getty Museum. © Center for Creative Photography, The University of Arizona Foundation (via All About Photo)",
-      "alt": "En su propia cárcel, fotografia de Lola Álvarez Bravo, 1950"
+      "url": "https://sopacultural.com/wp-content/uploads/2026/11/18.039_GordonParks_1500px4.jpg",
+      "credito": "Imagem: reprodução / Sopa Cultural",
+      "alt": "Fotografia de Gordon Parks na mostra A América sou eu"
     }
   },
   "agenda": [
@@ -205,12 +193,6 @@
       "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
     ],
     [
-      "2027-01-16",
-      "Salvatore Lopes: Master Printer",
-      "Abertura no George Eastman Museum, Rochester",
-      "https://resident.com/art-and-culture/2026/12/12/george-eastman-museum-salvatore-lopes-master-printer"
-    ],
-    [
       "2027-01-17",
       "Photography's First Century · BnF",
       "Último dia no Kimbell Art Museum, Fort Worth",
@@ -224,27 +206,33 @@
     ],
     [
       "2027-01-24",
+      "Arte em Grandes Formatos",
+      "Último dia no Museu Inimá de Paula, BH",
+      "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+    ],
+    [
+      "2027-01-24",
       "Elogio ao amor · Marilá Dardot",
       "Último dia na Casa Fiat de Cultura, BH",
       "https://casafiatdecultura.com.br/evento/elogio-ao-amor-na-casa-fiat-de-cultura/"
     ],
     [
-      "2027-01-30",
-      "SANAA: Architecture & Environment",
-      "Abertura no Taichung Art Museum, Taiwan",
-      "https://www.taiwannews.com.tw/en/news/6488237"
-    ],
-    [
       "2027-01-31",
-      "Temporada de Encontros e Memórias",
-      "Último dia da programação de verão do MIS Copacabana, Rio",
-      "https://diariodorio.com/cultura/2026/12/22/apos-mais-de-15-anos-de-obras-construcao-a-beira-mar-em-copacabana-deve-ser-inaugurada-em-2027.html"
+      "Frida Kahlo",
+      "Abertura na Fondation Beyeler, Basileia",
+      "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo"
     ],
     [
-      "2027-02-14",
-      "Pintura: Permeabilidades Imaginativas",
-      "Último dia na Casa de Cultura Mario Quintana, Porto Alegre",
-      "https://cultura.rs.gov.br/mac-rs-encerra-2026-com-duas-exposicoes-em-porto-alegre"
+      "2027-02-25",
+      "Monet: Painting Time",
+      "Abertura na Tate Modern, Londres",
+      "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo"
+    ],
+    [
+      "2027-03-08",
+      "Gordon Parks: a América sou eu",
+      "Último dia no CCBB Rio",
+      "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
     ],
     [
       "2027-03-14",
