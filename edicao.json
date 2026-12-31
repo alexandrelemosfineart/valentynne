@@ -1,146 +1,162 @@
 {
-  "data": "2026-12-30",
-  "numero": 30,
+  "data": "2026-12-31",
+  "numero": 31,
   "destaque": {
-    "kicker": "Arquitetura · Museus",
-    "titulo": "Do Pompidou nos arredores de Paris ao Pergamon reaberto: os museus que chegam em 2027",
-    "texto": "O calendário de inaugurações do próximo ano, levantado pelo The Art Newspaper, mistura obras novas, reformas longas e uma reabertura histórica. Em março, abre em Massy, ao sul de Paris, o Centre Pompidou Francilien, projeto de Philippe Chiambaretta e do escritório PCA-Stream que custou 105 milhões de euros: são cerca de 2.200 metros quadrados para exposições, mas a maior parte do edifício abriga reserva técnica, conservação e restauro, áreas que o público não visita. No mesmo mês, o Gilcrease Museum, em Tulsa, Oklahoma, estreia sede de US$ 141 milhões e mais de 8.800 metros quadrados, desenhada pelo SmithGroup com consulta à Nação Osage, e o Museo Antropológico Reina Torres de Araúz, na Cidade do Panamá, volta a funcionar numa antiga estação ferroviária, fechado desde 2013. Em 4 de junho, Berlim reabre parcialmente o Pergamon Museum, com o Altar de Pérgamo de volta às salas, numa reforma de 1,5 bilhão de euros que só termina em 2037. No segundo semestre, Shenzhen ganha o Róng Museum of Art, de Ole Scheeren, com cerca de 4.000 metros quadrados; em outubro, Bayeux inaugura um museu de 38 milhões de euros para a tapeçaria, a tempo do milênio do nascimento de Guilherme, o Conquistador; e, no outono, a Tate Liverpool reabre com projeto do 6a architects, que devolve ao armazém vitoriano o pé-direito duplo do térreo, agora uma grande sala de arte.",
-    "leitura": "A lista mostra para onde vai o investimento em museus: menos ícones isolados e mais infraestrutura de acervo, reformas de prédios existentes e projetos feitos em diálogo com comunidades locais. Para arquitetos e designers, Massy e Liverpool são os casos a acompanhar; para quem planeja viagens de 2027, Berlim em junho e Bayeux em outubro entram no roteiro.",
+    "kicker": "Bienais · 2027",
+    "titulo": "Documenta, Münster e Veneza: 2027 será o ano das grandes mostras em ciclo",
+    "texto": "O levantamento do The Art Newspaper sobre bienais, trienais e festivais de 2027 confirma um calendário raro, em que eventos de periodicidade longa coincidem no mesmo verão europeu. Em Münster, a Skulptur Projekte chega à sexta edição e aos 50 anos da estreia, de 1977: de 13 de junho a 3 de outubro, o coletivo croata WHW (Ivet Ćurlin, Nataša Ilić e Sabina Sabolović) assina a direção artística, com cerca de 30 obras feitas para espaços da cidade, de artistas como Hew Locke, Oscar Murillo, Kapwani Kiwanga, Selma Selman e Mercedes Azpilicueta. Também na Alemanha, em Kassel, a Documenta 16 vai de 12 de junho a 19 de setembro sob a direção de Naomi Beckwith, vice-diretora do Guggenheim de Nova York. Antes disso, Veneza abre em 8 de maio a 20ª Exposição Internacional de Arquitetura, até 21 de novembro, e junho concentra ainda as bienais de Berlim, Liverpool e Helsinque. Fora da Europa, a Site Santa Fe, nos Estados Unidos, apresenta There Are Other Worlds, com curadoria de Ekow Eshun e obras de mais de 15 países, de 25 de junho a janeiro de 2028. A lista termina no Brasil: a 37ª Bienal de São Paulo abre em setembro e segue até janeiro de 2028.",
+    "leitura": "Para quem planeja viagens de 2027, a janela entre meados de junho e setembro permite ver Kassel e Münster na mesma semana, algo que só acontece a cada dez anos. Arquitetos e designers têm motivo duplo para incluir Veneza no roteiro, e colecionadores brasileiros podem fechar o ano no Ibirapuera.",
     "fontes": [
       [
         "The Art Newspaper",
-        "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027"
+        "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027"
       ]
     ],
     "imagem": {
-      "url": "https://cdn.sanity.io/images/cxgd3urn/production/a3776d2db9d180f7907c490cb9f997bc83d0a4e3-3307x2269.jpg?rect=0,143,3307,1984&w=1200&h=720&q=85&fit=crop&auto=format",
-      "credito": "Image: Sergio Grazia (via The Art Newspaper)",
-      "alt": "Centre Pompidou Francilien, em Massy, aberto para o Parc de la Blanchette"
+      "url": "https://cdn.sanity.io/images/cxgd3urn/production/b0fe64ad1b0ce98ecdfeae80f95ba8e3b1499f55-2953x1968.jpg?rect=0,98,2953,1772&w=1200&h=720&q=85&fit=crop&auto=format",
+      "credito": "Photo: Sander Van Wettum (via The Art Newspaper)",
+      "alt": "Instalação de Mercedes Azpilicueta, artista da Skulptur Projekte Münster 2027"
     }
   },
   "leiloes": [
     {
-      "valor": "9,7",
+      "valor": "1,3",
       "un": "bi",
-      "titulo": "Sotheby's fecha 2026 com US$ 9,7 bilhões, o maior total de sua história",
-      "texto": "A casa anunciou vendas globais de US$ 9,7 bilhões no ano, alta de 36% sobre 2025 e US$ 1,7 bilhão acima do recorde anterior, de 2022. Os leilões somaram US$ 7,9 bilhões, dos quais US$ 4,9 bilhões em belas-artes, e as vendas privadas, US$ 1,8 bilhão. Sete obras passaram de US$ 100 milhões; a mais cara foi Châtaigniers en fleurs, de Van Gogh, de 1890, vendida por US$ 190,4 milhões com taxas.",
+      "titulo": "Phillips fecha seu melhor ano, com US$ 1,3 bilhão em vendas",
+      "texto": "No ano em que completou 230 anos, a Phillips somou US$ 1,3 bilhão em vendas globais, alta de 40% sobre 2025. Os leilões passaram de US$ 1 bilhão, com 90% dos lotes vendidos, e as vendas privadas chegaram a US$ 219 milhões. Relógios responderam por US$ 555 milhões; em arte, o lote mais caro foi Tête, cabeça esculpida por Modigliani entre 1911 e 1912, vendida por US$ 44,6 milhões em novembro, em Nova York. A casa diz ter ainda 53% do mercado de leilões presenciais de fotografia.",
       "fontes": [
         [
-          "The Art Newspaper",
-          "https://www.theartnewspaper.com/2026/12/17/sothebys-posts-best-ever-sales-total-of-97bn-for-2026"
+          "Phillips",
+          "https://www.phillips.com/press/release/phillips-announces-strongest-year-in-company-history-with-global-sales-up-40-to-13-billion-in-2026"
         ]
       ],
       "imagem": {
-        "url": "https://cdn.sanity.io/images/cxgd3urn/production/9d58e40d8eac2fbed3639b5e6fb06dfe52a68e08-1364x910.jpg?rect=0,46,1364,818&w=1200&h=720&q=85&fit=crop&auto=format",
-        "credito": "© Sotheby's (via The Art Newspaper)",
-        "alt": "Leiloeiro da Sotheby's recebe lances na Abu Dhabi Collectors' Week"
+        "url": "https://dist.phillips.com/content/web/press/images/image_0d738966-9368-4d91-92e0-212f4b071e2e.png",
+        "credito": "© Photo by On White Wall Studio (via Phillips)",
+        "alt": "Imagem do balanço anual da Phillips"
       }
     },
     {
-      "valor": "8,5",
+      "valor": "8,35",
       "un": "bi",
-      "titulo": "Christie's projeta US$ 8,5 bilhões e supera seu melhor ano, 2022",
-      "texto": "No ano em que completou 260 anos, a Christie's estimou vendas globais de US$ 8,5 bilhões, pouco acima dos US$ 8,4 bilhões de 2022. A arte dos séculos 20 e 21 cresceu 43% sobre o ano passado, e os antigos mestres, 107%. Entre os destaques estão Venice, the Bucintoro at the Molo on Ascension Day, de Canaletto, vendido por US$ 30,5 milhões em fevereiro, e o recorde de Jackson Pollock em maio.",
+      "titulo": "Só em arte, as três grandes casas venderam US$ 8,35 bilhões em 2026",
+      "texto": "A conta de Marion Maneker, do Puck, considera apenas arte nos leilões de Christie's, Sotheby's e Phillips: US$ 8,35 bilhões no ano, alta de 41% sobre os US$ 5,9 bilhões de 2025. No segundo semestre, obras acima de US$ 5 milhões somaram mais de US$ 2,1 bilhões, cerca de 54% do total, e o preço médio por lote subiu quase 12%, para US$ 373 mil. A faixa abaixo de US$ 500 mil respondeu por pouco mais de 15%.",
       "fontes": [
         [
-          "The Art Newspaper",
-          "https://theartnewspaper.com/2026/12/11/christies-projects-85bn-in-global-sales-for-2026-its-highest-result-ever"
+          "Puck",
+          "https://puck.news/art/2026/12/2026-art-market-numbers-what-the-auction-data-shows"
         ]
       ],
       "imagem": {
-        "url": "https://cdn.sanity.io/images/cxgd3urn/production/cb3de6e2e7be7efb3ef2d2b0e7e1b3a2fb6e796d-7008x4672.jpg?rect=0,234,7008,4205&w=1200&h=720&q=85&fit=crop&auto=format",
-        "credito": "Courtesy Christie's Images Ltd (via The Art Newspaper)",
-        "alt": "Leilão na Christie's"
+        "url": "https://images.puck.news/production/2f221008499390ab448c6b84e6d99830.webp?v=1793108621",
+        "credito": "Imagem: reprodução / Puck",
+        "alt": "Helena Newman conduz a venda de Summertime, de Mary Cassatt, na Sotheby's de Nova York"
       }
     },
     {
-      "valor": "181,2",
+      "valor": "82,3",
       "un": "mi",
-      "titulo": "Number 7A, 1948 triplica o recorde de Jackson Pollock",
-      "texto": "A tela de drip painting da coleção de S. I. Newhouse, ex-presidente da Condé Nast, foi arrematada por US$ 157 milhões no martelo, ou US$ 181,2 milhões com taxas, no leilão de maio da Christie's em Nova York. A estimativa era de US$ 100 milhões. O recorde anterior do artista, cerca de US$ 61 milhões por Number 17, 1951, vinha de 2021. Newhouse comprara a obra em 2000, por valor não divulgado.",
+      "titulo": "Klimt vale mais de cinco vezes o que valia em 1997",
+      "texto": "Na temporada de novembro em Nova York, que somou US$ 2,4 bilhões nas três grandes casas, Litzlbergkeller, paisagem de Gustav Klimt, saiu por US$ 82,3 milhões; a mesma obra tinha feito US$ 14,7 milhões em 1997. O The Art Newspaper lembra, porém, que a valorização não é regra: um estudo da ArtTactic com 108 obras revendidas aponta retorno médio de 4,6% ao ano.",
       "fontes": [
         [
-          "Smithsonian Magazine",
-          "https://www.smithsonianmag.com/smart-news/what-did-jackson-pollock-hope-to-accomplish-with-this-dizzying-drip-painting-which-just-sold-for-a-record-breaking-181-million-180988794/"
+          "The Art Newspaper",
+          "https://theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge"
         ]
       ],
       "imagem": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/D14TvG6HrMbNvXMkt_oDK7n0ooU=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b5/96/b596b1df-3c07-408d-9720-e2ca38b7df46/pollock-painting2.jpg",
-        "credito": "Christie's (via Smithsonian Magazine)",
-        "alt": "Number 7A, 1948, de Jackson Pollock"
+        "url": "https://cdn.sanity.io/images/cxgd3urn/production/c1f50b0ca62e282a88000016233733848eafd636-1772x1181.jpg?rect=0,60,1772,1063&w=1200&h=720&q=85&fit=crop&auto=format",
+        "credito": "Richard Levine/Alamy Stock Photo (via The Art Newspaper)",
+        "alt": "Imagem da reportagem do The Art Newspaper sobre o mercado de leilões"
       }
     }
   ],
   "brasil": [
     {
       "tag": "Belo Horizonte",
-      "titulo": "Museu Inimá de Paula reúne Tomie Ohtake, Zerbini e Lauren Quin em grande escala",
-      "texto": "Arte em Grandes Formatos ocupa o museu no centro de BH com obras de dimensões monumentais de Tomie Ohtake, Luiz Zerbini, da americana Lauren Quin e de Aislan Pankararu. No mesmo período, o espaço apresenta José Adario – Raiz de Ferro, com curadoria de Alana Silveira, e Aldir Mendes – Geometria do Olhar. Entrada gratuita, até 24 de janeiro; de terça a sábado, das 10h às 18h30 (às quintas, das 12h às 20h30), e aos domingos e feriados, das 10h às 16h30.",
+      "titulo": "CCBB BH renova concessão por 20 anos e vai abrir os andares superiores",
+      "texto": "O Governo de Minas e o Banco do Brasil renovaram por mais 20 anos a concessão do prédio histórico da Praça da Liberdade. O novo contrato prevê a abertura de cerca de 4.000 metros quadrados nos andares de cima, com estimativa inicial de R$ 24 milhões em obras e de R$ 160 milhões em programação cultural ao longo do período. Desde 2013, o centro recebeu 11,2 milhões de visitantes e 614 projetos; em 2025, passou de 1,1 milhão de pessoas.",
       "fontes": [
         [
-          "Itatiaia",
-          "https://www.itatiaia.com.br/cultura-e-lazer/arte-em-grandes-formatos-museu-inima-obras-de-imersao-em-grande-escala-em-bh/"
+          "Diário do Comércio",
+          "https://diariodocomercio.com.br/variedades/estado-banco-brasil-renovam-concessao-ccbb-bh/"
         ]
       ],
       "imagem": {
-        "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/Cr-Vitor-CamaranoMuseu-Inima-de-Paula.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-        "credito": "Vitor Camarano/Museu Inimá de Paula (via Itatiaia)",
-        "alt": "Sala da exposição Arte em Grandes Formatos, no Museu Inimá de Paula"
+        "url": "https://diariodocomercio.com.br/wp-content/uploads/2024/04/ccbb-museus-belo-horizonte-1.jpg",
+        "credito": "Foto: Acervo DC (via Diário do Comércio)",
+        "alt": "Prédio do CCBB Belo Horizonte, na Praça da Liberdade"
       }
     },
     {
-      "tag": "Brumadinho",
-      "titulo": "Inhotim fecha os 20 anos com a história do museu e o retorno de The Murder of Crows",
-      "texto": "No Centro de Educação e Cultura Burle Marx, A Céu Aberto conta a trajetória do instituto com documentos, fotografias, obras e uma maquete de 15 metros quadrados. Na Galeria Galpão, volta a instalação sonora The Murder of Crows, de 2009, de Janet Cardiff e George Bures Miller, com 98 alto-falantes. Desde a abertura, em outubro de 2006, o museu recebeu 5 milhões de visitantes. Ingressos a R$ 65 (meia R$ 32,50); entrada gratuita às quartas e no último domingo do mês.",
+      "tag": "Belo Horizonte",
+      "titulo": "Casa Fiat de Cultura fecha os 20 anos com recorde de 500 mil visitantes",
+      "texto": "Com programação gratuita o ano inteiro, a Casa Fiat terminou 2026 com cerca de 500 mil visitantes, e soma 5,5 milhões desde a abertura. O ano teve Renoir, em parceria com o Masp, e as esculturas de Aleijadinho restauradas pela instituição levadas aos Museus Vaticanos. Em cartaz seguem Elogio ao amor, de Marilá Dardot, até 24 de janeiro, e A construção da forma, com mais de cem peças da Pinacoteca e do Museu da Casa Brasileira, até 31 de janeiro. Em março chega Fábrica de Maravilhas, com Botticelli, Veronese, Modigliani, De Chirico e Pistoletto.",
       "fontes": [
         [
-          "Hoje em Dia",
-          "https://www.hojeemdia.com.br/entretenimento/maquete-de-15-m-e-obras-ineditas-encerram-comemorac-es-dos-20-anos-do-inhotim-veja-fotos-e-video-1.1140797"
+          "Diário do Comércio",
+          "https://diariodocomercio.com.br/variedades/casa-fiat-cultura-recorde-500-mil-visitantes-2026/"
         ]
       ],
       "imagem": {
-        "url": "https://www.hojeemdia.com.br/image/policy:1.1140823.1794602712:1794602712/image.jpg?w=1280&",
-        "credito": "Imagem: reprodução / Hoje em Dia",
-        "alt": "Exposição dos 20 anos do Inhotim"
+        "url": "https://diariodocomercio.com.br/wp-content/uploads/2026/12/casa-fiat-cultura-1200x628-1.jpg",
+        "credito": "Divulgação Leo Lara (via Diário do Comércio)",
+        "alt": "Casa Fiat de Cultura, em Belo Horizonte"
+      }
+    },
+    {
+      "tag": "Rio de Janeiro",
+      "titulo": "Picasso, com 80 obras e entrada gratuita, ocupa a nova Galeria Vão do Sesc",
+      "texto": "Picasso: a construção de um gênio reúne 120 originais, 80 deles do artista espanhol, na Galeria Vão, novo espaço do Centro de Ciências e Culturas do Sesc RJ, no centro do Rio. Há obras do período cubista, a série completa de 14 gravuras dos Saltimbancos, 26 gravuras da Tauromaquia e peças da fase de cerâmica. A mostra, que já passou por Vitória e Belo Horizonte, fica até 14 de fevereiro; os ingressos são gratuitos, mas precisam ser retirados antes pela internet.",
+      "fontes": [
+        [
+          "Correio da Manhã",
+          "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/345800-exposicao-gratuita-com-80-obras-de-picasso-chega-ao-centro-do-rio.html"
+        ]
+      ],
+      "imagem": {
+        "url": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/22/600x378/1_1000017341_0-783001.jpeg?20261222185152?20261222185152",
+        "credito": "Fernando Frazão / Agência Brasil (via Correio da Manhã)",
+        "alt": "Exposição de Picasso na Galeria Vão, do Sesc RJ"
       }
     },
     {
       "tag": "São Paulo",
-      "titulo": "Museu da Língua Portuguesa junta Bispo do Rosário e Vik Muniz em mostra lusófona",
-      "texto": "Com curadoria de Keyna Eleison, Tomar a Palavra/Reescrever o Mapa reúne artistas de países de língua portuguesa e discute linguagem, território e memória. Entre as obras estão a faixa Miss Portugal, de Arthur Bispo do Rosário, e Mata Reduzida a Carvão, da série Dinheiro Vivo, de Vik Muniz. Até 13 de junho, na Estação da Luz; R$ 25, com gratuidade às terças e aos domingos. O museu fecha em 31 de dezembro e 1º de janeiro.",
+      "titulo": "Febre será o tema da 37ª Bienal de São Paulo",
+      "texto": "Os curadores Amanda Carneiro e Raphael Fonseca, segunda dupla brasileira a dividir em pé de igualdade o comando da mostra, escolheram Febre como tema, ao mesmo tempo sintoma de desequilíbrio e sinal de vitalidade. A equipe inclui Ana Salazar Herrera, Léuli Eshrāghi, Rado Ištok, Ryan Inouye e Yina Jiménez Suriel, com arquitetura de Juliana Godoy. A Bienal ocupa o Pavilhão Ciccillo Matarazzo, no Ibirapuera, de setembro de 2027 a janeiro de 2028.",
       "fontes": [
         [
-          "Correio da Manhã",
-          "https://www.correiodamanha.com.br/nacional/sao-paulo/cultura-sp/2026/12/345291-mostra-em-sp-reune-a-arte-de-nove-paises-lusofonos.html"
+          "Forbes Brasil",
+          "https://forbes.com.br/forbes-life/2026/12/febre-sera-o-tema-da-37a-bienal-de-sao-paulo/"
         ]
       ],
       "imagem": {
-        "url": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/21/lingua_portuguesa-781130.jpg?20261221152910?20261221152910",
-        "credito": "Divulgação/Museu da Língua Portuguesa (via Correio da Manhã)",
-        "alt": "Exposição Tomar a Palavra/Reescrever o Mapa, no Museu da Língua Portuguesa"
+        "url": "https://forbes.com.br/wp-content/uploads/2026/12/febre-bienal-1200x675.jpg",
+        "credito": "Divulgação / Cortesia da Fundação Bienal de São Paulo (via Forbes Brasil)",
+        "alt": "Identidade visual da 37ª Bienal de São Paulo, Febre"
       }
     }
   ],
   "referencia": {
-    "k": "Referência do dia · Arquitetura",
-    "titulo": "Oscar Niemeyer, Igreja de São Francisco de Assis, Pampulha",
-    "ano": "1943",
-    "texto": "Encomendada por Juscelino Kubitschek, então prefeito de Belo Horizonte, para o conjunto às margens da lagoa da Pampulha, a igrejinha trocou a nave tradicional por uma sequência de abóbadas parabólicas de concreto que são, ao mesmo tempo, estrutura, parede e cobertura. Na fachada voltada para a lagoa, o painel de azulejos de Candido Portinari dedicado a São Francisco transforma o fundo do templo em sua face mais conhecida; os jardins são de Roberto Burle Marx. A forma livre chocou o clero, e a igreja só foi consagrada em 1959. Hoje é o símbolo do Conjunto Moderno da Pampulha, Patrimônio Mundial da Unesco desde 2016, e uma lição de como o concreto armado permitiu à arquitetura brasileira inventar uma linguagem própria.",
+    "k": "Referência do dia · Escultura pública",
+    "titulo": "Claes Oldenburg, Giant Pool Balls, Münster",
+    "ano": "1977",
+    "texto": "Na primeira edição da Skulptur Projekte, Claes Oldenburg imaginou bolas de bilhar gigantes espalhadas pela cidade, sem número definido; o orçamento reduziu a ideia a três esferas de concreto armado, cada uma com 3,5 metros de diâmetro, pousadas nos terraços da margem norte do lago Aasee. A escala segue a proporção entre uma bola e a mesa de bilhar, como se o parque inteiro fosse a superfície de jogo. O catálogo de 1977 perguntava se as esferas iriam perturbar a paisagem; hoje elas pertencem à cidade, são ponto de encontro e símbolo de Münster, e resumem a aposta da mostra que volta em 2027: a arte pensada para um lugar muda a forma como se usa o espaço público.",
     "fontes": [
       [
-        "Arquitectura Viva",
-        "https://arquitecturaviva.com/obras/iglesia-de-san-francisco-de-asis-pampulha"
+        "Skulptur Projekte Archiv",
+        "https://www.skulptur-projekte-archiv.de/en-us/1977/projects/23/"
       ]
     ],
     "imagem": {
-      "url": "https://arquitecturaviva.com/assets/uploads/obras/51462/av_imagen.webp?h=9416af6b",
-      "credito": "Fotografia: Bernhard Moosbrugger (via Arquitectura Viva)",
-      "alt": "Igreja de São Francisco de Assis, na Pampulha, em Belo Horizonte"
+      "url": "https://skulptur-projekte-archiv.de/media/cache/3c/47/3c47ab39b8e3e829bfce2225193e6a3d.jpg",
+      "credito": "Installation view 2017. Photo: Hubertus Huvermann (via Skulptur Projekte Archiv)",
+      "alt": "Giant Pool Balls, de Claes Oldenburg, às margens do Aasee, em Münster"
     }
   },
   "fotografia": {
-    "titulo": "Gordon Parks, com 200 fotografias, no CCBB Rio até março",
-    "texto": "Depois da temporada no IMS Paulista, Gordon Parks: a América sou eu chegou ao Centro Cultural Banco do Brasil do Rio, onde fica até 8 de março. É a maior mostra do fotógrafo americano na América Latina: cerca de 200 imagens, além de filmes, revistas e depoimentos, organizadas pelo Instituto Moreira Salles e pela Gordon Parks Foundation, com curadoria de Janaína Damasceno. Estão lá American Gothic, o retrato de Ella Watson, funcionária da Farm Security Administration, as reportagens sobre segregação no Sul dos Estados Unidos, retratos de Malcolm X, Martin Luther King Jr. e Muhammad Ali, e um núcleo dedicado à passagem de Parks pelo Rio em 1961, a serviço da revista Life. Entrada gratuita, de quarta a segunda, das 9h às 20h.",
+    "titulo": "World Press Photo 2027 recebe inscrições gratuitas até 13 de janeiro",
+    "texto": "O principal concurso de fotojornalismo do mundo está com inscrições abertas desde 1º de dezembro e aceita trabalhos até 13 de janeiro, às 13h no horário da Europa Central (9h em Brasília). A participação é gratuita e restrita a profissionais de jornalismo ou documentário, que precisam comprovar a atividade com um documento datado; equipes também podem concorrer. São três categorias por formato, Singles, Stories e Long-Term Projects, com temas que vão de notícias e esporte a natureza e questões sociais, políticas e ambientais. Cada vencedor recebe 1.000 euros, e a Foto do Ano soma mais 10.000 euros, além de equipamentos Fujifilm e viagem a Amsterdã. Para quem trabalha com fotografia autoral, a semana também fecha o Oppo Photography Awards, hoje, e as categorias Single Image e Youth do Sony World Photography Awards, em 5 de janeiro.",
     "prazos": [
       [
         "Oppo Photography Awards",
@@ -165,18 +181,14 @@
     ],
     "fontes": [
       [
-        "Sopa Cultural",
-        "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
-      ],
-      [
-        "Correio da Manhã",
-        "https://www.correiodamanha.com.br/cultura/2026/12/341792-a-america-de-gordon-parks.html"
+        "Opportunity Desk",
+        "https://opportunitydesk.org/2026/12/10/world-press-photo-contest-2027/"
       ]
     ],
     "imagem": {
-      "url": "https://sopacultural.com/wp-content/uploads/2026/11/18.039_GordonParks_1500px4.jpg",
-      "credito": "Imagem: reprodução / Sopa Cultural",
-      "alt": "Fotografia de Gordon Parks na mostra A América sou eu"
+      "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/World-Press-Photo-Contest-2027.jpg",
+      "credito": "Imagem: reprodução / Opportunity Desk",
+      "alt": "Chamada do World Press Photo Contest 2027"
     }
   },
   "agenda": [
@@ -205,6 +217,12 @@
       "https://www.dailyartmagazine.com/200-years-after-niepce-what-we-saw-at-paris-photo-2026/"
     ],
     [
+      "2027-01-21",
+      "Sharjah Biennial 17",
+      "Abertura em Sharjah, Emirados Árabes, até 13 de junho",
+      "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027"
+    ],
+    [
       "2027-01-24",
       "Arte em Grandes Formatos",
       "Último dia no Museu Inimá de Paula, BH",
@@ -223,22 +241,16 @@
       "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo"
     ],
     [
-      "2027-02-25",
-      "Monet: Painting Time",
-      "Abertura na Tate Modern, Londres",
-      "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo"
+      "2027-01-31",
+      "A construção da forma",
+      "Último dia na Casa Fiat de Cultura, BH",
+      "https://diariodocomercio.com.br/variedades/casa-fiat-cultura-recorde-500-mil-visitantes-2026/"
     ],
     [
-      "2027-03-08",
-      "Gordon Parks: a América sou eu",
-      "Último dia no CCBB Rio",
-      "https://sopacultural.com/gordon-parks-a-america-sou-eu-chega-ao-ccbb-rio-com-200-obras-e-entrada-gratuita/"
-    ],
-    [
-      "2027-03-14",
-      "Caderno de Memórias · FAOP 58 anos",
-      "Último dia no Palácio das Artes, BH",
-      "https://www.otempo.com.br/entretenimento/2026/12/17/exposicao-no-palacio-das-artes-celebra-os-58-anos-da-fundacao-de-arte-de-ouro-preto"
+      "2027-02-14",
+      "Picasso: a construção de um gênio",
+      "Último dia na Galeria Vão, Sesc RJ, Rio de Janeiro",
+      "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/345800-exposicao-gratuita-com-80-obras-de-picasso-chega-ao-centro-do-rio.html"
     ]
   ]
 }
