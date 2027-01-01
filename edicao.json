@@ -1,170 +1,186 @@
 {
-  "data": "2026-12-31",
-  "numero": 31,
+  "data": "2027-01-01",
+  "numero": 32,
   "destaque": {
-    "kicker": "Bienais · 2027",
-    "titulo": "Documenta, Münster e Veneza: 2027 será o ano das grandes mostras em ciclo",
-    "texto": "O levantamento do The Art Newspaper sobre bienais, trienais e festivais de 2027 confirma um calendário raro, em que eventos de periodicidade longa coincidem no mesmo verão europeu. Em Münster, a Skulptur Projekte chega à sexta edição e aos 50 anos da estreia, de 1977: de 13 de junho a 3 de outubro, o coletivo croata WHW (Ivet Ćurlin, Nataša Ilić e Sabina Sabolović) assina a direção artística, com cerca de 30 obras feitas para espaços da cidade, de artistas como Hew Locke, Oscar Murillo, Kapwani Kiwanga, Selma Selman e Mercedes Azpilicueta. Também na Alemanha, em Kassel, a Documenta 16 vai de 12 de junho a 19 de setembro sob a direção de Naomi Beckwith, vice-diretora do Guggenheim de Nova York. Antes disso, Veneza abre em 8 de maio a 20ª Exposição Internacional de Arquitetura, até 21 de novembro, e junho concentra ainda as bienais de Berlim, Liverpool e Helsinque. Fora da Europa, a Site Santa Fe, nos Estados Unidos, apresenta There Are Other Worlds, com curadoria de Ekow Eshun e obras de mais de 15 países, de 25 de junho a janeiro de 2028. A lista termina no Brasil: a 37ª Bienal de São Paulo abre em setembro e segue até janeiro de 2028.",
-    "leitura": "Para quem planeja viagens de 2027, a janela entre meados de junho e setembro permite ver Kassel e Münster na mesma semana, algo que só acontece a cada dez anos. Arquitetos e designers têm motivo duplo para incluir Veneza no roteiro, e colecionadores brasileiros podem fechar o ano no Ibirapuera.",
+    "kicker": "Museus · 2027",
+    "titulo": "Masp chega aos 80 anos com a primeira individual de Van Gogh organizada na América do Sul",
+    "texto": "O Museu de Arte de São Paulo comemora oito décadas em 2027 com uma programação de 16 exposições, além de cursos, seminários e publicações, toda ela reunida sob o ciclo anual Histórias da loucura e do delírio. O centro do calendário é Van Gogh delirante, de 2 de julho a 3 de outubro no primeiro andar do edifício Lina Bo Bardi, na Avenida Paulista. Com curadoria de Adriano Pedrosa e Fernando Oliva, a mostra reúne pinturas, desenhos e gravuras dos últimos anos do artista, produzidos em Paris, Arles, Saint-Rémy-de-Provence e Auvers-sur-Oise, e é apresentada pelo museu como a primeira individual de Van Gogh realizada por uma instituição sul-americana. O ano começa antes: em 5 de março abrem Flávio de Carvalho, Madge Gill e Javier Téllez; Ernesto Neto ocupa o vão livre a partir de 6 de maio; a coletiva que dá nome ao ciclo vai de 3 de setembro a fevereiro de 2028, e a histórica Coleção Prinzhorn, de obras produzidas em instituições psiquiátricas alemãs, chega em 10 de dezembro.",
+    "leitura": "Van Gogh deve ser a exposição mais disputada do país em 2027, e a experiência de outras cidades indica filas e ingressos esgotados: vale acompanhar a abertura das vendas. Para colecionadores e galeristas, o ciclo sobre loucura e delírio coloca no centro nomes ligados à arte produzida fora do circuito tradicional, um recorte que costuma repercutir no mercado de artistas autodidatas e outsiders.",
     "fontes": [
       [
-        "The Art Newspaper",
-        "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027"
+        "Terra / Catraca Livre",
+        "https://www.terra.com.br/diversao/masp-celebra-80-anos-em-2027-com-primeira-exposicao-individual-de-van-gogh-na-america-do-sul,231bbaf583b3d450d5433e0eca63d65eheivxfe3.html"
+      ],
+      [
+        "Dasartes",
+        "https://dasartes.com.br/de-arte-a-z/descubra-as-exposicoes-ja-confirmadas-em-2027/"
       ]
     ],
     "imagem": {
-      "url": "https://cdn.sanity.io/images/cxgd3urn/production/b0fe64ad1b0ce98ecdfeae80f95ba8e3b1499f55-2953x1968.jpg?rect=0,98,2953,1772&w=1200&h=720&q=85&fit=crop&auto=format",
-      "credito": "Photo: Sander Van Wettum (via The Art Newspaper)",
-      "alt": "Instalação de Mercedes Azpilicueta, artista da Skulptur Projekte Münster 2027"
+      "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/09/819534465-bg9jyww6ly8vmjayni8xmi8xntq2nc5wbmc.png",
+      "credito": "Domínio Público / Catraca Livre (via Terra)",
+      "alt": "Pintura de Vincent van Gogh, tema da exposição do Masp em 2027"
     }
   },
   "leiloes": [
     {
-      "valor": "1,3",
+      "valor": "14,4",
       "un": "bi",
-      "titulo": "Phillips fecha seu melhor ano, com US$ 1,3 bilhão em vendas",
-      "texto": "No ano em que completou 230 anos, a Phillips somou US$ 1,3 bilhão em vendas globais, alta de 40% sobre 2025. Os leilões passaram de US$ 1 bilhão, com 90% dos lotes vendidos, e as vendas privadas chegaram a US$ 219 milhões. Relógios responderam por US$ 555 milhões; em arte, o lote mais caro foi Tête, cabeça esculpida por Modigliani entre 1911 e 1912, vendida por US$ 44,6 milhões em novembro, em Nova York. A casa diz ter ainda 53% do mercado de leilões presenciais de fotografia.",
+      "titulo": "Christie's e Sotheby's somam US$ 14,4 bilhões em leilões no ano",
+      "texto": "As duas maiores casas fecharam 2026 com recordes. A Sotheby's anunciou US$ 8,85 bilhões em vendas totais, o maior valor de sua história, sendo US$ 7,9 bilhões em leilões; a Christie's somou US$ 8,5 bilhões, alta de 38% sobre 2025, com US$ 6,5 bilhões em leilões e US$ 1,9 bilhão em vendas privadas. Juntas, as duas passaram de US$ 10,4 bilhões para US$ 14,4 bilhões em martelo, puxadas por quatro obras acima de US$ 100 milhões, contra apenas uma no ano anterior.",
       "fontes": [
         [
-          "Phillips",
-          "https://www.phillips.com/press/release/phillips-announces-strongest-year-in-company-history-with-global-sales-up-40-to-13-billion-in-2026"
+          "MutualArt",
+          "https://www.mutualart.com/Article/Four-Works-Over--100-Million-Lift-Christ/BD3E2FA4CE695EA6"
         ]
       ],
       "imagem": {
-        "url": "https://dist.phillips.com/content/web/press/images/image_0d738966-9368-4d91-92e0-212f4b071e2e.png",
-        "credito": "© Photo by On White Wall Studio (via Phillips)",
-        "alt": "Imagem do balanço anual da Phillips"
+        "url": "https://media.mutualart.com/Images/2026_12/21/15/153607850/7f94e840-0e23-4424-a81e-71f78bbc75fb_570.Jpeg",
+        "credito": "Adam Szymanski / MutualArt",
+        "alt": "Ilustração do balanço anual de Christie's e Sotheby's"
       }
     },
     {
-      "valor": "8,35",
-      "un": "bi",
-      "titulo": "Só em arte, as três grandes casas venderam US$ 8,35 bilhões em 2026",
-      "texto": "A conta de Marion Maneker, do Puck, considera apenas arte nos leilões de Christie's, Sotheby's e Phillips: US$ 8,35 bilhões no ano, alta de 41% sobre os US$ 5,9 bilhões de 2025. No segundo semestre, obras acima de US$ 5 milhões somaram mais de US$ 2,1 bilhões, cerca de 54% do total, e o preço médio por lote subiu quase 12%, para US$ 373 mil. A faixa abaixo de US$ 500 mil respondeu por pouco mais de 15%.",
-      "fontes": [
-        [
-          "Puck",
-          "https://puck.news/art/2026/12/2026-art-market-numbers-what-the-auction-data-shows"
-        ]
-      ],
-      "imagem": {
-        "url": "https://images.puck.news/production/2f221008499390ab448c6b84e6d99830.webp?v=1793108621",
-        "credito": "Imagem: reprodução / Puck",
-        "alt": "Helena Newman conduz a venda de Summertime, de Mary Cassatt, na Sotheby's de Nova York"
-      }
-    },
-    {
-      "valor": "82,3",
+      "valor": "190,4",
       "un": "mi",
-      "titulo": "Klimt vale mais de cinco vezes o que valia em 1997",
-      "texto": "Na temporada de novembro em Nova York, que somou US$ 2,4 bilhões nas três grandes casas, Litzlbergkeller, paisagem de Gustav Klimt, saiu por US$ 82,3 milhões; a mesma obra tinha feito US$ 14,7 milhões em 1997. O The Art Newspaper lembra, porém, que a valorização não é regra: um estudo da ArtTactic com 108 obras revendidas aponta retorno médio de 4,6% ao ano.",
+      "titulo": "Van Gogh, Châtaigniers en fleurs: o lote mais caro de 2026",
+      "texto": "Pintada em 1890 e fora do mercado havia cerca de 50 anos, a tela de castanheiras em flor foi vendida em novembro na Sotheby's de Nova York por US$ 190,4 milhões com taxas, novo recorde para o artista; o anterior, de US$ 117,2 milhões, era de 2022. A venda só avançou depois de um acordo, divulgado na véspera, entre os vendedores e os herdeiros do editor Samuel Fischer, que alegavam venda forçada sob a perseguição nazista.",
       "fontes": [
         [
-          "The Art Newspaper",
-          "https://theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge"
+          "The National",
+          "https://thenationalnews.com/arts-culture/2026/11/19/van-gogh-painting-sells-for-record-1904-million-after-nazi-era-ownership-dispute-resolved"
+        ],
+        [
+          "MutualArt",
+          "https://www.mutualart.com/Article/Four-Works-Over--100-Million-Lift-Christ/BD3E2FA4CE695EA6"
         ]
       ],
       "imagem": {
-        "url": "https://cdn.sanity.io/images/cxgd3urn/production/c1f50b0ca62e282a88000016233733848eafd636-1772x1181.jpg?rect=0,60,1772,1063&w=1200&h=720&q=85&fit=crop&auto=format",
-        "credito": "Richard Levine/Alamy Stock Photo (via The Art Newspaper)",
-        "alt": "Imagem da reportagem do The Art Newspaper sobre o mercado de leilões"
+        "url": "https://www.thenationalnews.com/resizer/v2/TV2DV5V4QJZNPYHOY5EF3Z6VPU.jpg?auth=dfcaed269423c003abd8a35c5aeb2bcaac4d5896315204c41e12ec4f40d0367e&smart=true&width=1200&height=630",
+        "credito": "Reuters (via The National)",
+        "alt": "Châtaigniers en fleurs, de Van Gogh, no leilão da Sotheby's"
+      }
+    },
+    {
+      "valor": "181,2",
+      "un": "mi",
+      "titulo": "Pollock triplica o próprio recorde com Number 7A",
+      "texto": "Em maio, na venda da coleção de S. I. Newhouse na Christie's de Nova York, Number 7A, tela de 1948 com cerca de 3,4 metros de comprimento, dominada pelo preto com pontos de vermelho, saiu por US$ 181,2 milhões após sete minutos de disputa. O recorde anterior de Pollock em leilão era de cerca de US$ 61 milhões, de 2021. Ao lado do Brancusi vendido pela mesma casa e do Cézanne da Sotheby's, a obra completou o grupo de quatro lotes acima de US$ 100 milhões no ano.",
+      "fontes": [
+        [
+          "Smithsonian Magazine",
+          "https://www.smithsonianmag.com/smart-news/what-did-jackson-pollock-hope-to-accomplish-with-this-dizzying-drip-painting-which-just-sold-for-a-record-breaking-181-million-180988794/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/ziv4VbgRa7c9-ydyCioam9lUI24=/fit-in/1200x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b5/96/b596b1df-3c07-408d-9720-e2ca38b7df46/pollock-painting2.jpg",
+        "credito": "Christie's (via Smithsonian Magazine)",
+        "alt": "Detalhe de Number 7A, de Jackson Pollock, 1948"
       }
     }
   ],
   "brasil": [
     {
-      "tag": "Belo Horizonte",
-      "titulo": "CCBB BH renova concessão por 20 anos e vai abrir os andares superiores",
-      "texto": "O Governo de Minas e o Banco do Brasil renovaram por mais 20 anos a concessão do prédio histórico da Praça da Liberdade. O novo contrato prevê a abertura de cerca de 4.000 metros quadrados nos andares de cima, com estimativa inicial de R$ 24 milhões em obras e de R$ 160 milhões em programação cultural ao longo do período. Desde 2013, o centro recebeu 11,2 milhões de visitantes e 614 projetos; em 2025, passou de 1,1 milhão de pessoas.",
+      "tag": "Minas Gerais",
+      "titulo": "Inhotim abre 2027 com mostra dos 20 anos e promete a Galeria Cildo Meireles em abril",
+      "texto": "Em Brumadinho, A Céu Aberto, com curadoria de Lucas Menezes, refaz a trajetória do instituto com uma maquete de 15 metros quadrados de todo o parque, fotos de arquivo, croquis, recortes de jornal e obras do acervo nunca exibidas. A instalação sonora The Murder of Crows, de Janet Cardiff e George Bures Miller, com 98 alto-falantes, voltou à Galeria Galpão depois de uma década fora de exibição. Para abril está prevista a reabertura da Galeria Cildo Meireles. A entrada é gratuita às quartas e no último domingo de cada mês.",
       "fontes": [
         [
-          "Diário do Comércio",
-          "https://diariodocomercio.com.br/variedades/estado-banco-brasil-renovam-concessao-ccbb-bh/"
+          "O Tempo",
+          "https://www.otempo.com.br/entretenimento/2026/11/14/inhotim-encerra-ciclo-de-inauguracoes-de-2026-com-mostra-que-remonta-os-20-anos-do-museu"
+        ],
+        [
+          "Dasartes",
+          "https://dasartes.com.br/de-arte-a-z/descubra-as-exposicoes-ja-confirmadas-em-2027/"
         ]
       ],
       "imagem": {
-        "url": "https://diariodocomercio.com.br/wp-content/uploads/2024/04/ccbb-museus-belo-horizonte-1.jpg",
-        "credito": "Foto: Acervo DC (via Diário do Comércio)",
-        "alt": "Prédio do CCBB Belo Horizonte, na Praça da Liberdade"
+        "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/11/entretenimento-visitantes-fotografam-objetos-expostos-na-mostra-a-c-u-aberto--que-revisita-os-20-anos-do-inhotim-1794621609.jpg",
+        "credito": "Foto: Marcela Christo/Divulgação (via O Tempo)",
+        "alt": "Visitantes na mostra A Céu Aberto, no Inhotim"
       }
     },
     {
       "tag": "Belo Horizonte",
-      "titulo": "Casa Fiat de Cultura fecha os 20 anos com recorde de 500 mil visitantes",
-      "texto": "Com programação gratuita o ano inteiro, a Casa Fiat terminou 2026 com cerca de 500 mil visitantes, e soma 5,5 milhões desde a abertura. O ano teve Renoir, em parceria com o Masp, e as esculturas de Aleijadinho restauradas pela instituição levadas aos Museus Vaticanos. Em cartaz seguem Elogio ao amor, de Marilá Dardot, até 24 de janeiro, e A construção da forma, com mais de cem peças da Pinacoteca e do Museu da Casa Brasileira, até 31 de janeiro. Em março chega Fábrica de Maravilhas, com Botticelli, Veronese, Modigliani, De Chirico e Pistoletto.",
+      "titulo": "Férias com arte gratuita: dez exposições em cartaz em BH",
+      "texto": "O levantamento reúne mostras de entrada franca para janeiro e fevereiro. Jolly Chimp, de Nuno Ramos, fica só até 3 de janeiro no Centro Cultural Minas Tênis Clube. Paisagens Inventadas, de Aída Fischer, segue até 28 de fevereiro no MM Gerdau, na Praça da Liberdade; Guimarães Rosa: Travessias do Imaginário, no Centro Cultural do TRT-MG, e a experiência imersiva sobre Mauricio de Sousa, no CCBB, vão até 5 de fevereiro. Na Casa Fiat, Elogio ao amor, de Marilá Dardot, encerra em 24 de janeiro.",
       "fontes": [
         [
-          "Diário do Comércio",
-          "https://diariodocomercio.com.br/variedades/casa-fiat-cultura-recorde-500-mil-visitantes-2026/"
+          "Conexão 424",
+          "https://conexao424.com.br/10-exposicoes-imperdiveis-para-visitar-em-bh-ate-o-fim-de-janeiro/"
         ]
       ],
       "imagem": {
-        "url": "https://diariodocomercio.com.br/wp-content/uploads/2026/12/casa-fiat-cultura-1200x628-1.jpg",
-        "credito": "Divulgação Leo Lara (via Diário do Comércio)",
-        "alt": "Casa Fiat de Cultura, em Belo Horizonte"
-      }
-    },
-    {
-      "tag": "Rio de Janeiro",
-      "titulo": "Picasso, com 80 obras e entrada gratuita, ocupa a nova Galeria Vão do Sesc",
-      "texto": "Picasso: a construção de um gênio reúne 120 originais, 80 deles do artista espanhol, na Galeria Vão, novo espaço do Centro de Ciências e Culturas do Sesc RJ, no centro do Rio. Há obras do período cubista, a série completa de 14 gravuras dos Saltimbancos, 26 gravuras da Tauromaquia e peças da fase de cerâmica. A mostra, que já passou por Vitória e Belo Horizonte, fica até 14 de fevereiro; os ingressos são gratuitos, mas precisam ser retirados antes pela internet.",
-      "fontes": [
-        [
-          "Correio da Manhã",
-          "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/345800-exposicao-gratuita-com-80-obras-de-picasso-chega-ao-centro-do-rio.html"
-        ]
-      ],
-      "imagem": {
-        "url": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/22/600x378/1_1000017341_0-783001.jpeg?20261222185152?20261222185152",
-        "credito": "Fernando Frazão / Agência Brasil (via Correio da Manhã)",
-        "alt": "Exposição de Picasso na Galeria Vão, do Sesc RJ"
+        "url": "https://conexao424.com.br/wp-content/uploads/2026/12/10-exposicoes-imperdiveis-para-visitar-em-bh-ate-o-fim-de-janeiro-1798176413.jpg",
+        "credito": "Foto: Reprodução/g1 Minas (via Conexão 424)",
+        "alt": "Exposição em cartaz em Belo Horizonte"
       }
     },
     {
       "tag": "São Paulo",
-      "titulo": "Febre será o tema da 37ª Bienal de São Paulo",
-      "texto": "Os curadores Amanda Carneiro e Raphael Fonseca, segunda dupla brasileira a dividir em pé de igualdade o comando da mostra, escolheram Febre como tema, ao mesmo tempo sintoma de desequilíbrio e sinal de vitalidade. A equipe inclui Ana Salazar Herrera, Léuli Eshrāghi, Rado Ištok, Ryan Inouye e Yina Jiménez Suriel, com arquitetura de Juliana Godoy. A Bienal ocupa o Pavilhão Ciccillo Matarazzo, no Ibirapuera, de setembro de 2027 a janeiro de 2028.",
+      "titulo": "Panorama do MAM ganha prorrogação e vai até 24 de janeiro",
+      "texto": "O 39º Panorama da Arte Brasileira, Depois que Tudo Foi Dito, que terminaria em 10 de janeiro, aparece no calendário atualizado do MAM com encerramento em 24 de janeiro; vale confirmar antes da visita. Janeiro é o último mês também de Ismael Nery: Armadilha Moderna, na Pina Luz, de Histórias Latino-Americanas, no Masp, e de O Brasil de Tarsila, no Nubank Arte Lab, todas até 31 de janeiro. Sou o Outro do Outro, de Es Devlin, fecha antes, em 10 de janeiro, na Casa Bradesco.",
       "fontes": [
         [
-          "Forbes Brasil",
-          "https://forbes.com.br/forbes-life/2026/12/febre-sera-o-tema-da-37a-bienal-de-sao-paulo/"
+          "NC News",
+          "https://ncnews.com.br/2026/12/31/sao-paulo-mantem-cinco-exposicoes/"
         ]
       ],
       "imagem": {
-        "url": "https://forbes.com.br/wp-content/uploads/2026/12/febre-bienal-1200x675.jpg",
-        "credito": "Divulgação / Cortesia da Fundação Bienal de São Paulo (via Forbes Brasil)",
-        "alt": "Identidade visual da 37ª Bienal de São Paulo, Febre"
+        "url": "https://ncnews.com.br/app/uploads/2026/12/credito-Nelson-Kon1.jpeg_-960x540.webp",
+        "credito": "Foto: Reprodução (via NC News)",
+        "alt": "Exposição em cartaz em São Paulo"
+      }
+    },
+    {
+      "tag": "São Paulo",
+      "titulo": "Pinacoteca anuncia 14 exposições, de Lorenzato a Keith Haring",
+      "texto": "A programação de 2027 abre em 6 de março com Lorenzato, em sete salas da Pina Luz, e O avesso das origens, sobre a participação brasileira no festival Festac, em Lagos, em 1977. Brígida Baltar chega à Pina Estação em 12 de junho, e a cubana Belkis Ayón ganha a primeira individual no Brasil em agosto. O fim do ano concentra os nomes internacionais: Francis Alÿs e a retrospectiva de Keith Haring, a primeira individual do artista no país desde 2010, na Pina Contemporânea.",
+      "fontes": [
+        [
+          "Dasartes",
+          "https://dasartes.com.br/de-arte-a-z/descubra-as-exposicoes-ja-confirmadas-em-2027/"
+        ],
+        [
+          "Espaço do Povo",
+          "https://espacodopovo.com.br/pinacoteca-exposicoes-2027-keith-haring/"
+        ]
+      ],
+      "imagem": {
+        "url": "https://espacodopovo.com.br/wp-content/uploads/2026/10/Pinacoteca-de-Sao-Paulo-anuncia-14-exposicoes-para-2027-incluindo-mostra-de-Keith-Haring-scaled.jpg",
+        "credito": "Imagem: reprodução / Espaço do Povo",
+        "alt": "Pinacoteca de São Paulo"
       }
     }
   ],
   "referencia": {
-    "k": "Referência do dia · Escultura pública",
-    "titulo": "Claes Oldenburg, Giant Pool Balls, Münster",
-    "ano": "1977",
-    "texto": "Na primeira edição da Skulptur Projekte, Claes Oldenburg imaginou bolas de bilhar gigantes espalhadas pela cidade, sem número definido; o orçamento reduziu a ideia a três esferas de concreto armado, cada uma com 3,5 metros de diâmetro, pousadas nos terraços da margem norte do lago Aasee. A escala segue a proporção entre uma bola e a mesa de bilhar, como se o parque inteiro fosse a superfície de jogo. O catálogo de 1977 perguntava se as esferas iriam perturbar a paisagem; hoje elas pertencem à cidade, são ponto de encontro e símbolo de Münster, e resumem a aposta da mostra que volta em 2027: a arte pensada para um lugar muda a forma como se usa o espaço público.",
+    "k": "Referência do dia · Expografia",
+    "titulo": "Lina Bo Bardi, cavaletes de cristal, Masp",
+    "ano": "1968",
+    "texto": "Quando o Masp se mudou para a Avenida Paulista, em 1968, Lina Bo Bardi tirou as pinturas das paredes. Cada obra foi presa a uma placa de vidro temperado apoiada num bloco de concreto, e o acervo passou a ocupar o segundo andar como uma floresta de telas suspensas, sem percurso obrigatório nem hierarquia cronológica; as legendas ficavam no verso, para que o visitante olhasse primeiro a pintura. A solução, que dialogava com o vão livre de cerca de 74 metros do edifício, foi retirada em 1996 e substituída por paredes. Em 2015, o museu recriou os cavaletes com o escritório paulistano Metro, e eles voltaram a ser a imagem do Masp, agora às vésperas dos 80 anos.",
     "fontes": [
       [
-        "Skulptur Projekte Archiv",
-        "https://www.skulptur-projekte-archiv.de/en-us/1977/projects/23/"
+        "Dezeen",
+        "https://www.dezeen.com/?p=790265"
       ]
     ],
     "imagem": {
-      "url": "https://skulptur-projekte-archiv.de/media/cache/3c/47/3c47ab39b8e3e829bfce2225193e6a3d.jpg",
-      "credito": "Installation view 2017. Photo: Hubertus Huvermann (via Skulptur Projekte Archiv)",
-      "alt": "Giant Pool Balls, de Claes Oldenburg, às margens do Aasee, em Münster"
+      "url": "https://static-2026.dezeen.com/uploads/2015/10/Lina-Bo-Bardi_Glass-Easels_São-Paulo-Museum-of-Art_Brazil_dezeen_sqa.jpg",
+      "credito": "Imagem: reprodução / Dezeen",
+      "alt": "Cavaletes de cristal de Lina Bo Bardi no Masp"
     }
   },
   "fotografia": {
-    "titulo": "World Press Photo 2027 recebe inscrições gratuitas até 13 de janeiro",
-    "texto": "O principal concurso de fotojornalismo do mundo está com inscrições abertas desde 1º de dezembro e aceita trabalhos até 13 de janeiro, às 13h no horário da Europa Central (9h em Brasília). A participação é gratuita e restrita a profissionais de jornalismo ou documentário, que precisam comprovar a atividade com um documento datado; equipes também podem concorrer. São três categorias por formato, Singles, Stories e Long-Term Projects, com temas que vão de notícias e esporte a natureza e questões sociais, políticas e ambientais. Cada vencedor recebe 1.000 euros, e a Foto do Ano soma mais 10.000 euros, além de equipamentos Fujifilm e viagem a Amsterdã. Para quem trabalha com fotografia autoral, a semana também fecha o Oppo Photography Awards, hoje, e as categorias Single Image e Youth do Sony World Photography Awards, em 5 de janeiro.",
+    "titulo": "Aperture Portfolio Prize 2027 encerra inscrições em 6 de janeiro",
+    "texto": "Um dos prêmios de portfólio mais respeitados da fotografia contemporânea aceita trabalhos até 6 de janeiro, às 17h no horário de Nova York (19h em Brasília). Não há taxa de inscrição, mas é preciso ser assinante da edição impressa da revista Aperture, com assinatura válida até a primavera de 2027. O concurso é aberto a fotógrafos de todo o mundo, com um único portfólio de 10 a 15 imagens produzidas nos últimos cinco anos. O vencedor recebe US$ 5.000 e publicação na revista; quatro finalistas ganham US$ 1.000 cada, e os cinco expõem juntos na AIPAD, em Nova York, em abril. Na mesma semana fecham as categorias Single Image e Youth do Sony World Photography Awards, em 5 de janeiro.",
     "prazos": [
-      [
-        "Oppo Photography Awards",
-        "31 dez 2026"
-      ],
       [
         "Sony World Photography Awards · Single Image e Youth",
         "05 jan 2027"
+      ],
+      [
+        "Aperture Portfolio Prize",
+        "06 jan 2027"
       ],
       [
         "Sony World Photography Awards · Series",
@@ -181,14 +197,14 @@
     ],
     "fontes": [
       [
-        "Opportunity Desk",
-        "https://opportunitydesk.org/2026/12/10/world-press-photo-contest-2027/"
+        "Aperture",
+        "https://aperture.org/calls-for-entry/portfolio-prize/"
       ]
     ],
     "imagem": {
-      "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/World-Press-Photo-Contest-2027.jpg",
-      "credito": "Imagem: reprodução / Opportunity Desk",
-      "alt": "Chamada do World Press Photo Contest 2027"
+      "url": "https://aperture.org/wp-content/uploads/2015/09/2027_AperturePortfolioPrize_1080x1000.jpg",
+      "credito": "Imagem: reprodução / Aperture",
+      "alt": "Chamada do Aperture Portfolio Prize 2027"
     }
   },
   "agenda": [
@@ -199,10 +215,10 @@
       "https://www.all-about-photo.com/photography-exhibition/4464/instante-revelacion-moments-in-mexican-photography"
     ],
     [
-      "2027-01-10",
-      "39º Panorama da Arte Brasileira",
-      "Último dia no MAM São Paulo",
-      "https://ncnews.com.br/2026/12/12/exposicao-em-sao-paulo/"
+      "2027-01-03",
+      "Jolly Chimp · Nuno Ramos",
+      "Último dia no Centro Cultural Minas Tênis Clube, BH",
+      "https://conexao424.com.br/10-exposicoes-imperdiveis-para-visitar-em-bh-ate-o-fim-de-janeiro/"
     ],
     [
       "2027-01-17",
@@ -211,16 +227,22 @@
       "https://www.all-about-photo.com/photography-exhibition/4581/photography-s-first-century-masterworks-from-the-bibliotheque-nationale-de-france"
     ],
     [
-      "2027-01-18",
-      "Remember Me · Coleção Pinault",
-      "Último dia na Bourse de Commerce, Paris, com sala de Irving Penn",
-      "https://www.dailyartmagazine.com/200-years-after-niepce-what-we-saw-at-paris-photo-2026/"
-    ],
-    [
       "2027-01-21",
       "Sharjah Biennial 17",
       "Abertura em Sharjah, Emirados Árabes, até 13 de junho",
       "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027"
+    ],
+    [
+      "2027-01-23",
+      "Albert Frisch",
+      "Abertura no IMS Paulista, São Paulo, até 31 de maio",
+      "https://dasartes.com.br/de-arte-a-z/descubra-as-exposicoes-ja-confirmadas-em-2027/"
+    ],
+    [
+      "2027-01-24",
+      "39º Panorama da Arte Brasileira",
+      "Último dia no MAM São Paulo (data prorrogada)",
+      "https://ncnews.com.br/2026/12/31/sao-paulo-mantem-cinco-exposicoes/"
     ],
     [
       "2027-01-24",
@@ -239,12 +261,6 @@
       "Frida Kahlo",
       "Abertura na Fondation Beyeler, Basileia",
       "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo"
-    ],
-    [
-      "2027-01-31",
-      "A construção da forma",
-      "Último dia na Casa Fiat de Cultura, BH",
-      "https://diariodocomercio.com.br/variedades/casa-fiat-cultura-recorde-500-mil-visitantes-2026/"
     ],
     [
       "2027-02-14",
